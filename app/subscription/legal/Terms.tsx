@@ -353,18 +353,22 @@ function en({ seller, privacy, offer, payment, contact, web }: Ctx): LegalSectio
   ];
 }
 
-export async function Terms({ lang }: { lang: Lang }) {
+export function termsSections(lang: Lang, web: boolean) {
   const ctx: Ctx = {
     seller: sellerLine(lang, true),
     privacy: subscriptionPath(lang, '/privacy'),
     offer: subscriptionPath(lang, '/offer'),
     payment: subscriptionPath(lang, '/payment'),
     contact: `${lang === 'ru' ? '/ru' : ''}/support#contact`,
-    web: await sellsHere(),
+    web,
   };
+  return lang === 'ru' ? ru(ctx) : en(ctx);
+}
+
+export async function Terms({ lang }: { lang: Lang }) {
   return (
     <DocumentPage lang={lang} page="/terms" title={termsTitle[lang]} updated={editionLabel('terms', lang)}>
-      <LegalBody sections={lang === 'ru' ? ru(ctx) : en(ctx)} />
+      <LegalBody sections={termsSections(lang, await sellsHere())} />
     </DocumentPage>
   );
 }

@@ -556,15 +556,19 @@ function en({ operator, offer, contact }: Ctx): LegalSection[] {
   ];
 }
 
-export function Privacy({ lang }: { lang: Lang }) {
+export function privacySections(lang: Lang) {
   const ctx: Ctx = {
     operator: sellerLine(lang, true),
     offer: subscriptionPath(lang, '/offer'),
     contact: `${lang === 'ru' ? '/ru' : ''}/support#contact`,
   };
+  return lang === 'ru' ? ru(ctx) : en(ctx);
+}
+
+export function Privacy({ lang }: { lang: Lang }) {
   return (
     <DocumentPage lang={lang} page="/privacy" title={privacyTitle[lang]} updated={editionLabel('privacy', lang)}>
-      <LegalBody sections={lang === 'ru' ? ru(ctx) : en(ctx)} />
+      <LegalBody sections={privacySections(lang)} />
       <h2>{lang === 'ru' ? '14. Оператор' : '14. Operator'}</h2>
       <SellerBlock email={false} lang={lang} operator />
       <p>{lang === 'ru' ? 'По вопросам персональных данных напишите нам через форму «Написать нам» на странице поддержки.' : 'For personal data questions use the “Write to us” form on the support page.'}</p>

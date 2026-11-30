@@ -317,7 +317,7 @@ export function SeoArticlePage({ page, locale, ui = getArticleUiCopy(locale) }: 
                 <div className="mt-5 grid gap-4">
                   {challenges.map((row, rowIndex) => (
                     <Reveal delay={rowIndex * 110} key={row.observation}>
-                    <article className={`${glass} p-5 sm:p-6`}>
+                    <div className={`${glass} p-5 sm:p-6`}>
                       <h3 className="flex items-start gap-3 text-[17px] font-semibold leading-6 text-white">
                         <Art className="h-7 w-7 shrink-0 object-contain" height={192} name="icon-question" width={191} />
                         {row.observation}
@@ -336,7 +336,7 @@ export function SeoArticlePage({ page, locale, ui = getArticleUiCopy(locale) }: 
                           <dd className="mt-1.5 text-sm leading-6 text-white/80">{row.check}</dd>
                         </div>
                       </dl>
-                    </article>
+                    </div>
                     </Reveal>
                   ))}
                 </div>

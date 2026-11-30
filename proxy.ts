@@ -8,6 +8,10 @@ import { visitorCountry } from './app/visitor';
 import { DOCUMENT_LOCALE_HEADER, documentLocale } from './app/locales';
 import { articleMerges } from './app/article/merges';
 import { isLocale } from './app/locales';
+import { markdownDocument } from './app/llm-visibility/documents';
+import { appendVary, representation } from './app/llm-visibility/accept';
+import { logDocument } from './app/llm-visibility/logging';
+import { llmsIndex } from './app/llm-visibility/index';
 
 // The storefront's own API address, so the policy can never drift from the calls it allows.
 const apiHost = API_BASE;
@@ -166,9 +170,56 @@ export function proxy(request: NextRequest) {
   if (redirect) return withSecurityHeaders(redirect);
 
   const requestHeaders = new Headers(request.headers);
+  if ((request.method === 'GET' || request.method === 'HEAD') && (pathname.endsWith('.md/') || /^\/[a-z]{2}\.md$/.test(pathname) && isLocale(pathname.slice(1, -3)))) {
+    const target = request.nextUrl.clone();
+    target.pathname = pathname.endsWith('.md/') ? pathname.slice(0, -1) : `${pathname.slice(0, -3)}/index.md`;
+    return withSecurityHeaders(NextResponse.redirect(target, 308));
+  }
+  requestHeaders.delete('x-yorix-markdown-path');
+  requestHeaders.delete('x-yorix-document-link');
+  if (pathname === '/llms.txt' && (request.method === 'GET' || request.method === 'HEAD')) {
+    const response = withSecurityHeaders(new NextResponse(request.method === 'HEAD' ? null : llmsIndex(), { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' } }));
+    logDocument(request, response, 'llms-index');
+    return response;
+  }
+  if ((request.method === 'GET' || request.method === 'HEAD') && request.headers.get('rsc') !== '1' && !request.nextUrl.searchParams.has('_rsc') && !request.headers.get('accept')?.toLowerCase().includes('text/x-component')) {
+    const markdown = pathname.endsWith('.md');
+    const documentPath = markdown ? pathname.replace(/\/index\.md$/, '/').replace(/\.md$/, '').replace(/\/$/, '') || '/' : pathname;
+    const parts = documentPath.split('/').filter(Boolean);
+    const oldSlug = parts.at(-1) || '';
+    if (markdown && Object.hasOwn(articleMerges, oldSlug) && (parts.length === 1 || parts.length === 2 && isLocale(parts[0]))) {
+      const target = request.nextUrl.clone();
+      parts[parts.length - 1] = articleMerges[oldSlug];
+      target.pathname = `/${parts.join('/')}.md`;
+      return withSecurityHeaders(NextResponse.redirect(target, 301));
+    }
+    const body = markdownDocument(documentPath, sellsOnWeb(currencyForVisitor(visitorCountry(request.headers), request.headers.get('accept-language'))));
+    if (body !== null || markdown) {
+      const mdPath = documentPath === '/' ? '/index.md' : isLocale(documentPath.slice(1)) ? `${documentPath}/index.md` : `${documentPath}.md`;
+      const selected = markdown ? 'markdown' : representation(request.headers.get('accept'));
+      const canonical = `${siteUrl}${documentPath}`;
+      const links = `<${siteUrl}${mdPath}>; rel="alternate"; type="text/markdown", <${canonical}>; rel="alternate"; type="text/html", <${canonical}>; rel="canonical"`;
+      if (markdown || selected !== 'html') {
+        const status = body === null ? 404 : selected === 'unacceptable' ? 406 : 200;
+        const response = withSecurityHeaders(new NextResponse(request.method === 'HEAD' ? null : status === 404 ? '# Not found\n' : status === 406 ? 'Supported representations: text/html, text/markdown\n' : body, { status }));
+        response.headers.set('Content-Type', status === 406 ? 'text/plain; charset=utf-8' : 'text/markdown; charset=utf-8');
+        response.headers.set('Link', links);
+        response.headers.set('Cache-Control', 'no-store');
+        appendVary(response.headers, 'Accept');
+        logDocument(request, response, markdown ? 'markdown-path' : selected);
+        return response;
+      }
+      requestHeaders.set('x-yorix-markdown-path', `${siteUrl}${mdPath}`);
+      requestHeaders.set('x-yorix-document-link', links);
+    }
+  }
   // Overwrite any caller-supplied value before the server renders <html>.
   requestHeaders.set(DOCUMENT_LOCALE_HEADER, documentLocale(pathname));
-  return withSecurityHeaders(NextResponse.next({ request: { headers: requestHeaders } }));
+  const response = withSecurityHeaders(NextResponse.next({ request: { headers: requestHeaders } }));
+  if (requestHeaders.has('x-yorix-document-link')) {
+    appendVary(response.headers, 'Accept');
+  }
+  return response;
 }
 
 export const config = {

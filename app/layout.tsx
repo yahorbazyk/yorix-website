@@ -69,6 +69,7 @@ export default async function RootLayout({
   const locale = isLocale(value) ? value : 'en';
   return (
     <html lang={locale === 'pt' ? 'pt-BR' : locale} dir={locale === 'ar' || locale === 'he' ? 'rtl' : 'ltr'}>
+      <head>{(await headers()).get('x-yorix-markdown-path') && <link rel="alternate" type="text/markdown" href={(await headers()).get('x-yorix-markdown-path')!} />}</head>
       <body>
         <SmoothScroll />
         <Spotlight />
