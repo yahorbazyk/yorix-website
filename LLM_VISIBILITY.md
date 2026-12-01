@@ -1,7 +1,10 @@
 # LLM visibility
 
 Implementation branch: `codex/llm-visibility`, based on `0b0587b`.
-No deployment is included in this engineering batch.
+Published on December 1, 2026 as `13ad4ee`, PR #15. Both `main` and
+`premium-web-payments` were fast-forwarded to the same commit; Cloudflare
+Workers Builds completed successfully. See tasks/llm-visibility-acceptance-2026-12-01.md
+for release evidence and the remaining account-level checks.
 
 ## Representation contract
 
@@ -92,8 +95,8 @@ Initial local production measurement (December 1, 2026), English
 is present in the head; HTTP Link preserves the image preload. The script
 stream remains a platform limitation, not a claimed payload reduction.
 
-After an authorized deployment, rerun the HTTP checker on yorix-app.com and
-test EN/localized/home URLs on acceptmarkdown.com and isitagentready.com.
-These public scanners cannot test the local unpublished branch. Their wider
+The deployed site passed the HTTP checker for all 671 sitemap twins.
+Accept Markdown returned 100/100 on the homepage and EN/DE article samples;
+Is It Agent Ready passed all six in-scope visibility checks. Their wider
 MCP, x402 and Web Bot Auth checks are outside scope. Search Console and Bing
 AI reports, where available, complement rather than replace Worker logs.
