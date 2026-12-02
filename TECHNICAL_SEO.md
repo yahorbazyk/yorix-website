@@ -1,5 +1,25 @@
 # Technical SEO maintenance
 
+## December 2, 2026 German and Portuguese package
+
+300 articles (German waves 3–13, Brazilian Portuguese waves 4–7) and 67
+diagrams; the maps list 971 URLs. Rebuild a wave with
+`python3 -B scripts/prepare-localized-batch.py --lang de --phase wave11`
+(without `--date` the article keeps its own dates), then
+`python3 -B scripts/prepare-english-articles.py --date YYYY-MM-DD` for the maps.
+
+After a deploy is live, announce changed URLs to IndexNow engines (Bing, which
+backs ChatGPT search, and Yandex): `python3 scripts/indexnow.py --since YYYY-MM-DD`.
+The key file `public/<key>.txt` must stay published. Google ignores IndexNow;
+it rereads the submitted sitemaps.
+
+Cloudflare, checked December 2: the live `robots.txt` is the repository file
+byte for byte (no managed robots block, signals `search=yes, ai-input=yes,
+ai-train=yes`); AI crawler user agents receive 200; HTML and Markdown are
+`no-store` with `Vary: Accept`; Workers Logs persist with sampling 1. The
+browser integrity check answers the default `Python-urllib` agent with error
+1010, so check scripts send their own user agent.
+
 ## November 15, 2026 English package
 
 The owner-approved package publishes 51 English articles (12 replacements and

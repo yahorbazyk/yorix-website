@@ -4,7 +4,7 @@ from pathlib import Path
 parser=argparse.ArgumentParser();parser.add_argument('--base',default='http://localhost:3000');args=parser.parse_args()
 root=Path(__file__).resolve().parents[1]
 def get(path,accept='*/*',method='GET',headers=None):
- request=urllib.request.Request(args.base+path,method=method,headers={'Accept':accept,**(headers or {})})
+ request=urllib.request.Request(args.base+path,method=method,headers={'Accept':accept,'User-Agent':'yorix-site-check/1.0',**(headers or {})})
  try:response=urllib.request.urlopen(request,timeout=60)
  except urllib.error.HTTPError as error:response=error
  return response.status,response.headers,response.read().decode()

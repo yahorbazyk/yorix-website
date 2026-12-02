@@ -78,7 +78,7 @@ def check_page(base, url):
     page.feed(html)
     prefix = path.split('/')[1]
     locale = prefix if prefix in LOCALES else 'en'
-    assert page.html.get('lang') == locale, f'{path}: incorrect document language'
+    assert page.html.get('lang') == {'pt': 'pt-BR'}.get(locale, locale), f'{path}: incorrect document language'
     assert page.html.get('dir') == ('rtl' if locale in ('ar', 'he') else 'ltr'), path
     assert page.canonical == [url], f'{path}: canonical {page.canonical}'
     assert 'noindex' not in page.meta.get('robots', '').lower(), path

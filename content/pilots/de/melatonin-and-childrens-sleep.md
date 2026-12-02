@@ -111,6 +111,7 @@ Yorix ersetzt kein Arzneimittel und gibt keine Dosierungen. Du kannst damit Aben
 1. BfR: „Melatonin als unbedenkliche Einschlafhilfe?“ bzw. FAQ „Melatoninhaltige Nahrungsergänzungsmittel sollten nicht unkritisch eingenommen werden“, 08.08.2024. Warnung vor eigenständiger NEM-Nutzung bei Kindern, Jugendlichen, Schwangeren und Stillenden; Melatonin-Arzneimittel verschreibungspflichtig; begrenzte Zulassungen; offene Fragen zu Langzeitwirkungen. <https://www.bfr.bund.de/presseinformation/melatonin-als-unbedenkliche-einschlafhilfe/>
 2. DGKJ: „Gefährlich verharmlost: Melatonin als Gummibärchen für Kinder“, Presseinfo 26.05.2026, Stellungnahme der Ernährungskommission. Nur wenige zugelassene Indikationen unter ärztlicher Kontrolle; Warnung vor NEM in Süßwarenform; Nebenwirkungen; fehlende Langzeitdaten. <https://www.dgkj.de/detail/item/gefaehrlich-verharmlost-melatonin-als-gummibaerchen-fuer-kinder>
 3. BfArM, Unterlagen zur Verschreibungspflicht von Melatonin (Sachverständigen-Ausschuss). Melatoninhaltige Arzneimittel sind verschreibungspflichtig. <https://www.bfarm.de>
+4. BIÖG (ehem. BZgA), kindergesundheit-info.de: „Wie Kinder Medienkompetenz erlangen“. Richtwerte der kinderärztlichen Leitlinie: keine Bildschirmmedien unter 3 Jahren. <https://www.kindergesundheit-info.de/themen/medien/mediennutzung/medienerziehung/>
 
 ```json
 {

@@ -70,6 +70,8 @@ for row in rows:
                       coverClass='from-[#1E1B4B] to-[#6366F1]'))
 
 previous = json.loads(path.read_text()) if path.exists() else []
-fresh = {(p['locale'], p['slug']) for p in items}
-path.write_text(json.dumps([p for p in previous if (p['locale'], p['slug']) not in fresh] + items, ensure_ascii=False, indent=2) + '\n')
+fresh = {(p['locale'], p['slug']): p for p in items}
+known = {(p['locale'], p['slug']) for p in previous}
+merged = [fresh.get((p['locale'], p['slug']), p) for p in previous] + [p for key, p in fresh.items() if key not in known]
+path.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + '\n')
 print(f'Prepared {len(items)} {args.lang} articles ({args.phase})')
