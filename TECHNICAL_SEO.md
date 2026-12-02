@@ -10,7 +10,8 @@ diagrams; the maps list 971 URLs. Rebuild a wave with
 
 After a deploy is live, announce changed URLs to IndexNow engines (Bing, which
 backs ChatGPT search, and Yandex): `python3 scripts/indexnow.py --since YYYY-MM-DD`.
-The key file `public/<key>.txt` must stay published. Google ignores IndexNow;
+The key file `public/<key>.txt` must stay published. A 403 right after
+the key's first deploy means it is not verified yet; retry a minute later. Google ignores IndexNow;
 it rereads the submitted sitemaps.
 
 Cloudflare, checked December 2: the live `robots.txt` is the repository file
