@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Luz indicada ao longo do dia para o sono do bebê.</title>
+  <desc>Seis faixas do claro ao escuro: manhã com luz natural, tarde clara, soneca em penumbra, rotina da noite com luz baixa, hora de dormir no escuro e madrugada com luz fraca e rápida. Caixas: a melatonina sobe com pouca luz e é interrompida pela claridade; em estudo com 36 crianças de 3 a 4,9 anos, 5 a 40 lux reduziram a melatonina em 77,5% em média. Como: blecaute, LEDs cobertos, luz noturna quente.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Quanta luz em cada momento do dia</text>
+  <rect x="30" y="80" width="115" height="150" rx="12" fill="#F6D365"/>
+  <text x="87" y="140" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Manhã</text>
+  <text x="87" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">luz natural</text>
+  <rect x="155" y="80" width="115" height="150" rx="12" fill="#F2E3A0"/>
+  <text x="212" y="140" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Tarde</text>
+  <text x="212" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">claro, passeio</text>
+  <rect x="280" y="80" width="115" height="150" rx="12" fill="#B9B4D6"/>
+  <text x="337" y="140" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Soneca</text>
+  <text x="337" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">penumbra</text>
+  <rect x="405" y="80" width="115" height="150" rx="12" fill="#7C76A8"/>
+  <text x="462" y="140" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Rotina</text>
+  <text x="462" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#FFFFFF">luz baixa</text>
+  <rect x="530" y="80" width="115" height="150" rx="12" fill="#2A2660"/>
+  <text x="587" y="140" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Dormir</text>
+  <text x="587" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#FFFFFF">escuro</text>
+  <rect x="655" y="80" width="115" height="150" rx="12" fill="#3D3875"/>
+  <text x="712" y="140" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Madrugada</text>
+  <text x="712" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#FFFFFF">luz fraca, rápida</text>
+  <rect x="30" y="260" width="360" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="210.0" y="290" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Por quê</text>
+  <text x="210.0" y="316" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">melatonina sobe com pouca luz</text>
+  <text x="210.0" y="337" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">e é interrompida pela claridade</text>
+  <text x="210.0" y="358" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">5 a 40 lux já reduziram 77,5%*</text>
+  <rect x="410" y="260" width="360" height="120" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="590.0" y="290" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#2F7D5B">Como</text>
+  <text x="590.0" y="316" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">blecaute e frestas vedadas</text>
+  <text x="590.0" y="337" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">LEDs cobertos, sem tela</text>
+  <text x="590.0" y="358" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">luz noturna quente e baixa</text>
+  <text x="400" y="400" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">*estudo com 36 crianças de 3 a 4,9 anos, 1 hora de luz antes de dormir</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: ABSono; Hartstein et al., J Pineal Res 2022. Atualizado em dezembro de 2026</text>
+</svg>

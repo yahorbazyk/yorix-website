@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Enurese: 5 a 10% das crianças aos 7 anos; a prevalência sobe para 44% quando um dos pais teve e até 77% quando os dois tiveram.</title>
+  <desc>Três barras horizontais: crianças aos 7 anos 5 a 10 por cento, um dos pais teve 44 por cento, os dois pais tiveram até 77 por cento.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="38" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Enurese e histórico familiar</text>
+  <text x="250" y="120" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#1B1947">Crianças aos 7 anos</text>
+  <rect x="270" y="80" width="460" height="60" rx="10" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="270" y="80" width="46.0" height="60" rx="10" fill="#818CF8"/>
+  <text x="328.0" y="119" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#1B1947">5–10%</text>
+  <text x="250" y="206" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#1B1947">Um dos pais teve</text>
+  <rect x="270" y="166" width="460" height="60" rx="10" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="270" y="166" width="202.4" height="60" rx="10" fill="#4F46E5"/>
+  <text x="458.4" y="205" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">44%</text>
+  <text x="250" y="292" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#1B1947">Os dois pais tiveram</text>
+  <rect x="270" y="252" width="460" height="60" rx="10" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="270" y="252" width="354.2" height="60" rx="10" fill="#4F46E5"/>
+  <text x="610.2" y="291" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">até 77%</text>
+  <text x="400" y="354" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#5B567A">Chance de enurese conforme a família; não é culpa da criança</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, Parassonias – Atualização 2022. Atualizado em dezembro de 2026</text>
+</svg>

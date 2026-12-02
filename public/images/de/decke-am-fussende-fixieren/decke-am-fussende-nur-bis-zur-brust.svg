@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img">
+  <title>Leichte Decke am Fußende unter der Matratze festgesteckt und nur bis zur Brust geführt, Kopf und Gesicht frei.</title>
+  <desc>Seitenansicht-Schema: freie Kopfpartie, Deckenkante an der Brust, unteres Ende unter der Matratze.</desc>
+  <rect width="800" height="460" fill="#F7F5FF" rx="16"/>
+  
+<text x="400" y="38" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#1B1947">Leichte Decke am Fußende, nur bis zur Brust</text>
+<rect x="120" y="70" width="560" height="330" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<!-- mattress -->
+<rect x="200" y="120" width="400" height="200" rx="8" fill="#EEEDFA" stroke="#4F46E5" stroke-width="3"/>
+<!-- head at top -->
+<circle cx="400" cy="155" r="20" fill="#FFFFFF" stroke="#4F46E5" stroke-width="3"/>
+<text x="400" y="118" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Kopf und Gesicht frei</text>
+<!-- blanket from chest to foot, tucked under foot -->
+<rect x="215" y="200" width="370" height="150" rx="6" fill="#818CF8" fill-opacity="0.55" stroke="#4F46E5" stroke-width="3"/>
+<!-- gold chest line -->
+<line x1="215" y1="200" x2="585" y2="200" stroke="#C4A35A" stroke-width="4"/>
+<text x="400" y="192" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">obere Kante: Brust</text>
+<text x="400" y="370" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Fußende unter der Matratze feststecken</text>
+
+  <text x="400.0" y="442" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" fill="#5B567A">Quelle: BIÖG Sicher schlafen. Stand: Dezember 2026</text>
+</svg>

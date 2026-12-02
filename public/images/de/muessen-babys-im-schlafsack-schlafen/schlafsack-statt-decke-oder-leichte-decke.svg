@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img">
+  <title>Schlafsack statt loser Decke oder festgesteckte leichte Decke bis zur Brust; an Hitzetagen leichte Kleidung.</title>
+  <desc>Drei offizielle Wege des BIÖG: Schlafsack, festgesteckte leichte Decke, an Hitzetagen dünner Schlafanzug oder Body.</desc>
+  <rect width="800" height="480" fill="#F7F5FF" rx="16"/>
+  
+<text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Schlafsack oder festgesteckte leichte Decke</text>
+<rect x="28" y="68" width="232" height="360" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<rect x="284" y="68" width="232" height="360" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<rect x="540" y="68" width="232" height="360" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<!-- sack icon -->
+<g transform="translate(144,155)">
+  <path d="M-36,-8 C-36,-42 36,-42 36,-8 L32,78 C32,96 -32,96 -32,78 Z" fill="#EEEDFA" stroke="#4F46E5" stroke-width="3"/>
+  <circle cy="-30" r="18" fill="#EEEDFA" stroke="#4F46E5" stroke-width="3"/>
+</g>
+<text x="144" y="280" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Schlafsack</text>
+<text x="144" y="308" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">statt loser Decke,</text>
+<text x="144" y="330" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">die verrutschen kann</text>
+<!-- blanket tucked -->
+<g transform="translate(400,150)">
+  <rect x="-70" y="0" width="140" height="90" rx="8" fill="#EEEDFA" stroke="#4F46E5" stroke-width="3"/>
+  <rect x="-70" y="70" width="140" height="22" fill="#818CF8"/>
+  <line x1="-70" y1="48" x2="70" y2="48" stroke="#C4A35A" stroke-width="3"/>
+</g>
+<text x="400" y="272" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Ohne Sack</text>
+<text x="400" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">leichte Decke am Fußende</text>
+<text x="400" y="322" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">unter der Matratze,</text>
+<text x="400" y="344" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">nur bis zur Brust</text>
+<!-- clothing -->
+<g transform="translate(656,150)">
+  <rect x="-40" y="10" width="80" height="88" rx="14" fill="#EEEDFA" stroke="#4F46E5" stroke-width="3"/>
+  <rect x="-40" y="18" width="22" height="10" rx="3" fill="#818CF8"/>
+  <rect x="18" y="18" width="22" height="10" rx="3" fill="#818CF8"/>
+</g>
+<text x="656" y="272" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">An Hitzetagen</text>
+<text x="656" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">dünner Schlafanzug</text>
+<text x="656" y="322" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">ohne Füße oder</text>
+<text x="656" y="344" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">kurzärmliger Body</text>
+
+  <text x="400.0" y="462" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" fill="#5B567A">Quelle: BIÖG Sicher schlafen. Stand: Dezember 2026</text>
+</svg>

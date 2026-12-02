@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Sonambulismo e terror noturno predominam no primeiro terço da noite; pesadelos na segunda metade.</title>
+  <desc>Linha do tempo de uma noite do deitar ao acordar. O primeiro terço está destacado para sonambulismo, terror noturno e despertar confusional, no sono N3. A segunda metade está destacada para pesadelos, no sono REM. Nota: falar dormindo pode ocorrer em qualquer fase.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="38" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#1B1947">Em que parte da noite cada episódio costuma aparecer</text>
+  <rect x="70" y="180" width="660" height="26" rx="13" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="70" y="180" width="220.0" height="26" rx="13" fill="#4F46E5"/>
+  <rect x="400.0" y="180" width="330.0" height="26" rx="13" fill="#818CF8"/>
+  <text x="70" y="236" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#5B567A">deitar</text>
+  <text x="730" y="236" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#5B567A">acordar</text>
+  <text x="400.0" y="236" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#5B567A">meio da noite</text>
+  <rect x="70" y="70" width="300" height="82" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="220" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Primeiro terço</text>
+  <text x="220" y="124" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">sonambulismo, terror noturno,</text>
+  <text x="220" y="143" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">despertar confusional (sono N3)</text>
+  <rect x="430" y="70" width="300" height="82" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="580" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#818CF8">Segunda metade</text>
+  <text x="580" y="124" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">pesadelos</text>
+  <text x="580" y="143" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">(sono REM, sonhos mais intensos)</text>
+  <rect x="70" y="272" width="660" height="100" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="400" y="302" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Falar dormindo pode acontecer em qualquer fase do sono</text>
+  <text x="400" y="328" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">e, segundo a SBP, não se associa a doenças de base.</text>
+  <text x="400" y="354" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Na hora do episódio: não estimular a criança.</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, Parassonias – Atualização 2022; AAP/HealthyChildren. Atualizado em dezembro de 2026</text>
+</svg>

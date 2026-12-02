@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Linha do tempo do refluxo do bebê no primeiro ano.</title>
+  <desc>Curva de 0 a 12 meses: o refluxo começa por volta de 2 a 3 semanas, tem pico entre 4 e 5 meses e melhora entre 9 e 12 meses. Abaixo: manter em pé no colo 20 a 30 minutos depois de mamar; para dormir, barriga para cima em colchão firme e sem inclinação; remédio só com orientação do pediatra.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Refluxo do bebê ao longo do primeiro ano</text>
+  <rect x="70" y="200" width="660" height="26" rx="13" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <path d="M103 213 Q 318 90 648 213" stroke="#4F46E5" stroke-width="5" fill="none"/>
+  <text x="70.0" y="250" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">0 m</text>
+  <text x="180.0" y="250" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">2 m</text>
+  <text x="290.0" y="250" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">4 m</text>
+  <text x="400.0" y="250" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">6 m</text>
+  <text x="510.0" y="250" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">8 m</text>
+  <text x="620.0" y="250" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">10 m</text>
+  <text x="730.0" y="250" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">12 m</text>
+  <text x="103.0" y="278" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">começa: 2 a 3 semanas</text>
+  <text x="317.5" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">pico: 4 a 5 meses</text>
+  <text x="677.5" y="278" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">melhora: 9 a 12 meses</text>
+  <rect x="70" y="295" width="660" height="90" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="400" y="320" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#2F7D5B">Em pé no colo 20 a 30 min depois de mamar</text>
+  <text x="400" y="344" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Para dormir: barriga para cima, colchão firme e sem inclinação</text>
+  <text x="400" y="366" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Remédio só com orientação do pediatra</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: AAP/HealthyChildren (2024); SBP, Refluxo gastroesofágico (2025). Atualizado em dezembro de 2026</text>
+</svg>

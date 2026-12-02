@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Até 12 meses o berço fica vazio; depois de 12 meses uma naninha pequena pode ficar no berço.</title>
+  <desc>Linha do tempo do nascimento aos 2 anos com marca aos 12 meses. Entre 8 e 12 meses muitos bebês escolhem seu objeto. Até 12 meses: berço vazio, naninha só no ritual. Depois de 12 meses: naninha pequena, sem fitas ou botões, sem bichos grandes.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="38" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Naninha e sono: o que muda com a idade</text>
+  <rect x="60" y="150" width="374.00000000000006" height="30" rx="15" fill="#818CF8"/>
+  <rect x="434.00000000000006" y="150" width="305.99999999999994" height="30" rx="15" fill="#4F46E5"/>
+  <text x="60" y="206" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#5B567A">nascimento</text>
+  <text x="434.00000000000006" y="206" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">12 meses</text>
+  <text x="740" y="206" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#5B567A">2 anos</text>
+  <circle cx="329.28000000000003" cy="165" r="9" fill="#FFFFFF" stroke="#1B1947" stroke-width="2"/>
+  <text x="329.28000000000003" y="118" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">8–12 meses: muitos bebês</text>
+  <text x="329.28000000000003" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">escolhem seu objeto</text>
+  <rect x="60" y="250" width="320" height="120" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="220" y="280" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#818CF8">Até 12 meses</text>
+  <text x="220" y="306" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">berço vazio durante o sono</text>
+  <text x="220" y="330" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">naninha só no colo, no ritual</text>
+  <text x="220" y="354" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">e sai na hora de deitar</text>
+  <rect x="420" y="250" width="320" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="580" y="280" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Depois de 12 meses</text>
+  <text x="580" y="306" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">uma naninha pequena pode ficar</text>
+  <text x="580" y="330" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">sem fitas, botões ou cordões</text>
+  <text x="580" y="354" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">nada de bichos grandes</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, Nota de Alerta nº 56 (2023); AAP/HealthyChildren. Atualizado em dezembro de 2026</text>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Dois exemplos de dia aos 15 meses: com duas sonecas e com uma soneca.</title>
+  <desc>Duas linhas do dia das 6h às 21h. Com duas sonecas: soneca curta por volta das 9h30 e outra das 14h30 às 15h30, noite a partir de cerca de 19h45. Com uma soneca: soneca das 12h30 às 14h30 e noite a partir de cerca de 19h45. Recusar a soneca da manhã por vários dias indica prontidão; a maioria faz a troca por volta dos 18 meses; total de 11 a 14 horas.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Aos 15 meses: duas sonecas ou uma</text>
+  <rect x="70" y="108" width="660" height="34" rx="10" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="224" y="108" width="33" height="34" rx="8" fill="#4F46E5"/>
+  <text x="240.5" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#4F46E5">soneca</text>
+  <rect x="444" y="108" width="44" height="34" rx="8" fill="#4F46E5"/>
+  <text x="466.0" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#4F46E5">soneca</text>
+  <rect x="675" y="108" width="55" height="34" rx="8" fill="#818CF8"/>
+  <text x="702.5" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#818CF8">noite</text>
+  <text x="70" y="78" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Com duas sonecas</text>
+  <rect x="70" y="205" width="660" height="34" rx="10" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="356" y="205" width="88" height="34" rx="8" fill="#4F46E5"/>
+  <text x="400.0" y="227" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">soneca</text>
+  <rect x="675" y="205" width="55" height="34" rx="8" fill="#818CF8"/>
+  <text x="702.5" y="197" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#818CF8">noite</text>
+  <text x="70" y="175" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Com uma soneca</text>
+  <text x="70.0" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">6h</text>
+  <text x="158.0" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">8h</text>
+  <text x="246.0" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">10h</text>
+  <text x="334.0" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">12h</text>
+  <text x="422.0" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">14h</text>
+  <text x="510.0" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">16h</text>
+  <text x="598.0" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">18h</text>
+  <text x="686.0" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">20h</text>
+  <rect x="70" y="285" width="660" height="92" rx="14" fill="#FFFFFF" stroke="#C4A35A" stroke-width="2"/>
+  <text x="400" y="315" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Sinal de que está pronto: recusa a soneca da manhã por vários dias</text>
+  <text x="400" y="341" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">A maioria faz a troca por volta dos 18 meses, às vezes antes.</text>
+  <text x="400" y="363" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Total recomendado: 11 a 14 horas em 24 horas.</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, Higiene do Sono 2021; KidsHealth, Toddler Sleep. Atualizado em dezembro de 2026</text>
+</svg>

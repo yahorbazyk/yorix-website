@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img">
+  <title>Zubettgehzeit mit sechs Jahren: Aufstehzeit minus elf Stunden.</title>
+  <desc>Drei Schritte: feste Aufstehzeit minus 11 Stunden ergibt die Zubettgehzeit.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Zubettgehzeit mit sechs Jahren: von der Aufstehzeit rückwärts</text>
+  <g>
+    <rect x="40" y="90" width="200" height="160" rx="16" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+    <rect x="300" y="90" width="200" height="160" rx="16" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+    <rect x="560" y="90" width="200" height="160" rx="16" fill="#FFFFFF" stroke="#4F46E5" stroke-width="3"/>
+  </g>
+  <text x="140" y="140" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#5B567A">feste Aufstehzeit</text>
+  <text x="140" y="180" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#1B1947">zum Beispiel</text>
+  <text x="140" y="206" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#1B1947">Schule oder Betreuung</text>
+  <text x="400" y="140" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#5B567A">minus Bedarf</text>
+  <text x="400" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="40" font-weight="700" fill="#4F46E5">11 Std.</text>
+  <text x="400" y="226" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" fill="#1B1947">laut BIÖG-Tabelle</text>
+  <text x="660" y="140" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#5B567A">Zubettgehzeit</text>
+  <text x="660" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#1B1947">Ergebnis der</text>
+  <text x="660" y="218" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#1B1947">Rechnung</text>
+  <!-- arrows -->
+  <polygon points="248,170 292,170 292,160 312,180 292,200 292,190 248,190" fill="#818CF8"/>
+  <polygon points="508,170 552,170 552,160 572,180 552,200 552,190 508,190" fill="#818CF8"/>
+  <text x="400" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" fill="#1B1947">Mit sechs Jahren brauchen Kinder etwa elf Stunden Schlaf.</text>
+  <text x="400" y="328" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" fill="#5B567A">Lerchen und Eulen dürfen die Lage verschieben, den Bedarf aber nicht ersetzen.</text>
+  <text x="400" y="400" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" fill="#5B567A">Quelle: BIÖG Schlafbedarf. Stand: Dezember 2026.</text>
+
+</svg>

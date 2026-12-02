@@ -25,3 +25,6 @@
 .article-table-scroll tr:last-child td { border-bottom: 0; }
 .article-table-scroll tbody tr:nth-child(even) { background: rgb(255 255 255 / .025); }
 @media (prefers-reduced-motion: no-preference) { .english-article-prose { animation: article-appear .45s ease-out both; } @keyframes article-appear { from { opacity: .6; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } } }
+.article-figure { margin: 1.8rem 0; }
+.article-figure img { display: block; width: 100%; height: auto; border: 1px solid rgb(199 210 254 / .25); border-radius: 1rem; background: #fff; }
+.article-figure figcaption { margin-top: .6rem; color: #c7d2fe; font-size: .85rem; line-height: 1.6; }

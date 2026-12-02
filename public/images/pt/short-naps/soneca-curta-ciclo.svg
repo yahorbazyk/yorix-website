@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Ciclo de uma soneca curta do bebê.</title>
+  <desc>Linha do tempo de 0 a 50 minutos: sono leve, sono profundo, volta ao sono leve e despertar breve; a partir daí o bebê emenda outro ciclo ou acorda chorando. Caixas: o que ajuda a emendar (horário dentro da janela, quarto escuro, esperar alguns minutos) e o que atrapalha (cansaço acumulado, barulho ou luz, entrar rápido demais).</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Por que a soneca termina perto de 30 a 50 minutos</text>
+  <rect x="60" y="120" width="132" height="50" rx="8" fill="#818CF8"/>
+  <text x="127.5" y="200" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">sono leve</text>
+  <rect x="195" y="120" width="213" height="50" rx="8" fill="#4F46E5"/>
+  <text x="303.0" y="200" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">sono profundo</text>
+  <rect x="411" y="120" width="132" height="50" rx="8" fill="#818CF8"/>
+  <text x="478.5" y="200" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">sono leve</text>
+  <rect x="546" y="120" width="51" height="50" rx="8" fill="#C4A35A"/>
+  <text x="573.0" y="225" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#8A6D2B">despertar breve</text>
+  <text x="60.0" y="108" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">0 min</text>
+  <text x="168.0" y="108" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">10 min</text>
+  <text x="276.0" y="108" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">20 min</text>
+  <text x="384.0" y="108" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">30 min</text>
+  <text x="492.0" y="108" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">40 min</text>
+  <text x="600.0" y="108" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">50 min</text>
+  <line x1="600" y1="145" x2="650" y2="110" stroke="#1B1947" stroke-width="2"/>
+  <line x1="600" y1="145" x2="650" y2="185" stroke="#1B1947" stroke-width="2"/>
+  <text x="712" y="104" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#2F7D5B">emenda outro</text>
+  <text x="712" y="122" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#2F7D5B">ciclo</text>
+  <text x="712" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">acorda</text>
+  <text x="712" y="208" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">chorando</text>
+  <rect x="60" y="250" width="330" height="120" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="225.0" y="280" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#2F7D5B">Ajuda a emendar</text>
+  <text x="225.0" y="306" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">horário dentro da janela</text>
+  <text x="225.0" y="327" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">quarto escuro e silencioso</text>
+  <text x="225.0" y="348" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">esperar alguns minutos antes de entrar</text>
+  <rect x="410" y="250" width="330" height="120" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="575.0" y="280" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#B4475A">Atrapalha</text>
+  <text x="575.0" y="306" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">cansaço acumulado</text>
+  <text x="575.0" y="327" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">barulho ou luz no fim do ciclo</text>
+  <text x="575.0" y="348" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">entrar rápido demais</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: Sleep Foundation, Baby Sleep Cycles. Atualizado em dezembro de 2026</text>
+</svg>

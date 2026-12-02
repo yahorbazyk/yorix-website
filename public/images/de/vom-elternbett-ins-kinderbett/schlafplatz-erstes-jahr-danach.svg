@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img">
+  <title>Im ersten Lebensjahr eigenes Bettchen im Elternschlafzimmer, danach eigenes Bett oder Familienbett.</title>
+  <desc>Zeitstrahl von der Geburt über den ersten Geburtstag. Links: erstes Lebensjahr mit eigenem Bettchen im Elternschlafzimmer. Rechts: danach eigenes Bett im Kinderzimmer oder Familienbett, laut BIÖG zweitrangig.</desc>
+  <rect width="800" height="400" fill="#F7F5FF" rx="16"/>
+<text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Schlafplatz: erstes Jahr und danach</text>
+<path d="M60 120 L740 120" stroke="#D4D0EA" stroke-width="6" stroke-linecap="round"/>
+<circle cx="60" cy="120" r="10" fill="#4F46E5"/><circle cx="400" cy="120" r="12" fill="#C4A35A"/><circle cx="740" cy="120" r="10" fill="#818CF8"/>
+<text x="60" y="98" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Geburt</text>
+<text x="400" y="96" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">1. Geburtstag</text>
+<rect x="50" y="160" width="320" height="170" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<text x="210" y="198" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4F46E5">Erstes Lebensjahr</text>
+<text x="210" y="236" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">eigenes Bettchen</text>
+<text x="210" y="264" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">im Elternschlafzimmer</text>
+<text x="210" y="292" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">Rückenlage, Schlafsack</text>
+<rect x="430" y="160" width="320" height="170" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<text x="590" y="198" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4F46E5">Danach</text>
+<text x="590" y="236" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">eigenes Bett im Kinderzimmer</text>
+<text x="590" y="264" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">oder Familienbett –</text>
+<text x="590" y="292" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">die Wahl ist zweitrangig</text>
+  <text x="400.0" y="384" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Quelle: BIÖG Sicher schlafen und Schlafvoraussetzungen. Stand: Dezember 2026</text>
+</svg>

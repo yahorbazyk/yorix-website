@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Roteiro em quatro passos para o bebê que acorda às 5 da manhã.</title>
+  <desc>Quatro caixas em sequência: escurecer o quarto (blecaute, frestas, LEDs), somar o sono e comparar com a faixa da idade, ajustar sonecas e hora de dormir, mudar a resposta da madrugada tratando 5h como noite. Faixa final: mudar uma coisa por vez; ronco, pausas na respiração ou sono excessivo de dia pedem pediatra.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Bebê acorda às 5h: roteiro em 4 passos</text>
+  <rect x="25" y="90" width="178" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="114.0" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">1. Escurecer</text>
+  <text x="114.0" y="146" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">blecaute, frestas,</text>
+  <text x="114.0" y="167" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">LEDs cobertos</text>
+  <text x="210" y="163" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#4F46E5">→</text>
+  <rect x="217" y="90" width="178" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="306.0" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">2. Somar o sono</text>
+  <text x="306.0" y="146" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">comparar com a</text>
+  <text x="306.0" y="167" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">faixa da idade</text>
+  <text x="402" y="163" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#4F46E5">→</text>
+  <rect x="409" y="90" width="178" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="498.0" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">3. Ajustar horários</text>
+  <text x="498.0" y="146" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">sonecas e hora</text>
+  <text x="498.0" y="167" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">de dormir</text>
+  <text x="594" y="163" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#4F46E5">→</text>
+  <rect x="601" y="90" width="178" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="690.0" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">4. Madrugada</text>
+  <text x="690.0" y="146" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">5h é noite: escuro,</text>
+  <text x="690.0" y="167" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">sem sala ou TV</text>
+  <rect x="25" y="280" width="750" height="90" rx="12" fill="#4F46E5" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="315" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Mude uma coisa por vez e anote a hora de acordar</text>
+  <text x="400" y="343" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">Ronco, pausas na respiração ou sono demais de dia: pediatra</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: ABSono; OMS, 2019. Atualizado em dezembro de 2026</text>
+</svg>

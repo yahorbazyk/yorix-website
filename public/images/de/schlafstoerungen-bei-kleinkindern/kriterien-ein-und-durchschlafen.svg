@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img">
+  <title>Kriterien des BIÖG für Ein- und Durchschlafstörungen bei Kleinkindern.</title>
+  <desc>Zwei Karten: Einschlafstörung mit aufwändiger Hilfe und mehr als 30 Minuten; Durchschlafstörung mit dreimal oder öfter wach und jeweils mehr als 30 Minuten. Darunter: nach dem ersten Lebensjahr, über einen Monat, mehr als fünf Nächte pro Woche.</desc>
+  <rect width="800" height="460" fill="#F7F5FF" rx="16"/>
+<text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Wann das BIÖG von einer Schlafstörung spricht</text>
+<rect x="50" y="70" width="330" height="250" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<text x="215" y="108" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#4F46E5">Einschlafstörung</text>
+<text x="215" y="150" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">nur mit aufwändiger Hilfe</text>
+<text x="215" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">einschlafen, z. B. Tragen</text>
+<text x="215" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">mehr als 30 Minuten</text>
+<rect x="420" y="70" width="330" height="250" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<text x="585" y="108" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#4F46E5">Durchschlafstörung</text>
+<text x="585" y="150" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">dreimal oder öfter</text>
+<text x="585" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">pro Nacht wach</text>
+<text x="585" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">jeweils mehr als 30 Minuten</text>
+<text x="585" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="400" fill="#1B1947">wach, Hilfe nötig</text>
+<rect x="50" y="336" width="700" height="64" rx="14" fill="#FFFFFF" stroke="#C4A35A" stroke-width="2"/>
+<text x="400" y="364" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#1B1947">Beide: nach dem 1. Lebensjahr, über einen Monat,</text>
+<text x="400" y="388" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#1B1947">in mehr als fünf Nächten pro Woche</text>
+  <text x="400.0" y="444" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Quelle: BIÖG Häufige Probleme des kindlichen Schlafs. Stand: Dezember 2026</text>
+</svg>

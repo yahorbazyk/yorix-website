@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Beistellbett als eigene sichere Fläche: Rückenlage, frei, ohne Lücke zum Elternbett.</title>
+  <desc>Seitansicht von Elternbett und fest angeschlossenem Beistellbett ohne Lücke, Baby in Rückenlage auf freier Fläche, Kissen nur im Elternbett.</desc>
+  <rect width="800" height="500" fill="#F7F5FF" rx="16"/>
+  
+  <text x="400" y="38" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Beistellbett: eigene sichere Fläche neben den Eltern</text>
+  <text x="250" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#5B567A">Elternbett</text>
+  <text x="600" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Beistellbett</text>
+  <rect x="70" y="110" width="360" height="150" rx="8" fill="#E8E6F8" stroke="#1B1947" stroke-width="2"/>
+  <rect x="100" y="130" width="100" height="44" rx="8" fill="#D4D0EA"/>
+  <rect x="230" y="130" width="100" height="44" rx="8" fill="#D4D0EA"/>
+  <text x="250" y="228" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" fill="#5B567A">Kissen bleiben im Elternbett</text>
+  <!-- flush sidecar, no gap -->
+  <rect x="430" y="120" width="280" height="140" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="3"/>
+  <ellipse cx="570" cy="185" rx="42" ry="22" fill="#EEEDFA" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="570" cy="163" r="14" fill="#EEEDFA" stroke="#4F46E5" stroke-width="2"/>
+  <text x="570" y="232" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Rückenlage, freie Fläche</text>
+  <!-- joint check -->
+  <circle cx="430" cy="190" r="16" fill="#4F46E5"/>
+  <path d="M422,190 l6,7 l12,-14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="430" y="280" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">fest, ohne Lücke</text>
+  <text x="80" y="330" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Vor dem ersten Schlaf prüfen:</text>
+  <text x="80" y="358" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" fill="#1B1947">• eigene feste Matratze, frei von Kissen, Nestchen und Wärmflaschen</text>
+  <text x="80" y="382" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" fill="#1B1947">• fest und ohne Lücke zum Elternbett, soweit die Anleitung das vorsieht</text>
+  <text x="80" y="406" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" fill="#1B1947">• Baby immer auf den Rücken legen</text>
+  <text x="400" y="470" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" fill="#5B567A">Quelle: BIÖG Sicher schlafen. Produktanleitung entscheidend für Montage. Stand: Dezember 2026.</text>
+
+</svg>

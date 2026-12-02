@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Reflexo de Moro por idade.</title>
+  <desc>Gráfico de 0 a 6 meses: o reflexo de Moro é forte ao nascer e diminui até desaparecer por volta de 4 meses; linha tracejada aos 3 meses indica retirar o cueiro antes de rolar. Caixas com o que ajuda e quando pedir avaliação.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Reflexo de Moro ao longo dos primeiros meses</text>
+  <polygon points="70.0,140 510.0,210 70.0,210" fill="#818CF8"/>
+  <line x1="70" y1="210" x2="730" y2="210" stroke="#1B1947" stroke-width="2"/>
+  <text x="70.0" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">0 m</text>
+  <text x="180.0" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">1 m</text>
+  <text x="290.0" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">2 m</text>
+  <text x="400.0" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">3 m</text>
+  <text x="510.0" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">4 m</text>
+  <text x="620.0" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">5 m</text>
+  <text x="730.0" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">6 m</text>
+  <text x="169.0" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">forte ao nascer</text>
+  <text x="510.0" y="162" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">some até ~4 meses</text>
+  <line x1="400" y1="120" x2="400" y2="210" stroke="#B4475A" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="400.0" y="112" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">retirar o cueiro (~3 meses, antes de rolar)</text>
+  <rect x="70" y="270" width="320" height="110" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="230.0" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#2F7D5B">O que ajuda</text>
+  <text x="230.0" y="326" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">cueiro só até sinais de rolar</text>
+  <text x="230.0" y="347" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">som contínuo baixo</text>
+  <text x="230.0" y="368" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">deitar com a mão no peito</text>
+  <rect x="410" y="270" width="320" height="110" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="570.0" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#B4475A">Peça avaliação se</text>
+  <text x="570.0" y="326" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">reflexo só de um lado</text>
+  <text x="570.0" y="347" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">abalos com o bebê acordado</text>
+  <text x="570.0" y="368" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">sustos fortes após 4 a 6 m</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: AAP/HealthyChildren; SBP, Nota de Alerta nº 56. Atualizado em dezembro de 2026</text>
+</svg>

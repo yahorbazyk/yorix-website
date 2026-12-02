@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Berço certificado: vão entre colchão e lateral até 30 mm, grades até 65 mm, estrado até 25 mm.</title>
+  <desc>Desenho de berço com grades e colchão. Cartões: vão entre colchão e lateral até 30 milímetros, espaço entre as grades até 65 milímetros, espaço entre estrado e laterais até 25 milímetros. Nota: o colchão deve seguir as medidas e a densidade do manual do berço.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="38" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Medidas máximas de um berço certificado</text>
+  <rect x="60" y="80" width="380" height="250" rx="8" fill="#FFFFFF" stroke="#1B1947" stroke-width="3"/>
+  <line x1="91.66666666666667" y1="80" x2="91.66666666666667" y2="260" stroke="#818CF8" stroke-width="5"/>
+  <line x1="123.33333333333334" y1="80" x2="123.33333333333334" y2="260" stroke="#818CF8" stroke-width="5"/>
+  <line x1="155.0" y1="80" x2="155.0" y2="260" stroke="#818CF8" stroke-width="5"/>
+  <line x1="186.66666666666669" y1="80" x2="186.66666666666669" y2="260" stroke="#818CF8" stroke-width="5"/>
+  <line x1="218.33333333333334" y1="80" x2="218.33333333333334" y2="260" stroke="#818CF8" stroke-width="5"/>
+  <line x1="250.0" y1="80" x2="250.0" y2="260" stroke="#818CF8" stroke-width="5"/>
+  <line x1="281.66666666666663" y1="80" x2="281.66666666666663" y2="260" stroke="#818CF8" stroke-width="5"/>
+  <line x1="313.33333333333337" y1="80" x2="313.33333333333337" y2="260" stroke="#818CF8" stroke-width="5"/>
+  <line x1="345.0" y1="80" x2="345.0" y2="260" stroke="#818CF8" stroke-width="5"/>
+  <line x1="376.6666666666667" y1="80" x2="376.6666666666667" y2="260" stroke="#818CF8" stroke-width="5"/>
+  <line x1="408.3333333333333" y1="80" x2="408.3333333333333" y2="260" stroke="#818CF8" stroke-width="5"/>
+  <rect x="66" y="260" width="340" height="34" rx="6" fill="#4F46E5"/>
+  <text x="236.0" y="283" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">colchão</text>
+  <rect x="60" y="300" width="380" height="12" fill="#5B567A"/>
+  <text x="250.0" y="352" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">estrado</text>
+  <line x1="406" y1="277" x2="440" y2="277" stroke="#B4475A" stroke-width="3"/>
+  <rect x="470" y="80" width="300" height="76" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="620" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Vão entre colchão e lateral</text>
+  <text x="620" y="140" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#B4475A">até 30 mm</text>
+  <rect x="470" y="168" width="300" height="76" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="620" y="198" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Espaço entre as grades</text>
+  <text x="620" y="228" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#818CF8">até 65 mm</text>
+  <rect x="470" y="256" width="300" height="76" rx="14" fill="#FFFFFF" stroke="#5B567A" stroke-width="2"/>
+  <text x="620" y="286" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Estrado até as laterais</text>
+  <text x="620" y="316" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#5B567A">até 25 mm</text>
+  <text x="620" y="356" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Colchão: medidas e densidade do manual</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: Inmetro, Portaria nº 143/2021 e perguntas frequentes sobre berços. Atualizado em dezembro de 2026</text>
+</svg>

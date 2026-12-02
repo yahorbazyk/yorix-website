@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Camadas de roupa para o bebê dormir conforme a noite.</title>
+  <desc>Três colunas. Noite de calor: adulto de camiseta e short; bebê de body de manga curta ou body e fralda. Noite amena: adulto de pijama leve; bebê de body de manga longa e calça ou macacão. Noite fria: adulto de pijama e moletom; bebê de body, macacão e saco de dormir. Conferir a nuca e não usar touca nem cobertor solto.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Roupa para dormir: uma camada a mais que o adulto</text>
+  <rect x="40" y="70" width="225" height="250" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="152" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#B4475A">Noite de calor</text>
+  <text x="152" y="135" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#5B567A">Adulto:</text>
+  <text x="152" y="155" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">camiseta e short</text>
+  <line x1="70" y1="172" x2="235" y2="172" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="152" y="200" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#5B567A">Bebê:</text>
+  <text x="152" y="222" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">body de manga curta</text>
+  <text x="152" y="244" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">ou body e fralda</text>
+  <text x="152" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">sem cobertor solto</text>
+  <rect x="285" y="70" width="225" height="250" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="397" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Noite amena</text>
+  <text x="397" y="135" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#5B567A">Adulto:</text>
+  <text x="397" y="155" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">pijama leve</text>
+  <line x1="315" y1="172" x2="480" y2="172" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="397" y="200" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#5B567A">Bebê:</text>
+  <text x="397" y="222" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">body de manga longa</text>
+  <text x="397" y="244" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">e calça, ou macacão</text>
+  <text x="397" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">sem cobertor solto</text>
+  <rect x="530" y="70" width="225" height="250" rx="14" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+  <text x="642" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#2F5D8A">Noite fria</text>
+  <text x="642" y="135" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#5B567A">Adulto:</text>
+  <text x="642" y="155" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">pijama e moletom</text>
+  <line x1="560" y1="172" x2="725" y2="172" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="642" y="200" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#5B567A">Bebê:</text>
+  <text x="642" y="222" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">body e macacão</text>
+  <text x="642" y="244" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">e saco de dormir</text>
+  <text x="642" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">sem cobertor solto</text>
+  <text x="400" y="355" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#2F7D5B">Confira a nuca: morna e seca está bom; suada pede menos roupa</text>
+  <text x="400" y="385" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Sem touca dentro de casa e sem roupas ou cobertores com peso</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: AAP/HealthyChildren, Back to Sleep, Tummy to Play e Tips for Dressing Your Baby. Atualizado em dezembro de 2026</text>
+</svg>

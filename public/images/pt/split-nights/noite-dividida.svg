@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Linha do tempo de uma noite dividida, com despertar longo de madrugada.</title>
+  <desc>Barra de 19h às 7h: o bebê dorme no início da noite, fica acordado cerca de 1h30 por volta das 2h e volta a dormir. Abaixo, causas mais ligadas (sono demais de dia, deitar cedo demais, soneca depois das 17h) e o que testar (encurtar a soneca longa, acordar no mesmo horário, madrugada escura e calma).</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Noite dividida: um exemplo</text>
+  <rect x="60" y="170" width="680" height="40" rx="10" fill="#818CF8"/>
+  <rect x="457" y="170" width="85" height="40" fill="#C4A35A"/>
+  <text x="60.0" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">19h</text>
+  <text x="116.66666666666666" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">20h</text>
+  <text x="173.33333333333331" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">21h</text>
+  <text x="230.0" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">22h</text>
+  <text x="286.66666666666663" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">23h</text>
+  <text x="343.3333333333333" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">0h</text>
+  <text x="400.0" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">1h</text>
+  <text x="456.6666666666667" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">2h</text>
+  <text x="513.3333333333333" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">3h</text>
+  <text x="570.0" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">4h</text>
+  <text x="626.6666666666666" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">5h</text>
+  <text x="683.3333333333334" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">6h</text>
+  <text x="740.0" y="234" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">7h</text>
+  <text x="258.33333333333337" y="156" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">dorme</text>
+  <text x="499.16666666666674" y="156" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#8A6D2B">acordado 1h30</text>
+  <text x="640.8333333333334" y="156" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">volta a dormir</text>
+  <rect x="60" y="270" width="330" height="110" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="225.0" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Causas mais ligadas</text>
+  <text x="225.0" y="326" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">sono demais de dia</text>
+  <text x="225.0" y="347" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">deitar cedo demais</text>
+  <text x="225.0" y="368" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">soneca depois das 17h</text>
+  <rect x="410" y="270" width="330" height="110" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="575.0" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#2F7D5B">O que testar</text>
+  <text x="575.0" y="326" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">encurtar a soneca longa</text>
+  <text x="575.0" y="347" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">acordar no mesmo horário</text>
+  <text x="575.0" y="368" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">madrugada escura e calma</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: ABSono, cartilha O Sono da Criança (2023); SBP, Higiene do Sono 2021. Atualizado em dezembro de 2026</text>
+</svg>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img">
+  <title>In den ersten drei Monaten 16 bis 18 Stunden Schlaf, mit drei Monaten durchschnittlich 14,5 Stunden.</title>
+  <desc>Zwei Balken: 0 bis 3 Monate 16 bis 18 Stunden gleichmäßig verteilt, 3 Monate 14,5 Stunden mit mehr Nacht- und weniger Tagschlaf.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+<text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Schlaf in den ersten Monaten</text>
+<text x="185" y="128" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#1B1947">0–3 Monate</text>
+<rect x="200" y="90" width="497.77777777777777" height="60" rx="10" fill="#4F46E5"/>
+<rect x="697.7777777777778" y="90" width="62.22222222222223" height="60" rx="10" fill="#818CF8" opacity="0.6"/>
+<text x="220" y="129" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">16–18 Std.</text>
+<text x="200" y="178" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#5B567A">gleichmäßig über Tag und Nacht</text>
+<text x="185" y="268" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#1B1947">3 Monate</text>
+<rect x="200" y="230" width="451.1111111111111" height="60" rx="10" fill="#4F46E5"/>
+<text x="220" y="269" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">14,5 Std.</text>
+<text x="200" y="318" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#5B567A">mehr Nacht, weniger Tag</text>
+<text x="400" y="380" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#5B567A">Durchschnittswerte je 24 Stunden – jedes Kind ist anders</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Quelle: BIÖG Schlafbedarf und Babyschlaf. Stand: Dezember 2026</text>
+</svg>

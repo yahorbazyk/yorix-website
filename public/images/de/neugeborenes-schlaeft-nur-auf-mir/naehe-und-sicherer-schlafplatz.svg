@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img">
+  <title>Drei Schritte: Nähe auf dir, solange du wach bist; wenn du müde wirst, ablegen; Rückenlage im eigenen Bett.</title>
+  <desc>Drei Karten mit Pfeilen: Nähe auf dir, du wirst müde und legst das Baby ab, eigenes Bett in Rückenlage im Elternschlafzimmer. Darunter: kein Kissen, kein Nestchen, keine Wärmflasche.</desc>
+  <rect width="800" height="400" fill="#F7F5FF" rx="16"/>
+<text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Nähe geben, sicher schlafen</text>
+<rect x="40" y="80" width="220" height="220" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<circle cx="150" cy="128" r="26" fill="#4F46E5"/>
+<text x="150" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">1</text>
+<text x="150" y="200" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1B1947">Nähe auf dir</text>
+<text x="150" y="236" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#5B567A">solange du wach bist</text>
+<path d="M268 190 L284 190" stroke="#C4A35A" stroke-width="4"/><path d="M282 182 L290 190 L282 198 Z" fill="#C4A35A"/>
+<rect x="290" y="80" width="220" height="220" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<circle cx="400" cy="128" r="26" fill="#4F46E5"/>
+<text x="400" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">2</text>
+<text x="400" y="200" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1B1947">Du wirst müde</text>
+<text x="400" y="236" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#5B567A">Baby ablegen</text>
+<path d="M518 190 L534 190" stroke="#C4A35A" stroke-width="4"/><path d="M532 182 L540 190 L532 198 Z" fill="#C4A35A"/>
+<rect x="540" y="80" width="220" height="220" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<circle cx="650" cy="128" r="26" fill="#4F46E5"/>
+<text x="650" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">3</text>
+<text x="650" y="200" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1B1947">Eigenes Bett</text>
+<text x="650" y="236" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#5B567A">Rückenlage,</text>
+<text x="650" y="258" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#5B567A">im Elternschlafzimmer</text>
+<text x="400" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#C4A35A">Kein Kissen, kein Nestchen, keine Wärmflasche im Bett</text>
+  <text x="400.0" y="384" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Quelle: BIÖG Babyschlaf und Sicher schlafen. Stand: Dezember 2026</text>
+</svg>

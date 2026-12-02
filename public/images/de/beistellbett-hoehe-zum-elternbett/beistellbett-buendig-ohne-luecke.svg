@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img">
+  <title>Beistellbett und Elternbett auf gleicher Höhe, fest angestellt, ohne Lücke zwischen den Matratzen.</title>
+  <desc>Eine empfohlene Anordnung: bündige Matratzenoberkanten, fest, ohne Spalt.</desc>
+  <rect width="800" height="460" fill="#F7F5FF" rx="16"/>
+  
+<text x="400" y="38" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Beistellbett und Elternbett bündig</text>
+<!-- one good setup, full width -->
+<rect x="80" y="70" width="640" height="330" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<!-- two mattresses flush same height -->
+<rect x="120" y="140" width="230" height="130" rx="6" fill="#EEEDFA" stroke="#4F46E5" stroke-width="3"/>
+<rect x="350" y="140" width="310" height="130" rx="6" fill="#E8E6F8" stroke="#4F46E5" stroke-width="3"/>
+<!-- check -->
+<circle cx="400" cy="205" r="22" fill="#4F46E5"/>
+<path d="M388,205 L397,214 L414,194" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+<text x="235" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Beistellbett</text>
+<text x="505" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Elternbett</text>
+<text x="400" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">fest angestellt, gleiche Höhe, ohne Lücke</text>
+
+  <text x="400.0" y="442" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" fill="#5B567A">Quelle: BIÖG Sicher schlafen. Stand: Dezember 2026</text>
+</svg>

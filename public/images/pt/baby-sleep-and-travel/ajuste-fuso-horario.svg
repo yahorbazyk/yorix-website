@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Ajuste do sono do bebê a um fuso de 3 horas a mais.</title>
+  <desc>Nos três dias antes da partida, a hora de dormir passa de 20h para 19h30, 19h e 18h30. No destino, a noite começa às 20h no horário local. Ao chegar, luz natural pela manhã, soneca curta e horários locais. Em diferenças de 1 a 2 horas, seguir o horário local desde o primeiro dia.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Ajuste ao fuso: viagem com 3 horas a mais</text>
+  <rect x="40" y="90" width="165" height="150" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="122" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">3 dias antes</text>
+  <text x="122" y="158" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">dormir às</text>
+  <text x="122" y="185" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">19h30</text>
+  <text x="122" y="212" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">(antes 20h)</text>
+  <line x1="205" y1="165" x2="225" y2="165" stroke="#5B567A" stroke-width="2"/>
+  <rect x="225" y="90" width="165" height="150" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="307" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">2 dias antes</text>
+  <text x="307" y="158" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">dormir às</text>
+  <text x="307" y="185" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">19h</text>
+  <text x="307" y="212" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">(antes 19h30)</text>
+  <line x1="390" y1="165" x2="410" y2="165" stroke="#5B567A" stroke-width="2"/>
+  <rect x="410" y="90" width="165" height="150" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="492" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">1 dia antes</text>
+  <text x="492" y="158" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">dormir às</text>
+  <text x="492" y="185" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">18h30</text>
+  <text x="492" y="212" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">(antes 19h)</text>
+  <line x1="575" y1="165" x2="595" y2="165" stroke="#5B567A" stroke-width="2"/>
+  <rect x="595" y="90" width="165" height="150" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="677" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#2F7D5B">Destino</text>
+  <text x="677" y="158" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">dormir às</text>
+  <text x="677" y="185" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#1B1947">20h local</text>
+  <text x="677" y="212" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">horário local</text>
+  <text x="400" y="285" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Ao chegar: luz natural de manhã, soneca curta e refeições no horário local</text>
+  <text x="400" y="315" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Diferença de 1 a 2 horas: siga o horário local desde o primeiro dia</text>
+  <text x="400" y="345" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Exemplo com hora de dormir habitual às 20h; ajuste em passos de 30 minutos</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: AAP/HealthyChildren, Tips for Safe and Stress-Free Family Travel. Atualizado em dezembro de 2026</text>
+</svg>

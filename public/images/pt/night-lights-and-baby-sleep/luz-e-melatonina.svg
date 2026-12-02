@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Uma hora de luz antes de dormir reduziu a melatonina em média 77,5% na faixa mais fraca e 86 a 89% nas mais fortes.</title>
+  <desc>Quatro barras por faixa de intensidade de luz: 77,5 por cento na luz mais fraca de 5 a 40 lux, 86,4 por cento, 89,2 por cento e 87,1 por cento na luz mais forte. Estudo com 36 crianças de 3 a 4,9 anos; em 62 por cento a melatonina seguia abaixo da metade 50 minutos depois.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="38" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">1 hora de luz antes de dormir e a melatonina</text>
+  <text x="400" y="62" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#5B567A">Queda média da melatonina por faixa de intensidade</text>
+  <text x="300" y="114" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">luz mais fraca (5–40 lux)</text>
+  <rect x="315" y="84" width="420" height="46" rx="10" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="315" y="84" width="325.5" height="46" rx="10" fill="#818CF8"/>
+  <text x="628.5" y="115" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">77,5 %</text>
+  <text x="300" y="176" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">2ª faixa</text>
+  <rect x="315" y="146" width="420" height="46" rx="10" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="315" y="146" width="362.88" height="46" rx="10" fill="#4F46E5"/>
+  <text x="665.88" y="177" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">86,4 %</text>
+  <text x="300" y="238" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">3ª faixa</text>
+  <rect x="315" y="208" width="420" height="46" rx="10" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="315" y="208" width="374.64" height="46" rx="10" fill="#4F46E5"/>
+  <text x="677.64" y="239" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">89,2 %</text>
+  <text x="300" y="300" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">luz mais forte (até 5.000 lux)</text>
+  <rect x="315" y="270" width="420" height="46" rx="10" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="315" y="270" width="365.82" height="46" rx="10" fill="#4F46E5"/>
+  <text x="668.8199999999999" y="301" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">87,1 %</text>
+  <text x="400" y="352" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">36 crianças de 3 a 4,9 anos; 62% ainda com menos da metade</text>
+  <text x="400" y="374" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">da melatonina 50 minutos depois de apagar a luz</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: Hartstein LE e cols., J Pineal Res 2022. Atualizado em dezembro de 2026</text>
+</svg>

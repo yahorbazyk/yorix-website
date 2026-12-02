@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Proporção de crianças com movimentos rítmicos para dormir, por idade.</title>
+  <desc>Gráfico de barras: até 60% dos bebês aos 9 meses mostram movimentos rítmicos para dormir; entre 2 e 3 anos a maioria para; aos 5 anos, cerca de 5% das crianças sem outras condições ainda fazem isso.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Movimentos rítmicos para dormir ao longo da idade</text>
+  <rect x="130" y="114" width="120" height="216" rx="8" fill="#4F46E5"/>
+  <text x="190" y="102.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">até 60%</text>
+  <text x="190" y="356" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">9 meses</text>
+  <path d="M330 180 L470 290" stroke="#818CF8" stroke-width="4" fill="none" stroke-dasharray="8 6"/>
+  <text x="400" y="160" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#818CF8">a maioria para</text>
+  <text x="400" y="356" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">2 a 3 anos</text>
+  <rect x="550" y="312" width="120" height="18" rx="8" fill="#4F46E5"/>
+  <text x="610" y="300.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">cerca de 5%</text>
+  <text x="610" y="356" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">5 anos</text>
+  <line x1="90" y1="330" x2="720" y2="330" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="400" y="392" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Crianças sem outras condições. Na maioria, o hábito some sozinho.</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: Cleveland Clinic; AAP/HealthyChildren, Common Childhood Habits. Atualizado em dezembro de 2026</text>
+</svg>

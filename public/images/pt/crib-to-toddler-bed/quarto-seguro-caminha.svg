@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Checklist do quarto seguro para a transição do berço para a caminha.</title>
+  <desc>Seis itens: cama baixa ou colchão no chão, grade protetora dos dois lados, portão na porta e na escada, cômodas e estantes presas à parede, redes ou grades nas janelas, sem brinquedos grandes perto da cama. Sinal para trocar: a criança sai sozinha do berço; se a borda da grade fica abaixo de três quartos da altura da criança, o berço não serve mais.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Antes da primeira noite na caminha</text>
+  <rect x="40" y="70" width="350" height="66" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <circle cx="74" cy="103" r="15" fill="#2F7D5B"/>
+  <text x="74" y="109" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="102" y="109" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Cama baixa ou colchão no chão</text>
+  <rect x="410" y="70" width="350" height="66" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <circle cx="444" cy="103" r="15" fill="#2F7D5B"/>
+  <text x="444" y="109" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="472" y="109" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Grade protetora dos dois lados</text>
+  <rect x="40" y="152" width="350" height="66" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <circle cx="74" cy="185" r="15" fill="#2F7D5B"/>
+  <text x="74" y="191" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="102" y="191" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Portão na porta e na escada</text>
+  <rect x="410" y="152" width="350" height="66" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <circle cx="444" cy="185" r="15" fill="#2F7D5B"/>
+  <text x="444" y="191" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="472" y="191" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Cômodas e estantes presas à parede</text>
+  <rect x="40" y="234" width="350" height="66" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <circle cx="74" cy="267" r="15" fill="#2F7D5B"/>
+  <text x="74" y="273" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="102" y="273" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Redes ou grades nas janelas</text>
+  <rect x="410" y="234" width="350" height="66" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <circle cx="444" cy="267" r="15" fill="#2F7D5B"/>
+  <text x="444" y="273" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="472" y="273" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Sem brinquedos grandes ao redor</text>
+  <text x="400" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Sinal para trocar: a criança consegue sair sozinha do berço.</text>
+  <text x="400" y="366" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Se a borda da grade fica abaixo de ¾ da altura da criança, o berço não serve mais.</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: AAP/HealthyChildren, Big Kid Beds (2022); SBP, Quedas. Atualizado em dezembro de 2026</text>
+</svg>

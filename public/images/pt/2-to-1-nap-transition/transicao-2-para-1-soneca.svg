@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Transição de 2 para 1 soneca em três etapas.</title>
+  <desc>Três linhas do tempo de um dia que começa às 7h. Antes: sonecas às 9h30 e às 14h30, noite às 20h. Semanas 1 e 2: uma soneca às 11h e noite às 19h. Depois: uma soneca do meio-dia às 14h30 e noite às 19h30.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Transição de 2 para 1 soneca em três etapas</text>
+  <text x="70" y="114" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Antes</text>
+  <rect x="191" y="90" width="529" height="36" rx="8" fill="#FFFFFF"/>
+  <rect x="190.66666666666666" y="90" width="528.6666666666667" height="36" rx="8" fill="none" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="292" y="90" width="51" height="36" rx="8" fill="#4F46E5"/>
+  <rect x="496" y="90" width="61" height="36" rx="8" fill="#4F46E5"/>
+  <rect x="719" y="90" width="41" height="36" rx="8" fill="#1B1947"/>
+  <text x="194.66666666666666" y="148" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">2 sonecas</text>
+  <text x="70" y="209" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Semanas 1-2</text>
+  <rect x="191" y="185" width="488" height="36" rx="8" fill="#FFFFFF"/>
+  <rect x="190.66666666666666" y="185" width="488.0" height="36" rx="8" fill="none" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="353" y="185" width="81" height="36" rx="8" fill="#4F46E5"/>
+  <rect x="679" y="185" width="81" height="36" rx="8" fill="#1B1947"/>
+  <text x="194.66666666666666" y="243" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">1 soneca + noite mais cedo</text>
+  <text x="70" y="304" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Depois</text>
+  <rect x="191" y="280" width="508" height="36" rx="8" fill="#FFFFFF"/>
+  <rect x="190.66666666666666" y="280" width="508.33333333333337" height="36" rx="8" fill="none" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="394" y="280" width="102" height="36" rx="8" fill="#4F46E5"/>
+  <rect x="699" y="280" width="61" height="36" rx="8" fill="#1B1947"/>
+  <text x="194.66666666666666" y="338" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">1 soneca perto do meio-dia</text>
+  <text x="190.66666666666666" y="375" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">7h</text>
+  <text x="272.0" y="375" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">9h</text>
+  <text x="353.33333333333337" y="375" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">11h</text>
+  <text x="434.6666666666667" y="375" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">13h</text>
+  <text x="516.0" y="375" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">15h</text>
+  <text x="597.3333333333333" y="375" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">17h</text>
+  <text x="678.6666666666666" y="375" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">19h</text>
+  <text x="760.0" y="375" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">21h</text>
+  <rect x="150" y="392" width="18" height="14" rx="3" fill="#4F46E5"/>
+  <text x="174" y="404" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">soneca</text>
+  <rect x="260" y="392" width="18" height="14" rx="3" fill="#1B1947"/>
+  <text x="284" y="404" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">noite</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: KidsHealth, Naps; ABS, O Sono da Criança e do Adolescente. Atualizado em dezembro de 2026</text>
+</svg>

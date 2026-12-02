@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Marcos dos 9 meses e o efeito no sono.</title>
+  <desc>Três quadros. Sentar e ficar em pé: o bebê acorda preso em pé; ajuda treinar descer de dia e abaixar o colchão. Estranhar e reagir à saída dos pais: o bebê chama pelos pais; ajuda uma despedida curta e presença breve. Procurar o que sumiu: brincar de esconder de dia e avisar antes de sair. Engatinhar costuma vir entre 7 e 10 meses.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Marcos dos 9 meses e o que eles mudam no sono</text>
+  <rect x="30" y="65" width="230" height="300" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="145" y="95" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Senta e fica em pé</text>
+  <text x="145" y="122" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">chega sozinho a sentar</text>
+  <text x="145" y="142" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">segura na grade e levanta</text>
+  <line x1="55" y1="170" x2="235" y2="170" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="145" y="196" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#5B567A">No sono:</text>
+  <text x="145" y="218" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">acorda preso em pé</text>
+  <line x1="55" y1="236" x2="235" y2="236" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="145" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#5B567A">O que ajuda:</text>
+  <text x="145" y="286" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#2F7D5B">treinar descer de dia</text>
+  <text x="145" y="308" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#2F7D5B">colchão na posição baixa</text>
+  <rect x="280" y="65" width="230" height="300" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="395" y="95" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Estranha e reage à saída</text>
+  <text x="395" y="122" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">tímido com estranhos</text>
+  <text x="395" y="142" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">chora quando você sai</text>
+  <line x1="305" y1="170" x2="485" y2="170" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="395" y="196" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#5B567A">No sono:</text>
+  <text x="395" y="218" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">chama pelos pais</text>
+  <line x1="305" y1="236" x2="485" y2="236" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="395" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#5B567A">O que ajuda:</text>
+  <text x="395" y="286" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#2F7D5B">despedida curta e igual</text>
+  <text x="395" y="308" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#2F7D5B">presença calma e breve</text>
+  <rect x="530" y="65" width="230" height="300" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="645" y="95" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Procura o que sumiu</text>
+  <text x="645" y="122" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">busca objetos escondidos</text>
+  <text x="645" y="142" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">ri com escondeu-achou</text>
+  <line x1="555" y1="170" x2="735" y2="170" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="645" y="196" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#5B567A">No sono:</text>
+  <text x="645" y="218" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">entende que você existe</text>
+  <line x1="555" y1="236" x2="735" y2="236" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="645" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#5B567A">O que ajuda:</text>
+  <text x="645" y="286" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#2F7D5B">brincar de esconder de dia</text>
+  <text x="645" y="308" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#2F7D5B">avisar antes de sair</text>
+  <text x="400" y="395" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Engatinhar costuma vir entre 7 e 10 meses; alguns bebês nunca engatinham</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, Cartilha de Desenvolvimento; AAP/HealthyChildren. Atualizado em dezembro de 2026</text>
+</svg>

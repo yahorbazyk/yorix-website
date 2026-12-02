@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Cálculo da idade corrigida do bebê prematuro, com exemplo.</title>
+  <desc>Fórmula: idade desde o nascimento menos as semanas que faltaram para 40 semanas. Exemplo: bebê nascido com 32 semanas, com 4 meses desde o nascimento; faltaram 8 semanas; idade corrigida de cerca de 2 meses. Use a idade corrigida para comparar o sono; dormir 6 a 8 horas seguidas pode só chegar entre 6 e 8 meses ou depois.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Como calcular a idade corrigida</text>
+  <rect x="40" y="70" width="720" height="70" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="113" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">idade desde o nascimento  −  semanas que faltaram para 40 semanas</text>
+  <text x="400" y="180" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#1B1947">Exemplo: bebê que nasceu com 32 semanas</text>
+  <rect x="60" y="200" width="200" height="90" rx="14" fill="#818CF8" stroke="#818CF8" stroke-width="2"/>
+  <text x="160" y="240" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">4 meses</text>
+  <text x="160" y="268" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF">desde o nascimento</text>
+  <rect x="300" y="200" width="200" height="90" rx="14" fill="#C4A35A" stroke="#C4A35A" stroke-width="2"/>
+  <text x="400" y="240" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">8 semanas</text>
+  <text x="400" y="268" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF">faltaram (40 − 32)</text>
+  <rect x="540" y="200" width="200" height="90" rx="14" fill="#2F7D5B" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="640" y="240" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">≈ 2 meses</text>
+  <text x="640" y="268" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF">idade corrigida</text>
+  <text x="270" y="252" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="28" font-weight="700" fill="#1B1947">−</text>
+  <text x="510" y="252" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="28" font-weight="700" fill="#1B1947">=</text>
+  <text x="400" y="330" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Use a idade corrigida para comparar o sono com tabelas.</text>
+  <text x="400" y="356" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Dormir 6 a 8 h seguidas pode só chegar entre 6 e 8 meses ou depois.</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: AAP/HealthyChildren, Preemie Sleep Patterns. Atualizado em dezembro de 2026</text>
+</svg>

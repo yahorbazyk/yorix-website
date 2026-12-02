@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img">
+  <title>Mit zwei Jahren machen 87 Prozent einen Tagschlaf, mit drei Jahren 50 Prozent.</title>
+  <desc>Zwei Balken für den Anteil der Kinder mit Tagschlaf: 87 Prozent bei zwei Jahren und 13 Stunden, 50 Prozent bei drei Jahren und 12,5 Stunden.</desc>
+  <rect width="800" height="420" fill="#F7F5FF" rx="16"/>
+<text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Anteil der Kinder mit einem Tagschlaf</text>
+<text x="150" y="130" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#1B1947">2 Jahre</text>
+<rect x="170" y="90" width="560" height="64" rx="10" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<rect x="170" y="90" width="487.2" height="64" rx="10" fill="#4F46E5"/>
+<text x="641.2" y="132" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">87 %</text>
+<text x="170" y="182" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#5B567A">13 Std. Schlaf je 24 Stunden</text>
+<text x="150" y="270" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#1B1947">3 Jahre</text>
+<rect x="170" y="230" width="560" height="64" rx="10" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<rect x="170" y="230" width="280.0" height="64" rx="10" fill="#4F46E5"/>
+<text x="434.0" y="272" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">50 %</text>
+<text x="170" y="322" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#5B567A">12,5 Std. Schlaf je 24 Stunden</text>
+<text x="400" y="372" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#C4A35A">Dazwischen liegt der Übergang – kein fester Monat</text>
+  <text x="400.0" y="404" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Quelle: BIÖG Schlafbedarf. Stand: Dezember 2026</text>
+</svg>

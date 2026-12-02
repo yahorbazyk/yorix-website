@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Comparação de berço, moisés, berço acoplado e ninho.</title>
+  <desc>Quatro colunas: berço (sim; colchão firme, folga máxima de 30 mm, grades até 65 mm), moisés (sim; base firme sem inclinação, até o limite do fabricante), berço acoplado (com cuidados; fixo à cama sem vão) e ninho na cama dos pais (não indicado). Faixa: barriga para cima, sem objetos, no quarto dos pais até 6 e de preferência 12 meses.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Onde o recém-nascido pode dormir</text>
+  <rect x="25" y="70" width="175" height="190" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="112.5" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#2F7D5B">Berço</text>
+  <text x="112.5" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">colchão firme e plano</text>
+  <text x="112.5" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">folga máx. 30 mm</text>
+  <text x="112.5" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">grades até 65 mm</text>
+  <rect x="55" y="220" width="115" height="30" rx="8" fill="#2F7D5B"/>
+  <text x="112" y="241" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">sim</text>
+  <rect x="215" y="70" width="175" height="190" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="302.5" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#2F7D5B">Moisés</text>
+  <text x="302.5" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">base firme e plana</text>
+  <text x="302.5" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">no chão ou em suporte</text>
+  <text x="302.5" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">limite do fabricante</text>
+  <rect x="245" y="220" width="115" height="30" rx="8" fill="#2F7D5B"/>
+  <text x="302" y="241" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">sim</text>
+  <rect x="405" y="70" width="175" height="190" rx="14" fill="#FFFFFF" stroke="#C4A35A" stroke-width="2"/>
+  <text x="492.5" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#C4A35A">Berço acoplado</text>
+  <text x="492.5" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">fixo à cama, sem vão</text>
+  <text x="492.5" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">colchão no nível certo</text>
+  <text x="492.5" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">bebê no colchão dele</text>
+  <rect x="435" y="220" width="115" height="30" rx="8" fill="#C4A35A"/>
+  <text x="492" y="241" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">com cuidados</text>
+  <rect x="595" y="70" width="175" height="190" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="682.5" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#B4475A">Ninho na cama</text>
+  <text x="682.5" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">superfície macia</text>
+  <text x="682.5" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">cama de adulto</text>
+  <text x="682.5" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">não indicado</text>
+  <rect x="625" y="220" width="115" height="30" rx="8" fill="#B4475A"/>
+  <text x="682" y="241" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">não</text>
+  <rect x="25" y="290" width="750" height="90" rx="12" fill="#4F46E5" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="322" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Sempre: barriga para cima, sem travesseiro, protetor ou bichinho</text>
+  <text x="400" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#FFFFFF">No quarto dos pais até 6 meses, de preferência até 12</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, Nota de Alerta nº 56; AAP/HealthyChildren; Inmetro. Atualizado em dezembro de 2026</text>
+</svg>

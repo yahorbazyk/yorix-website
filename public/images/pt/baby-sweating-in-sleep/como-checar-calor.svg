@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Onde checar se o bebê está com calor e os sinais de superaquecimento.</title>
+  <desc>Toque a nuca, o peito ou as costas; mãos e pés não servem de referência porque costumam ficar mais frios. Sinais de superaquecimento segundo a SBP: suor, pele avermelhada, bebê quente ao toque. O que fazer: tirar uma camada, deixar a cabeça descoberta, ventilar o quarto. Suor com febre, ronco ou cansaço ao mamar pede pediatra.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Bebê suado dormindo: onde checar o calor</text>
+  <rect x="40" y="70" width="340" height="150" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="210.0" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#2F7D5B">Toque aqui</text>
+  <text x="210.0" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#1B1947">nuca</text>
+  <text x="210.0" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#1B1947">peito</text>
+  <text x="210.0" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#1B1947">costas</text>
+  <rect x="420" y="70" width="340" height="150" rx="14" fill="#FFFFFF" stroke="#5B567A" stroke-width="2"/>
+  <text x="590.0" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#5B567A">Não use como referência</text>
+  <text x="590.0" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#1B1947">mãos</text>
+  <text x="590.0" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#1B1947">pés</text>
+  <text x="590.0" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#1B1947">(costumam ficar mais frios)</text>
+  <rect x="40" y="240" width="720" height="130" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="400" y="270" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#B4475A">Sinais de superaquecimento (SBP)</text>
+  <text x="400" y="298" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#1B1947">suor  •  pele avermelhada  •  quente ao toque</text>
+  <text x="400" y="328" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">O que fazer: tirar uma camada, cabeça descoberta, ventilar o quarto</text>
+  <text x="400" y="352" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Suor com febre, ronco ou cansaço ao mamar: pediatra</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, Nota de Alerta nº 56 (2023). Atualizado em dezembro de 2026</text>
+</svg>

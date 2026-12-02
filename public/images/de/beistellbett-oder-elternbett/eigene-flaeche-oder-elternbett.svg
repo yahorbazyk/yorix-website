@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img">
+  <title>Beistellbett als eigene freie Fläche, fest ohne Lücke; Elternbett mit Kissen ist nicht die empfohlene Babyfläche.</title>
+  <desc>Vergleich: eigene geeignete Fläche neben den Eltern gegen weiches Elternbett mit Kissen.</desc>
+  <rect width="800" height="480" fill="#F7F5FF" rx="16"/>
+  
+<text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Eigene Fläche oder weiches Elternbett</text>
+<rect x="40" y="70" width="340" height="350" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<rect x="420" y="70" width="340" height="350" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<!-- bedside flush -->
+<rect x="70" y="140" width="130" height="110" rx="8" fill="#EEEDFA" stroke="#4F46E5" stroke-width="3"/>
+<rect x="200" y="140" width="150" height="110" rx="8" fill="#E8E6F8" stroke="#4F46E5" stroke-width="3"/>
+<circle cx="135" cy="185" r="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="3"/>
+<text x="210" y="290" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Beistellbett</text>
+<text x="210" y="318" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">eigene freie Fläche,</text>
+<text x="210" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">fest und ohne Lücke</text>
+<!-- parent bed pillows -->
+<rect x="470" y="140" width="240" height="120" rx="10" fill="#F3E6C8" stroke="#C4A35A" stroke-width="3"/>
+<ellipse cx="530" cy="175" rx="36" ry="20" fill="#FFFFFF" stroke="#C4A35A" stroke-width="2"/>
+<ellipse cx="620" cy="175" rx="36" ry="20" fill="#FFFFFF" stroke="#C4A35A" stroke-width="2"/>
+<text x="590" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Elternbett</text>
+<text x="590" y="328" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Kissen und weiche Decken</text>
+<text x="590" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">nicht die Babyfläche</text>
+
+  <text x="400.0" y="462" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" fill="#5B567A">Quelle: BIÖG Sicher schlafen. Stand: Dezember 2026</text>
+</svg>

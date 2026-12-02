@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Linha do tempo de uma noite sem telas.</title>
+  <desc>Para uma criança de 2 a 5 anos que dorme às 20h: tela, se houver, até 18h; das 18h às 20h, brincar, banho, pijama e história sem telas; às 20h, dormir. Caixas com a recomendação da SBP e ideias práticas.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Uma noite sem telas para crianças de 2 a 5 anos</text>
+  <rect x="80" y="120" width="183" height="50" rx="8" fill="#C4A35A"/>
+  <text x="171.42857142857144" y="150" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">tela, se houver</text>
+  <rect x="263" y="120" width="366" height="50" rx="8" fill="#4F46E5"/>
+  <text x="445.7142857142857" y="150" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">sem telas: brincar, banho, pijama, história</text>
+  <rect x="629" y="120" width="91" height="50" rx="8" fill="#1B1947"/>
+  <text x="674.2857142857143" y="150" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">dormir</text>
+  <text x="80.0" y="195" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">17h</text>
+  <text x="262.8571428571429" y="195" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">18h</text>
+  <text x="445.7142857142857" y="195" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">19h</text>
+  <text x="628.5714285714286" y="195" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">20h</text>
+  <line x1="263" y1="105" x2="263" y2="180" stroke="#B4475A" stroke-width="3"/>
+  <text x="262.8571428571429" y="96" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">desligar 1 a 2 h antes</text>
+  <rect x="80" y="240" width="300" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="230.0" y="270" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Recomendação SBP</text>
+  <text x="230.0" y="296" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">sem telas antes dos 2 anos</text>
+  <text x="230.0" y="317" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">2 a 5 anos: até 1 h por dia</text>
+  <text x="230.0" y="338" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">desconectar 1 a 2 h antes</text>
+  <rect x="420" y="240" width="300" height="120" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="570.0" y="270" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#2F7D5B">Na prática</text>
+  <text x="570.0" y="296" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">aparelhos fora do quarto</text>
+  <text x="570.0" y="317" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">timer para encerrar a tela</text>
+  <text x="570.0" y="338" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">livro ou música no lugar</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, Manual de Orientação #Menos Telas #Mais Saúde, 2024. Atualizado em dezembro de 2026</text>
+</svg>

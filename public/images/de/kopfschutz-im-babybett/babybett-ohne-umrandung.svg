@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img">
+  <title>Babybett mit Kopfschutz durchgestrichen, freies Babybett mit Schlafsack und Rückenlage markiert.</title>
+  <desc>Zwei Babybetten von oben: links mit umlaufendem Polsterrand, durchgestrichen; rechts frei, Baby im Schlafsack in Rückenlage, mit Haken.</desc>
+  <rect width="800" height="420" fill="#F7F5FF" rx="16"/>
+<text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Babybett: frei statt umrandet</text>
+<rect x="70" y="80" width="300" height="230" rx="10" fill="#FFFFFF" stroke="#1B1947" stroke-width="5"/>
+<line x1="97" y1="80" x2="97" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="124" y1="80" x2="124" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="151" y1="80" x2="151" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="178" y1="80" x2="178" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="205" y1="80" x2="205" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="232" y1="80" x2="232" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="259" y1="80" x2="259" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="286" y1="80" x2="286" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="313" y1="80" x2="313" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="340" y1="80" x2="340" y2="88" stroke="#1B1947" stroke-width="3"/>
+<rect x="80" y="90" width="280" height="210" rx="18" fill="none" stroke="#818CF8" stroke-width="22" opacity="0.8"/>
+<ellipse cx="220" cy="202.8" rx="24.0" ry="40.8" fill="#818CF8"/>
+<circle cx="220" cy="150" r="16.8" fill="#F2D7C9" stroke="#5B567A" stroke-width="1.5"/>
+<path d="M90 100 L350 290 M350 100 L90 290" stroke="#B4475A" stroke-width="8" stroke-linecap="round"/>
+<text x="220" y="342" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#B4475A">mit Kopfschutz / Nestchen</text>
+<rect x="430" y="80" width="300" height="230" rx="10" fill="#FFFFFF" stroke="#1B1947" stroke-width="5"/>
+<line x1="457" y1="80" x2="457" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="484" y1="80" x2="484" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="511" y1="80" x2="511" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="538" y1="80" x2="538" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="565" y1="80" x2="565" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="592" y1="80" x2="592" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="619" y1="80" x2="619" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="646" y1="80" x2="646" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="673" y1="80" x2="673" y2="88" stroke="#1B1947" stroke-width="3"/>
+<line x1="700" y1="80" x2="700" y2="88" stroke="#1B1947" stroke-width="3"/>
+<ellipse cx="580" cy="202.8" rx="24.0" ry="40.8" fill="#818CF8"/>
+<circle cx="580" cy="150" r="16.8" fill="#F2D7C9" stroke="#5B567A" stroke-width="1.5"/>
+<circle cx="700" cy="110" r="20" fill="#4F46E5"/><path d="M690 110 L698 118 L711 102" stroke="#FFFFFF" stroke-width="4" fill="none"/>
+<text x="580" y="342" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">frei, Schlafsack, Rückenlage</text>
+  <text x="400.0" y="404" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Quelle: BIÖG Sicher schlafen und Ein sicherer Schlafplatz; BVKJ. Stand: Dezember 2026</text>
+</svg>

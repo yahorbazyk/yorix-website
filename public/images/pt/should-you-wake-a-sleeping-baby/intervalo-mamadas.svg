@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Nas primeiras semanas: no máximo 2 a 3 horas de dia e 4 horas à noite sem mamar, somando 8 a 12 mamadas em 24 horas.</title>
+  <desc>Três cartões: de dia, no máximo 2 a 3 horas sem mamar; à noite, no máximo 4 horas; em 24 horas, 8 a 12 mamadas. Nota: depois que o peso estiver bom, o pediatra costuma liberar que o bebê acorde sozinho.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="38" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Primeiras semanas: intervalo máximo sem mamar</text>
+  <rect x="40" y="80" width="225" height="200" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="3"/>
+  <text x="152" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1B1947">De dia</text>
+  <text x="152" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="46" font-weight="700" fill="#4F46E5">2–3 h</text>
+  <text x="152" y="232" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#5B567A">sem mamar, no máximo</text>
+  <rect x="290" y="80" width="225" height="200" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="3"/>
+  <text x="402" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1B1947">À noite</text>
+  <text x="402" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="46" font-weight="700" fill="#818CF8">4 h</text>
+  <text x="402" y="232" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#5B567A">sem mamar, no máximo</text>
+  <rect x="540" y="80" width="225" height="200" rx="14" fill="#FFFFFF" stroke="#C4A35A" stroke-width="3"/>
+  <text x="652" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1B1947">Em 24 horas</text>
+  <text x="652" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="46" font-weight="700" fill="#C4A35A">8–12</text>
+  <text x="652" y="232" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#5B567A">mamadas</text>
+  <rect x="40" y="300" width="720" height="80" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="400" y="332" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Depois que o peso estiver bom, o pediatra costuma liberar</text>
+  <text x="400" y="358" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#1B1947">que o bebê acorde sozinho para mamar.</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: AAP/HealthyChildren; Ministério da Saúde, Caderneta da Criança. Atualizado em dezembro de 2026</text>
+</svg>

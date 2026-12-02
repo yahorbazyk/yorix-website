@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Exemplo de dia de uma criança de 2 anos, com soneca e horário de dormir.</title>
+  <desc>Linha do dia das 6h às 21h: acorda às 7h, soneca das 12h30 às 14h30, ritual às 19h30 e noite a partir das 20h. Referências: 11 a 14 horas em 24 horas, uma soneca de 1,5 a 3,5 horas que termina antes das 17h; ritual de cerca de 30 minutos com banho, pijama, dentes e história, terminando no quarto.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Exemplo de dia aos 2 anos</text>
+  <rect x="70" y="110" width="660" height="34" rx="10" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="356" y="110" width="88" height="34" rx="8" fill="#4F46E5"/>
+  <text x="400.0" y="132" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">soneca</text>
+  <rect x="664" y="110" width="22" height="34" rx="8" fill="#C4A35A"/>
+  <rect x="686" y="110" width="44" height="34" rx="8" fill="#818CF8"/>
+  <text x="686.0" y="102" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#818CF8">ritual 19h30, noite 20h</text>
+  <text x="70.0" y="170" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">6h</text>
+  <text x="158.0" y="170" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">8h</text>
+  <text x="246.0" y="170" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">10h</text>
+  <text x="334.0" y="170" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">12h</text>
+  <text x="422.0" y="170" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">14h</text>
+  <text x="510.0" y="170" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">16h</text>
+  <text x="598.0" y="170" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">18h</text>
+  <text x="686.0" y="170" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">20h</text>
+  <circle cx="114" cy="127" r="7" fill="#2F7D5B"/>
+  <text x="114.0" y="95" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#2F7D5B">acorda 7h</text>
+  <rect x="70" y="210" width="310" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="225.0" y="240" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Referências</text>
+  <text x="225.0" y="266" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">11 a 14 h em 24 h</text>
+  <text x="225.0" y="287" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">1 soneca de 1,5 a 3,5 h</text>
+  <text x="225.0" y="308" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">soneca termina antes das 17h</text>
+  <rect x="420" y="210" width="310" height="130" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="575.0" y="240" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#2F7D5B">Ritual de cerca de 30 min</text>
+  <text x="575.0" y="266" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">banho, pijama, dentes</text>
+  <text x="575.0" y="287" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">história curta</text>
+  <text x="575.0" y="308" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">termina no quarto</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, Higiene do Sono 2021 e O sono da criança; ABSono 2023. Atualizado em dezembro de 2026</text>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Sono e mamadas do bebê na primeira semana.</title>
+  <desc>Relógio de 24 horas com sono distribuído pelo dia e pela noite (16 a 20 horas) e cerca de dez mamadas marcadas. Caixas: 8 a 12 mamadas em 24 horas, no início não passar de 2 a 3 horas de dia ou 4 à noite sem mamar; procurar atendimento se o bebê for difícil de acordar, não mamar, tiver febre ou temperatura baixa, respiração difícil ou amarelão forte.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Primeira semana: sono em blocos e 8 a 12 mamadas</text>
+  <circle cx="230" cy="225" r="140" fill="#818CF8"/>
+  <circle cx="230" cy="85" r="11" fill="#C4A35A"/>
+  <circle cx="315" cy="114" r="11" fill="#C4A35A"/>
+  <circle cx="365" cy="189" r="11" fill="#C4A35A"/>
+  <circle cx="359" cy="279" r="11" fill="#C4A35A"/>
+  <circle cx="300" cy="346" r="11" fill="#C4A35A"/>
+  <circle cx="212" cy="364" r="11" fill="#C4A35A"/>
+  <circle cx="131" cy="324" r="11" fill="#C4A35A"/>
+  <circle cx="95" cy="261" r="11" fill="#C4A35A"/>
+  <circle cx="101" cy="171" r="11" fill="#C4A35A"/>
+  <circle cx="160" cy="104" r="11" fill="#C4A35A"/>
+  <text x="230.0" y="122.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">0h</text>
+  <text x="338.0" y="230.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">6h</text>
+  <text x="230.0" y="338.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">12h</text>
+  <text x="122.0" y="230.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">18h</text>
+  <text x="230" y="219" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">sono</text>
+  <text x="230" y="243" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#FFFFFF">16 a 20 h</text>
+  <circle cx="250" cy="395" r="9" fill="#C4A35A"/>
+  <text x="265" y="400" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">= mamada (exemplo)</text>
+  <rect x="420" y="80" width="350" height="110" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="595.0" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Mamadas</text>
+  <text x="595.0" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">8 a 12 em 24 horas, livre demanda</text>
+  <text x="595.0" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">no início, não passar de 2 a 3 h</text>
+  <text x="595.0" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">de dia ou 4 h à noite sem mamar</text>
+  <rect x="420" y="210" width="350" height="150" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="595.0" y="240" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#B4475A">Procure atendimento se</text>
+  <text x="595.0" y="266" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">difícil de acordar ou não mama</text>
+  <text x="595.0" y="287" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">febre ou temperatura baixa</text>
+  <text x="595.0" y="308" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">respiração difícil</text>
+  <text x="595.0" y="329" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">amarelão forte, no 1º dia ou &gt; 2 semanas</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, O sono da criança; MS, Caderneta da Criança; AAP/HealthyChildren. Atualizado em dezembro de 2026</text>
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Roteiro em quatro perguntas para descobrir por que o bebê não dorme.</title>
+  <desc>Quatro caixas: horário (janela de sono e hora de deitar), ambiente (luz, barulho, telas, calor), associação (só dorme no colo ou mamando) e desconforto (fome, febre, dente, nariz entupido). Faixa final: mudar uma coisa por vez e avaliar em 3 a 5 dias; febre, respiração difícil ou recusa das mamadas pedem pediatra.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Bebê não dorme: 4 perguntas antes de mudar tudo</text>
+  <rect x="30" y="62" width="360" height="115" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="210.0" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">1. Horário</text>
+  <text x="210.0" y="118" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">janela longa ou curta?</text>
+  <text x="210.0" y="139" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">hora de deitar tarde?</text>
+  <rect x="410" y="62" width="360" height="115" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="590.0" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">2. Ambiente</text>
+  <text x="590.0" y="118" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">luz, barulho, telas?</text>
+  <text x="590.0" y="139" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">calor ou roupa demais?</text>
+  <rect x="30" y="192" width="360" height="115" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="210.0" y="222" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">3. Associação</text>
+  <text x="210.0" y="248" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">só dorme no colo</text>
+  <text x="210.0" y="269" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">ou mamando?</text>
+  <rect x="410" y="192" width="360" height="115" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="590.0" y="222" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">4. Desconforto</text>
+  <text x="590.0" y="248" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">fome, febre, dente,</text>
+  <text x="590.0" y="269" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">nariz entupido?</text>
+  <rect x="30" y="330" width="740" height="58" rx="12" fill="#4F46E5" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="356" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Mude uma coisa por vez e avalie em 3 a 5 dias</text>
+  <text x="400" y="378" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF">Febre, respiração difícil ou recusa das mamadas: pediatra</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, Higiene do Sono 2021; Ministério da Saúde, Caderneta da Criança. Atualizado em dezembro de 2026</text>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img">
+  <title>BIÖG-Warnlinie zu Atempausen: über 15 Sekunden oder kürzer mit Blässe oder blauen Lippen.</title>
+  <desc>Zwei Beobachtungen führen zum dringenden Arztbesuch: Pausen über 15 Sekunden oder kürzere mit starker Blässe oder blauen Lippen.</desc>
+  <rect width="800" height="480" fill="#F7F5FF" rx="16"/>
+  
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Atempausen im Schlaf: Warnlinie des BIÖG</text>
+  <rect x="40" y="70" width="340" height="200" rx="16" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="420" y="70" width="340" height="200" rx="16" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="210" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#5B567A">Beobachtung 1</text>
+  <text x="210" y="160" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="26" font-weight="700" fill="#4F46E5">über 15 Sekunden</text>
+  <text x="210" y="196" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" fill="#1B1947">Atempausen im Schlaf</text>
+  <text x="210" y="224" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" fill="#5B567A">auch ohne weitere Zeichen</text>
+  <text x="590" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#5B567A">oder Beobachtung 2</text>
+  <text x="590" y="160" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="26" font-weight="700" fill="#4F46E5">kürzere Pausen</text>
+  <text x="590" y="196" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" fill="#1B1947">mit starker Blässe</text>
+  <text x="590" y="224" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" fill="#1B1947">oder blauen Lippen</text>
+  <polygon points="400,270 388,290 412,290" fill="#4F46E5"/>
+  <rect x="180" y="290" width="440" height="56" rx="14" fill="#4F46E5"/>
+  <text x="400" y="326" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#fff">Arztbesuch dringend notwendig</text>
+  <text x="400" y="372" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" fill="#5B567A">Diese Seite ersetzt keinen Notruf, wenn das Kind nicht atmet oder nicht erweckbar wirkt.</text>
+  <text x="400" y="448" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" fill="#5B567A">Quelle: BIÖG SIDS vorbeugen. Stand: Dezember 2026.</text>
+
+</svg>

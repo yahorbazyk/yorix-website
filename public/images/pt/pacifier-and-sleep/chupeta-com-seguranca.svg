@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Seis regras para usar a chupeta no sono com segurança.</title>
+  <desc>Seis caixas: oferecer só com a amamentação firme; sem cordão nem prendedor na roupa; não insistir se o bebê recusar; se cair dormindo, não precisa recolocar; conferir as peças e trocar se rachar; limitar o uso até 1 ano. As regras de sono seguro continuam valendo.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Se a família optar pela chupeta no sono</text>
+  <rect x="30" y="70" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="145.0" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Amamentação firme</text>
+  <text x="145.0" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">antes de oferecer</text>
+  <rect x="280" y="70" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="395.0" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#B4475A">Sem cordão</text>
+  <text x="395.0" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">nem prendedor na roupa</text>
+  <rect x="530" y="70" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="645.0" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Não insistir</text>
+  <text x="645.0" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">se o bebê recusar</text>
+  <rect x="30" y="210" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="145.0" y="240" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Caiu dormindo?</text>
+  <text x="145.0" y="266" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">não precisa recolocar</text>
+  <rect x="280" y="210" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="395.0" y="240" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Conferir peças</text>
+  <text x="395.0" y="266" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">trocar se rachar</text>
+  <rect x="530" y="210" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="645.0" y="240" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Até 1 ano</text>
+  <text x="645.0" y="266" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">limite sugerido pela SBP</text>
+  <text x="400" y="370" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Barriga para cima, berço firme e vazio continuam valendo.</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, Morte Súbita do Lactente (2018) e Uso de chupeta (2023). Atualizado em dezembro de 2026</text>
+</svg>

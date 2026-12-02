@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img">
+  <title>Schlafdauer bei Vollmond etwa 1 Prozent kürzer als bei Neumond, rund fünf Minuten pro Nacht.</title>
+  <desc>Zwei Balken: Neumond 100 Prozent, Vollmond 99 Prozent. Hinweis: 5.812 Kinder im Alter von 9 bis 11 Jahren aus 12 Ländern, keine Babys; Unterschied rund fünf Minuten pro Nacht.</desc>
+  <rect width="800" height="400" fill="#F7F5FF" rx="16"/>
+<text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Vollmond und Schlafdauer bei Kindern</text>
+<text x="170" y="128" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1B1947">Neumond</text>
+<rect x="190" y="90" width="520.0" height="60" rx="10" fill="#818CF8"/>
+<text x="200" y="128" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">100 %</text>
+<text x="170" y="228" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1B1947">Vollmond</text>
+<rect x="190" y="190" width="514.8" height="60" rx="10" fill="#4F46E5"/>
+<text x="200" y="228" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">99 %</text>
+<rect x="120" y="300" width="560" height="56" rx="14" fill="#FFFFFF" stroke="#C4A35A" stroke-width="2"/>
+<text x="400" y="334" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#1B1947">Unterschied: rund 5 Minuten pro Nacht (≈ 1 %)</text>
+<text x="400" y="284" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#5B567A">5.812 Kinder, 9–11 Jahre, 12 Länder – keine Babys</text>
+  <text x="400.0" y="384" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Quelle: Chaput et al., Frontiers in Pediatrics 2016. Stand: Dezember 2026</text>
+</svg>

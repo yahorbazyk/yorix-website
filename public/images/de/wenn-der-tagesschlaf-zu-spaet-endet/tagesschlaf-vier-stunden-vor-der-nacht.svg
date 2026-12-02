@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img">
+  <title>Ab sechs Monaten typisch etwa vier Stunden Abstand zwischen dem Ende des letzten Tagschlafs und dem Nachtschlaf.</title>
+  <desc>Zeitlinie ohne konkrete Uhr: Ende Tagschlaf, etwa vier Stunden, Beginn Nachtschlaf, typisch ab sechs Monaten.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  
+<text x="400" y="38" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Tagesschlaf und Nachtschlaf</text>
+<rect x="50" y="80" width="700" height="280" rx="14" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+<!-- timeline -->
+<line x1="120" y1="200" x2="680" y2="200" stroke="#D4D0EA" stroke-width="6" stroke-linecap="round"/>
+<circle cx="180" cy="200" r="16" fill="#4F46E5"/>
+<circle cx="620" cy="200" r="16" fill="#4F46E5"/>
+<rect x="260" y="168" width="280" height="64" rx="12" fill="#EEEDFA" stroke="#4F46E5" stroke-width="3"/>
+<text x="400" y="208" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">etwa 4 Stunden Abstand</text>
+<text x="180" y="250" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Ende des</text>
+<text x="180" y="272" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">letzten Tagschlafs</text>
+<text x="620" y="250" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Beginn des</text>
+<text x="620" y="272" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Nachtschlafs</text>
+<text x="400" y="130" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">typisch ab sechs Monaten</text>
+
+  <text x="400.0" y="422" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" fill="#5B567A">Quelle: BIÖG Schlaftipps 0–12 Monate. Stand: Dezember 2026</text>
+</svg>

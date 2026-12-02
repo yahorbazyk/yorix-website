@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Organização do quarto para gêmeos dormirem com segurança.</title>
+  <desc>Planta simples: cama dos pais no centro e um berço de cada lado, cada gêmeo de barriga para cima no próprio colchão. Sim: dois berços, dois moisés ou berço duplo com divisória rígida. Não: dois bebês no mesmo colchão ou na cama dos pais.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#1B1947">Gêmeos: cada bebê no próprio espaço</text>
+  <rect x="250" y="90" width="300" height="170" rx="14" fill="#E6E3F5" stroke="#D4D0EA" stroke-width="2"/>
+  <text x="400" y="180" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#5B567A">cama dos pais</text>
+  <rect x="110" y="110" width="130" height="120" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="3"/>
+  <ellipse cx="175" cy="170" rx="22" ry="34" fill="#818CF8"/>
+  <text x="175" y="252" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#2F7D5B">berço próprio</text>
+  <rect x="560" y="110" width="130" height="120" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="3"/>
+  <ellipse cx="625" cy="170" rx="22" ry="34" fill="#818CF8"/>
+  <text x="625" y="252" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#2F7D5B">berço próprio</text>
+  <rect x="40" y="290" width="350" height="100" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="215.0" y="320" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#2F7D5B">Sim</text>
+  <text x="215.0" y="346" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">dois berços ou dois moisés</text>
+  <text x="215.0" y="367" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">berço duplo com divisória rígida</text>
+  <rect x="410" y="290" width="350" height="100" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="585.0" y="320" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#B4475A">Não</text>
+  <text x="585.0" y="346" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">dois bebês no mesmo colchão</text>
+  <text x="585.0" y="367" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">gêmeos na cama dos pais</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: SBP, Nota de Alerta nº 56; AAP/HealthyChildren. Atualizado em dezembro de 2026</text>
+</svg>

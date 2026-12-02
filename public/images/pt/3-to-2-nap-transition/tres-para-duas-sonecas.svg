@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="pt-BR">
+  <title>Comparação de um dia com três e com duas sonecas.</title>
+  <desc>Duas linhas do tempo de um bebê que acorda às 7h. Com três sonecas: 9h às 10h, 12h30 às 14h e 16h30 às 17h, noite às 20h. Com duas sonecas: 9h30 às 10h45 e 13h45 às 15h15, noite entre 19h e 19h30.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Um dia com 3 sonecas e um dia com 2 sonecas</text>
+  <text x="85" y="138" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">3 sonecas</text>
+  <rect x="170.0" y="110" width="547.8571428571429" height="44" rx="8" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="254" y="110" width="42" height="44" rx="8" fill="#4F46E5"/>
+  <rect x="402" y="110" width="63" height="44" rx="8" fill="#4F46E5"/>
+  <rect x="570" y="110" width="21" height="44" rx="8" fill="#4F46E5"/>
+  <rect x="718" y="110" width="42" height="44" rx="8" fill="#1B1947"/>
+  <text x="85" y="258" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">2 sonecas</text>
+  <rect x="170.0" y="230" width="516.25" height="44" rx="8" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="275" y="230" width="53" height="44" rx="8" fill="#4F46E5"/>
+  <rect x="454" y="230" width="63" height="44" rx="8" fill="#4F46E5"/>
+  <rect x="686" y="230" width="74" height="44" rx="8" fill="#1B1947"/>
+  <text x="580.8928571428571" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#4F46E5">3ª soneca</text>
+  <text x="738.9285714285714" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#1B1947">20h</text>
+  <text x="701.0000000000001" y="220" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#1B1947">19h a 19h30</text>
+  <text x="170.0" y="372" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">7h</text>
+  <text x="254.28571428571428" y="372" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">9h</text>
+  <text x="338.57142857142856" y="372" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">11h</text>
+  <text x="422.8571428571429" y="372" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">13h</text>
+  <text x="507.14285714285717" y="372" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">15h</text>
+  <text x="591.4285714285714" y="372" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">17h</text>
+  <text x="675.7142857142858" y="372" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">19h</text>
+  <text x="760.0" y="372" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">21h</text>
+  <text x="400" y="400" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Janelas acordadas mais longas; noite um pouco mais cedo nos primeiros dias</text>
+  <text x="400.0" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fonte: KidsHealth, Naps e Baby Sleep 8 to 12 Months; OMS, 2019. Atualizado em dezembro de 2026</text>
+</svg>
