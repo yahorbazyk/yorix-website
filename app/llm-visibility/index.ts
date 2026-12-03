@@ -12,7 +12,10 @@ export function llmsIndex() {
   }
   for (const [locale, label] of [['de', 'Deutsch'], ['es', 'Español'], ['pt', 'Português'], ['ar', 'العربية'], ['tr', 'Türkçe']]) {
     lines.push(`## ${label}`, `- [Guides](${siteUrl}/${locale}/guides.md): Browse guides in this language.`);
-    for (const article of pilots.filter((entry) => entry.locale === locale && slugs.includes(entry.slug)).slice(0, 3)) lines.push(`- [${article.heading}](${article.canonical}.md): ${article.description}`);
+    for (const slug of slugs) {
+      const article = pilots.find((entry) => entry.locale === locale && entry.slug === slug);
+      if (article) lines.push(`- [${article.heading}](${article.canonical}.md): ${article.description}`);
+    }
   }
   lines.push('## Other languages');
   for (const locale of locales.filter((value) => !['de', 'es', 'pt', 'ar', 'tr'].includes(value))) lines.push(`- [${locale} home](${siteUrl}/${locale}/index.md): App overview.`, `- [${locale} guides](${siteUrl}/${locale}/guides.md): Guide library.`);
