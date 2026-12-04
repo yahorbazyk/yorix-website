@@ -21,6 +21,13 @@ ai-train=yes`); AI crawler user agents receive 200; HTML and Markdown are
 browser integrity check answers the default `Python-urllib` agent with error
 1010, so check scripts send their own user agent.
 
+Stored logs, checked December 4 in the dashboard (Workers & Pages →
+yorix-website → Observability, search `document-access`): 12,120 events over
+the last three days, going back to December 1, and a test request sent as
+ClaudeBot at 11:49 UTC appeared with every field (`agent: ai-crawler`,
+`format: markdown-path`, `path`, `status`, `userAgent`). The wrangler OAuth
+token cannot read stored logs; use the dashboard.
+
 ## November 15, 2026 English package
 
 The owner-approved package publishes 51 English articles (12 replacements and
