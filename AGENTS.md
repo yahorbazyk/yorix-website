@@ -78,6 +78,16 @@ kill a gift already paid for. Hide the links to it, never the page.
   `NODE_OPTIONS=--dns-result-order=ipv4first`; otherwise miniflare dies with
   `fetch failed`.
 
+## Localized article packages
+
+Packages from the content author (wave zips, master archives) are imported
+with `python3 -B scripts/import-publish-package.py import <zip>`, checked
+with its `check` mode and, after the deploy, its `live` mode. The full
+workflow, including IndexNow and the Cloudflare checks, is the
+`yorix-site-publish` skill in the BabySleepCoach repository
+(`.agents/skills/yorix-site-publish/SKILL.md`); how articles are written is
+its `yorix-articles` skill. Publish only on the owner's command.
+
 ## Deploy
 
 Cloudflare Workers Builds (account `d8fb623c7f273b6064d02b397751d0f5`,
