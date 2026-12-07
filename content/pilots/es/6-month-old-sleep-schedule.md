@@ -32,7 +32,7 @@ A los 6 meses, la AEP describe unas 14 horas de sueño al día: alrededor de 12 
 
 ## Horario orientativo con 6 meses
 
-Ejemplo con dos siestas largas y una tercera corta opcional, con ventanas de 2 a 3 horas [2]:
+Ejemplo con dos siestas largas y [una tercera corta opcional](/es/3-to-2-nap-transition), con ventanas de 2 a 3 horas [2]:
 
 | Hora aproximada | Qué pasa |
 | --- | --- |

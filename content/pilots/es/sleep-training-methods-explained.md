@@ -50,7 +50,7 @@ No se trata de entrenar, sino de crear hábitos: luz de día y oscuridad de noch
 
 ### De 6 a 12 meses
 
-Lo más útil suele ser revisar siestas, horario y asociaciones para dormirse. Los pediatras de la AEPap proponen ir reduciendo la ayuda poco a poco: dejar varios chupetes en la cuna para que encuentre uno solo, dar la toma fuera del ritual o que la otra persona adulta se ocupe de algunos despertares [4]. La AEPap no recomienda la extinción antes de los 12 meses [2].
+Lo más útil suele ser revisar siestas, horario y [asociaciones para dormirse](/es/sleep-associations). Los pediatras de la AEPap proponen ir reduciendo la ayuda poco a poco: dejar varios chupetes en la cuna para que encuentre uno solo, dar la toma fuera del ritual o que la otra persona adulta se ocupe de algunos despertares [4]. La AEPap no recomienda la extinción antes de los 12 meses [2].
 
 ### Después del año
 

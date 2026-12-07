@@ -77,7 +77,7 @@ Los terrores nocturnos son típicos de la edad preescolar, con más casos entre 
 
 ## Terrores nocturnos y sonambulismo
 
-La AEPap agrupa los terrores nocturnos con el sonambulismo y los despertares confusionales: los tres ocurren en el sueño profundo de la primera parte de la noche [3]. Por eso las medidas de seguridad se parecen: puertas y escaleras protegidas, ventanas cerradas y nada en el suelo con lo que tropezar. Si tu hijo además camina dormido, coméntalo en la próxima revisión.
+La AEPap agrupa los terrores nocturnos con [el sonambulismo](/es/sleepwalking-and-sleep-talking) y los despertares confusionales: los tres ocurren en el sueño profundo de la primera parte de la noche [3]. Por eso las medidas de seguridad se parecen: puertas y escaleras protegidas, ventanas cerradas y nada en el suelo con lo que tropezar. Si tu hijo además camina dormido, coméntalo en la próxima revisión.
 
 ## Cuándo consultar
 

@@ -18,7 +18,7 @@ lang: es
 
 ## Respuesta corta
 
-Un bebé pasa de hacer muchas siestas cortas en los dos primeros meses a hacer una sola siesta después de comer hacia el año y medio. Los pediatras de Atención Primaria (AEPap) proponen como orientación tres siestas entre los 4 y los 6 meses, dos entre los 9 y los 14–18 meses y una a partir de ahí, y recuerdan que hasta los 5 años conviene darle al niño la oportunidad de dormir de día [1]. Ningún bebé tiene que encajar exactamente en la tabla: vale más una siesta de la que se despierta contento que una siesta «de manual».
+Un bebé pasa de hacer muchas siestas cortas en los dos primeros meses a hacer una sola siesta después de comer hacia el año y medio. Los pediatras de Atención Primaria (AEPap) proponen como orientación [tres siestas](/es/3-to-2-nap-transition) entre los 4 y los 6 meses, dos entre los 9 y los 14–18 meses y una a partir de ahí, y recuerdan que hasta los 5 años conviene darle al niño la oportunidad de dormir de día [1]. Ningún bebé tiene que encajar exactamente en la tabla: vale más una siesta de la que se despierta contento que una siesta «de manual».
 
 ### Cifras clave
 

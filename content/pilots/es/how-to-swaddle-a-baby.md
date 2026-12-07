@@ -36,7 +36,7 @@ En España se habla de «arrullo» o «envolver», y en México y otros países 
 
 ## Para qué sirve envolver al bebé
 
-Una revisión de la evidencia publicada por Preevid, el servicio de evidencia del Servicio Murciano de Salud, concluye que envolver parece aumentar el sueño tranquilo y que, con precauciones, el riesgo es mínimo [1]. La Escola de Salut de Sant Joan de Déu explica que la presión suave recuerda al útero y evita que los reflejos de sobresalto lo despierten [4]. Envolver no sustituye a las medidas de sueño seguro ni previene la muerte súbita: la AAP no lo recomienda como estrategia para reducir ese riesgo [6].
+Una revisión de la evidencia publicada por Preevid, el servicio de evidencia del Servicio Murciano de Salud, concluye que envolver parece aumentar el sueño tranquilo y que, con precauciones, el riesgo es mínimo [1]. La Escola de Salut de Sant Joan de Déu explica que la presión suave recuerda al útero y evita que [los reflejos de sobresalto](/es/startle-reflex-and-sleep) lo despierten [4]. Envolver no sustituye a las medidas de sueño seguro ni previene la muerte súbita: la AAP no lo recomienda como estrategia para reducir ese riesgo [6].
 
 ## Cómo envolver a un bebé paso a paso
 

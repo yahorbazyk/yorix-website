@@ -18,7 +18,7 @@ lang: es
 
 ## Respuesta corta
 
-Para dormir, viste a tu bebé con una capa más de la que llevarías tú en la misma habitación, sin gorro dentro de casa y sin mantas sueltas si puedes usar un saco de dormir [1]. La temperatura recomendada para la habitación depende de a quién preguntes: Familia y Salud (AEPap) dice 20–22 °C [2], una revisión de la AEPap en FAPap da 19–22 °C [3] y en Alemania se recomienda unos 18 °C [4]. Más que el termómetro, comprueba la nuca o el pecho del bebé: deben estar calientes, no sudados.
+Para dormir, viste a tu bebé con una capa más de la que llevarías tú en la misma habitación, sin gorro dentro de casa y sin mantas sueltas si puedes usar [un saco de dormir](/es/sleep-sacks) [1]. La temperatura recomendada para la habitación depende de a quién preguntes: Familia y Salud (AEPap) dice 20–22 °C [2], una revisión de la AEPap en FAPap da 19–22 °C [3] y en Alemania se recomienda unos 18 °C [4]. Más que el termómetro, comprueba la nuca o el pecho del bebé: deben estar calientes, no sudados.
 
 ### Cifras clave
 

@@ -41,7 +41,7 @@ No hay una edad oficial para pasar de la cuna a la cama. La AAP aconseja hacer e
 **Razones para esperar un poco:**
 
 - Duerme bien en la cuna y no intenta salir.
-- Se acerca otro cambio grande: nacimiento de un hermano, mudanza, inicio de la escuela infantil o del cole.
+- Se acerca otro cambio grande: [nacimiento de un hermano](/es/toddler-sleep-after-a-new-baby), mudanza, inicio de la escuela infantil o del cole.
 - Necesitas la cuna para el bebé que viene. En ese caso, mejor hacer el cambio unas semanas antes del parto para que no lo viva como un desplazamiento.
 
 Si tu hijo tiene ahora 18 meses, revisa también la guía del [niño de 18 meses](/es/18-month-old-sleep-schedule): a esa edad muchos solo necesitan bajar el colchón al mínimo.

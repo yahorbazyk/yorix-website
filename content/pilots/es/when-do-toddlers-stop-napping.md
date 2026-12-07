@@ -63,7 +63,7 @@ Vacaciones, viajes o un domingo con la familia pueden traer una siesta muy larga
 
 ## La siesta en la escuela infantil o el colegio
 
-En la escuela infantil la siesta suele formar parte del horario; en el colegio depende del centro: algunos la mantienen en los primeros cursos de infantil y otros la sustituyen por un rato de relajación. Si en el centro duerme y en casa no, o al revés, habla con sus educadores: lo importante es el total de horas al día. Si tu hijo tiene ahora 2 o 3 años, repasa los horarios de ejemplo de las páginas del [niño de 2 años](/es/2-year-old-sleep-schedule) y del [niño de 3 años](/es/3-year-old-sleep-schedule).
+En la [escuela infantil](/es/daycare-and-baby-sleep) la siesta suele formar parte del horario; en el colegio depende del centro: algunos la mantienen en los primeros cursos de infantil y otros la sustituyen por un rato de relajación. Si en el centro duerme y en casa no, o al revés, habla con sus educadores: lo importante es el total de horas al día. Si tu hijo tiene ahora 2 o 3 años, repasa los horarios de ejemplo de las páginas del [niño de 2 años](/es/2-year-old-sleep-schedule) y del [niño de 3 años](/es/3-year-old-sleep-schedule).
 
 ## Cuándo consultar
 

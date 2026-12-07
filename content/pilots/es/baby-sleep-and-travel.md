@@ -45,7 +45,7 @@ Las cunas que se guardan durante años no siempre cumplen las normas actuales. A
 
 ## En coche
 
-La silla del coche es para viajar, no para dormir fuera del coche. Si se duerme durante el trayecto, al llegar pásalo a la cuna o a una superficie plana en cuanto puedas [2]. En viajes largos, planifica paradas que coincidan con tomas y cambios; aprovechar una siesta para avanzar kilómetros está bien, siempre con un adulto pendiente del bebé.
+[La silla del coche](/es/baby-sleeping-in-car-seat) es para viajar, no para dormir fuera del coche. Si se duerme durante el trayecto, al llegar pásalo a la cuna o a una superficie plana en cuanto puedas [2]. En viajes largos, planifica paradas que coincidan con tomas y cambios; aprovechar una siesta para avanzar kilómetros está bien, siempre con un adulto pendiente del bebé.
 
 ## En avión
 

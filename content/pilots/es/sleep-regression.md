@@ -18,7 +18,7 @@ lang: es
 
 ## Respuesta corta
 
-«Regresión del sueño» o «crisis de sueño» es el nombre popular para unas semanas en las que un bebé que dormía relativamente bien empieza a despertarse más. Las edades que más se repiten son los 4, los 8–10, los 18 meses y los 2 años. Ninguna sociedad pediátrica española ni la AAP las usa como diagnóstico: lo que describen son cambios de desarrollo que pueden alterar el sueño, como la maduración de los ciclos hacia los 4 meses o la angustia de separación desde los 6–7 meses [1][2]. Suelen durar unas semanas y pasan sin hacer nada especial.
+«Regresión del sueño» o «crisis de sueño» es el nombre popular para unas semanas en las que un bebé que dormía relativamente bien empieza a despertarse más. Las edades que más se repiten son los 4, los 8–10, [los 18 meses](/es/sleep-regression/18-months) y [los 2 años](/es/sleep-regression/2-years). Ninguna sociedad pediátrica española ni la AAP las usa como diagnóstico: lo que describen son cambios de desarrollo que pueden alterar el sueño, como la maduración de los ciclos hacia los 4 meses o la angustia de separación desde los 6–7 meses [1][2]. Suelen durar unas semanas y pasan sin hacer nada especial.
 
 ### Cifras clave
 

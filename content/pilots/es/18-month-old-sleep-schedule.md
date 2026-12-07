@@ -18,7 +18,7 @@ lang: es
 
 ## Respuesta corta
 
-Un niño de 18 meses necesita entre 11 y 14 horas de sueño en 24 horas, siesta incluida [1][2]. Es la edad típica en la que se consolida una sola siesta después de comer: la AEP habla de dos siestas hasta los 18 meses [3] y Familia y Salud, de una única siesta a partir de entonces [4]. Si las noches se revuelven de repente, suele tener más que ver con el desarrollo y el horario que con una «regresión» con fecha fija.
+Un niño de 18 meses necesita entre 11 y 14 horas de sueño en 24 horas, siesta incluida [1][2]. Es la edad típica en la que se consolida una sola siesta después de comer: la AEP habla de dos siestas hasta los 18 meses [3] y Familia y Salud, de una única siesta a partir de entonces [4]. Si las noches se revuelven de repente, suele tener más que ver con el desarrollo y el horario que con una [«regresión»](/es/sleep-regression/18-months) con fecha fija.
 
 ### Cifras clave
 

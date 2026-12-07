@@ -49,7 +49,7 @@ La misma revisión ordena las señales por momentos [1]:
 | Intermedias | bostezos, se frota los ojos, busca el pecho o los brazos, se irrita | acostarlo ya |
 | Tardías | llanto inconsolable, cuerpo rígido | calmar primero y dormir después |
 
-Si esperas a las señales tardías, el bebé suele estar ya demasiado cansado y le costará más dormirse. Por eso conviene aprender a reconocer las primeras.
+Si esperas a las señales tardías, el bebé suele estar ya [demasiado cansado](/es/overtired-baby) y le costará más dormirse. Por eso conviene aprender a reconocer las primeras.
 
 ## Cómo usar las ventanas sin obsesionarse
 

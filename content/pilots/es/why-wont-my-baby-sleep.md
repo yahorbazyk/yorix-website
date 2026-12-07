@@ -83,7 +83,7 @@ Puede necesitar menos siestas de las que le ofreces o un ambiente más tranquilo
 
 ### ¿Le puedo dar algo natural para dormir?
 
-La AEPap desaconseja fármacos y remedios de herbolario [5], y no hay pruebas para la melatonina en menores de 6 años [1].
+La AEPap desaconseja fármacos y remedios de herbolario [5], y no hay pruebas para [la melatonina](/es/melatonin-and-childrens-sleep) en menores de 6 años [1].
 
 ### ¿Cuándo debo preocuparme?
 

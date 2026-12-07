@@ -18,7 +18,7 @@ lang: es
 
 ## Respuesta corta
 
-A los 9 meses, la OMS recomienda entre 12 y 16 horas de sueño en 24 horas [1], y la AEP sitúa la media desde los 6–7 meses en torno a 14 horas [2]. La mayoría hace dos siestas, porque la tercera suele desaparecer justo hacia esta edad [3]. Es frecuente que vuelvan los despertares: gatear, ponerse de pie y la angustia de separación coinciden en estos meses [3][4].
+A los 9 meses, la OMS recomienda entre 12 y 16 horas de sueño en 24 horas [1], y la AEP sitúa la media desde los 6–7 meses en torno a 14 horas [2]. La mayoría hace dos siestas, porque la tercera suele desaparecer justo hacia esta edad [3]. Es frecuente que vuelvan los despertares: [gatear, ponerse de pie](/es/9-month-milestones) y la angustia de separación coinciden en estos meses [3][4].
 
 ### Cifras clave
 

@@ -69,7 +69,7 @@ En México, la Secretaría de Salud de Michoacán recomienda además evitar el h
 
 ## Lo que no protege
 
-La AAP desaconseja los monitores cardiorrespiratorios domésticos para prevenir la muerte súbita y aclara que no hay pruebas de que los oxímetros de consumo la eviten [4]. Tampoco hay que fiarse de productos que prometen reducir el riesgo, como cojines posicionadores o nidos.
+La AAP desaconseja los monitores cardiorrespiratorios domésticos para prevenir la muerte súbita y aclara que no hay pruebas de que los oxímetros de consumo la eviten [4]. Tampoco hay que fiarse de productos que prometen reducir el riesgo, como [cojines posicionadores o nidos](/es/sleep-positioners-and-loungers).
 
 ## Preguntas frecuentes
 

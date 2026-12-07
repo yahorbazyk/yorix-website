@@ -38,7 +38,7 @@ En la última hora de la tarde conviene evitar juegos muy movidos y pantallas. L
 
 ### 2. Baño y masaje (opcional)
 
-La AEP incluye el baño, el masaje y una canción como parte de la rutina, terminando siempre en el dormitorio [2]. Si el baño espabila a tu bebé, pásalo a otra hora del día; no es obligatorio.
+La AEP incluye el baño, [el masaje](/es/masaje-para-dormir-al-bebe) y una canción como parte de la rutina, terminando siempre en el dormitorio [2]. Si el baño espabila a tu bebé, pásalo a otra hora del día; no es obligatorio.
 
 ### 3. Pijama, pañal y toma
 

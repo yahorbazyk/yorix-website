@@ -13,6 +13,14 @@ type (ES-ONLY here) as `LANG-ONLY`; before that, Spanish-only pages announced a
 non-existent English alternate. The nested `/es/sleep-regression/4-months` page
 gained the four-level breadcrumb through its hub.
 
+Follow-up the same day: 21 in-text links on 20 live Spanish pages (existing
+words wrapped, no wording changed) where a paragraph matched the target;
+`/es/navidad-y-fiestas-sueno-del-bebe` leads `/es/guides` until 2027-01-15
+(`seasonal` in `app/LocalizedGuidesPage.tsx`; the hub is prerendered, so the
+pin drops at the first build after that date — remove the entry then).
+`indexnow.py --url` submits pages whose body changed while their sitemap date
+did not, as with the 42 live pages that gained links.
+
 ## December 2, 2026 German and Portuguese package
 
 300 articles (German waves 3–13, Brazilian Portuguese waves 4–7) and 67

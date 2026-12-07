@@ -18,7 +18,7 @@ lang: es
 
 ## Respuesta corta
 
-Con 8 meses lo habitual es dormir entre 12 y 15 horas al día con dos siestas, aunque algunos bebés todavía hacen una tercera corta hasta los 9 meses [1]. Es una edad de despertares: la angustia de separación aparece hacia los 6–7 meses [2] y entre los 7 y los 9 meses es normal que el bebé de pecho pida más por la noche [3]. Saber por qué pasa ayuda a no cambiarlo todo por unas semanas difíciles.
+Con 8 meses lo habitual es dormir entre 12 y 15 horas al día con dos siestas, aunque algunos bebés todavía hacen [una tercera corta](/es/3-to-2-nap-transition) hasta los 9 meses [1]. Es una edad de despertares: la angustia de separación aparece hacia los 6–7 meses [2] y entre los 7 y los 9 meses es normal que el bebé de pecho pida más por la noche [3]. Saber por qué pasa ayuda a no cambiarlo todo por unas semanas difíciles.
 
 ### Cifras clave
 

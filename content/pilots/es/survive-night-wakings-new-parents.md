@@ -62,7 +62,7 @@ UNICEF recomienda dejar al bebé en un lugar seguro, como la cuna, y salir unos 
 Dos patrones confunden mucho a los padres:
 
 - **El bebé se despierta a los 30–45 minutos de acostarlo.** Suele coincidir con el final del primer ciclo de sueño. Revisar la hora de acostarse y la rutina suele ayudar más que cualquier truco.
-- **Se despierta a las 2 o 3 de la madrugada y se queda despierto una hora o más, contento.** Puede indicar que duerme demasiado de día o que se acuesta muy pronto para su necesidad de sueño. Un diario de 1–2 semanas ayuda a verlo; la guía del Ministerio recomienda al menos 15 días de diario cuando se valora un problema de sueño [4].
+- **Se despierta a las 2 o 3 de la madrugada y [se queda despierto una hora o más](/es/split-nights), contento.** Puede indicar que duerme demasiado de día o que se acuesta muy pronto para su necesidad de sueño. Un diario de 1–2 semanas ayuda a verlo; la guía del Ministerio recomienda al menos 15 días de diario cuando se valora un problema de sueño [4].
 
 ## ¿Qué dicen las recomendaciones?
 

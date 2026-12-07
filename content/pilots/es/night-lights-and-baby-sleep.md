@@ -57,7 +57,7 @@ En 1999, un estudio publicado en *Nature* encontró más miopía en niños que h
 
 ## Cuando el niño tiene miedo a la oscuridad
 
-Hacia los 2–3 años aparecen los miedos, y a esa edad la luz tiene otra función. La AEP propone dejar una pequeña luz encendida o un objeto que dé seguridad a los niños con pesadillas [8], y la AEPap, la puerta abierta con luz tenue en el pasillo [7]. Si además grita dormido sin reconocerte, puede tratarse de un terror nocturno: lo explicamos en [terrores nocturnos y pesadillas](/es/night-terrors).
+Hacia los 2–3 años aparecen [los miedos](/es/fear-of-the-dark), y a esa edad la luz tiene otra función. La AEP propone dejar una pequeña luz encendida o un objeto que dé seguridad a los niños con pesadillas [8], y la AEPap, la puerta abierta con luz tenue en el pasillo [7]. Si además grita dormido sin reconocerte, puede tratarse de un terror nocturno: lo explicamos en [terrores nocturnos y pesadillas](/es/night-terrors).
 
 ## Otros detalles del dormitorio
 

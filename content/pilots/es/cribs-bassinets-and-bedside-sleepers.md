@@ -18,7 +18,7 @@ lang: es
 
 ## Respuesta corta
 
-Para un recién nacido sirven una minicuna, un moisés, una cuna de colecho (sidecar) o una cuna normal, siempre que cumplan la normativa de seguridad y estén en la habitación de los padres. La AEP pide una cuna homologada, con al menos 60 cm de altura interior, barrotes separados entre 4,5 y 6,6 cm y un colchón firme que no deje huecos de más de 2 cm a los lados [1]. La cuna sidecar es la opción que la AEP propone para quien quiere tener al bebé cerca sin compartir la cama [2]. Lo que cambia entre unas y otras es hasta cuándo se pueden usar.
+Para un recién nacido sirven una minicuna, un moisés, una cuna de colecho (sidecar) o una cuna normal, siempre que cumplan la normativa de seguridad y estén en la habitación de los padres. La AEP pide una cuna homologada, con al menos 60 cm de altura interior, barrotes separados entre 4,5 y 6,6 cm y [un colchón firme](/es/crib-mattress-safety) que no deje huecos de más de 2 cm a los lados [1]. La cuna sidecar es la opción que la AEP propone para quien quiere tener al bebé cerca sin compartir la cama [2]. Lo que cambia entre unas y otras es hasta cuándo se pueden usar.
 
 ### Cifras clave
 
