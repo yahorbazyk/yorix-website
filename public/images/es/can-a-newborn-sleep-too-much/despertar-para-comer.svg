@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>¿Despierto a mi recién nacido para comer?</title>
+  <desc>Diagrama de decisión con tres preguntas. Si aún no ha recuperado su peso de nacimiento, despiértalo para comer. Si el pediatra pidió despertarlo, sigue su indicación. Si cuesta mucho despertarlo para comer, consulta hoy mismo. Si la respuesta a todo es no, puede dormir hasta que pida, vigilando pañales, tomas y peso.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">¿Despierto a mi recién nacido para comer?</text>
+  <rect x="40" y="70" width="470" height="58" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="275" y="105" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">¿Aún no recupera su peso de nacimiento?</text>
+  <line x1="510" y1="99" x2="560" y2="99" stroke="#5B567A" stroke-width="2"/><circle cx="560" cy="99" r="4" fill="#5B567A"/>
+  <text x="535" y="90" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#4F46E5">sí</text>
+  <rect x="565" y="74" width="205" height="50" rx="14" fill="#4F46E5" stroke="#4F46E5" stroke-width="2"/>
+  <text x="667" y="105" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Despiértalo para comer</text>
+  <line x1="275" y1="128" x2="275" y2="154" stroke="#5B567A" stroke-width="2"/><circle cx="275" cy="154" r="4" fill="#5B567A"/>
+  <text x="292" y="146" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#5B567A">no</text>
+  <rect x="40" y="156" width="470" height="58" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="275" y="191" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">¿El pediatra te pidió despertarlo?</text>
+  <line x1="510" y1="185" x2="560" y2="185" stroke="#5B567A" stroke-width="2"/><circle cx="560" cy="185" r="4" fill="#5B567A"/>
+  <text x="535" y="176" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#4F46E5">sí</text>
+  <rect x="565" y="160" width="205" height="50" rx="14" fill="#4F46E5" stroke="#4F46E5" stroke-width="2"/>
+  <text x="667" y="191" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Sigue su indicación</text>
+  <line x1="275" y1="214" x2="275" y2="240" stroke="#5B567A" stroke-width="2"/><circle cx="275" cy="240" r="4" fill="#5B567A"/>
+  <text x="292" y="232" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#5B567A">no</text>
+  <rect x="40" y="242" width="470" height="58" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="275" y="277" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">¿Cuesta mucho despertarlo para comer?</text>
+  <line x1="510" y1="271" x2="560" y2="271" stroke="#5B567A" stroke-width="2"/><circle cx="560" cy="271" r="4" fill="#5B567A"/>
+  <text x="535" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#B4475A">sí</text>
+  <rect x="565" y="246" width="205" height="50" rx="14" fill="#B4475A" stroke="#B4475A" stroke-width="2"/>
+  <text x="667" y="277" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Consulta hoy mismo</text>
+  <line x1="275" y1="300" x2="275" y2="322" stroke="#5B567A" stroke-width="2"/><circle cx="275" cy="322" r="4" fill="#5B567A"/>
+  <text x="292" y="316" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#5B567A">no</text>
+  <rect x="140" y="340" width="520" height="52" rx="14" fill="#2F7D5B" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="400" y="364" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Puede dormir hasta que pida</text>
+  <text x="400" y="383" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#FFFFFF">Vigila pañales mojados, tomas y peso en sus revisiones</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: AEP, En Familia; HealthyChildren.org (AAP). Actualizado: diciembre 2026</text>
+</svg>

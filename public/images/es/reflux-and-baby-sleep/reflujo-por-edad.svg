@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>El reflujo según la edad</title>
+  <desc>Tres etapas del reflujo en bebés: a las 2 o 3 semanas empieza a notarse; a los 4 o 5 meses llega al máximo y casi todos regurgitan; desde los 6 meses disminuye mucho al aprender a sentarse. Para dormir, siempre boca arriba y en superficie plana.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">El reflujo según la edad</text>
+  <rect x="40" y="80" width="227" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="153" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">2–3 semanas</text>
+  <text x="153" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Empieza</text>
+  <text x="153" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">a notarse</text>
+  <line x1="269" y1="195" x2="283" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="283" cy="195" r="4" fill="#5B567A"/>
+  <rect x="287" y="80" width="227" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">4–5 meses</text>
+  <text x="400" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Máxima intensidad</text>
+  <text x="400" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Casi todos</text>
+  <text x="400" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">regurgitan</text>
+  <line x1="515" y1="195" x2="529" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="529" cy="195" r="4" fill="#5B567A"/>
+  <rect x="533" y="80" width="227" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="647" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Desde 6 meses</text>
+  <text x="647" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Disminuye mucho</text>
+  <text x="647" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">al aprender</text>
+  <text x="647" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">a sentarse</text>
+  <text x="400" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Para dormir: boca arriba y en superficie plana, sin inclinar</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP). Actualizado: diciembre 2026</text>
+</svg>

@@ -104,6 +104,7 @@ En Yorix puedes anotar cuándo asoma cada diente y ver si coincide con las noche
 - [Bebé de 9 meses: cuánto duerme y siestas](/es/9-month-old-sleep-schedule)
 - [Mi bebé no quiere dormir: causas y qué hacer](/es/why-wont-my-baby-sleep)
 - [Chupete para dormir: ventajas y cuándo quitarlo](/es/pacifier-and-sleep)
+- [Bruxismo: rechinar los dientes dormido](/es/teeth-grinding-in-sleep)
 
 ## Fuentes
 

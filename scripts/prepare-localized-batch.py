@@ -64,7 +64,7 @@ for row in rows:
                 for position, crumb in enumerate(crumbs, 1):
                     crumb['position'] = position
     assert meta['canonical'] == f'https://yorix-app.com/{args.lang}/{row["slug"]}', row['slug']
-    items.append(dict(locale=args.lang, documentLanguage='pt-BR' if args.lang == 'pt' else args.lang, slug=row['slug'], type={'ADAPT': 'NEW', 'DE-ONLY': 'LANG-ONLY'}.get(row['type'], row['type']),
+    items.append(dict(locale=args.lang, documentLanguage='pt-BR' if args.lang == 'pt' else args.lang, slug=row['slug'], type='LANG-ONLY' if row['type'].endswith('-ONLY') else {'ADAPT': 'NEW'}.get(row['type'], row['type']),
                       title=meta['title'], description=meta['meta_description'], canonical=meta['canonical'], heading=heading, body=body,
                       schema=schema, date=published, readTime=read_time.format(max(1, round(len(body.split()) / 200))), category=category,
                       coverClass='from-[#1E1B4B] to-[#6366F1]'))

@@ -106,6 +106,9 @@ Yorix registra la duración de cada siesta y cada tramo de sueño nocturno. Si m
 - [Bebé llora dormido: por qué y qué hacer](/es/baby-crying-in-sleep)
 - [Bebé se despierta mucho por la noche: qué hacer](/es/survive-night-wakings-new-parents)
 - [Crisis del sueño de los 4 meses: cuánto dura](/es/sleep-regression/4-months)
+- [Bebé que duerme con los ojos abiertos](/es/baby-sleeping-with-eyes-open)
+- [Luna llena y sueño](/es/luna-llena-y-sueno-del-bebe)
+- [Por qué sonríe el bebé dormido](/es/por-que-sonrie-el-bebe-dormido)
 
 ## Fuentes
 

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Causas frecuentes de peor sueño a los 18 meses</title>
+  <desc>Cuatro tarjetas: ansiedad por separación, que puede empezar entre los 15 y los 18 meses; independencia y rabietas; paso a una sola siesta, que la mayoría hace a los 2 años; y molestias puntuales como catarros, otitis o dientes. Ayudan la rutina fija, las despedidas cortas y la misma respuesta cada noche.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Por qué duerme peor a los 18 meses</text>
+  <rect x="40" y="75" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="105" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Ansiedad por separación</text>
+  <text x="215" y="131" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Puede empezar entre</text>
+  <text x="215" y="152" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">los 15 y los 18 meses</text>
+  <rect x="410" y="75" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="585" y="105" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#818CF8">Independencia y rabietas</text>
+  <text x="585" y="131" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Dice «no» y «mío»;</text>
+  <text x="585" y="152" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">la hora de dormir es una lucha</text>
+  <rect x="40" y="225" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="215" y="255" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#818CF8">Paso a una siesta</text>
+  <text x="215" y="281" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">A los 2 años, la mayoría</text>
+  <text x="215" y="302" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">hace una sola siesta</text>
+  <rect x="410" y="225" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="585" y="255" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Molestias puntuales</text>
+  <text x="585" y="281" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Catarros, otitis, dientes:</text>
+  <text x="585" y="302" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">noches sueltas peores</text>
+  <text x="400" y="388" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Rutina fija, despedidas cortas y la misma respuesta cada noche.</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); AEP; Familia y Salud. Actualizado: diciembre 2026</text>
+</svg>

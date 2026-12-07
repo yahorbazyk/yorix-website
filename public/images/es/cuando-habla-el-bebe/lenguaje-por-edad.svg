@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Del balbuceo a las primeras frases</title>
+  <desc>Cinco etapas: a los 2 meses arrullos y sonrisas; de 4 a 7 meses balbuceo repetido; hacia los 12 meses una o dos palabras sencillas; a los 18 meses intenta al menos tres palabras además de mamá y papá; a los 2 años frases de dos palabras.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Del balbuceo a las primeras frases</text>
+  <rect x="40" y="80" width="128" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="104" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">2 m</text>
+  <text x="104" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Arrullos</text>
+  <text x="104" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Sonrisas</text>
+  <line x1="170" y1="195" x2="184" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="184" cy="195" r="4" fill="#5B567A"/>
+  <rect x="188" y="80" width="128" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="252" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">4–7 m</text>
+  <text x="252" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Balbuceo</text>
+  <text x="252" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">ba, da</text>
+  <line x1="318" y1="195" x2="332" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="332" cy="195" r="4" fill="#5B567A"/>
+  <rect x="336" y="80" width="128" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">12 m</text>
+  <text x="400" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">1–2</text>
+  <text x="400" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">palabras</text>
+  <line x1="466" y1="195" x2="480" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="480" cy="195" r="4" fill="#5B567A"/>
+  <rect x="484" y="80" width="128" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="548" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">18 m</text>
+  <text x="548" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">3 palabras</text>
+  <text x="548" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">o más</text>
+  <line x1="614" y1="195" x2="628" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="628" cy="195" r="4" fill="#5B567A"/>
+  <rect x="632" y="80" width="128" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="696" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">2 años</text>
+  <text x="696" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Frases de</text>
+  <text x="696" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">2 palabras</text>
+  <text x="400" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Si pierde palabras que ya decía, consulta sin esperar</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); CDC. Actualizado: diciembre 2026</text>
+</svg>

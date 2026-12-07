@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>El sueño a los 4 años en cifras</title>
+  <desc>Cuatro tarjetas: de 10 a 13 horas de sueño en 24 horas según la AAP; la AEP cita de 10 a 12 horas; muchos niños ya no hacen siesta; pantallas apagadas como mínimo 60 minutos antes de acostarse.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">El sueño a los 4 años en cifras</text>
+  <rect x="40" y="75" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#4F46E5">10–13 h</text>
+  <text x="215" y="173" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">en 24 horas (AAP)</text>
+  <rect x="410" y="75" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="585" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#4F46E5">10–12 h</text>
+  <text x="585" y="173" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">según la AEP</text>
+  <rect x="40" y="225" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="287" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#4F46E5">Sin siesta</text>
+  <text x="215" y="323" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">en muchos niños de esta edad</text>
+  <rect x="410" y="225" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="585" y="287" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#4F46E5">60 min antes</text>
+  <text x="585" y="323" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">de la cama, pantallas apagadas</text>
+  <text x="400" y="395" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Horario fijo y rutina tranquila</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); AEP; Nemours KidsHealth. Actualizado: diciembre 2026</text>
+</svg>

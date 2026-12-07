@@ -106,6 +106,8 @@ Yorix registra los días con y sin siesta y la hora a la que se duerme por la no
 - [Niño de 3 años: cuánto duerme y siesta](/es/3-year-old-sleep-schedule)
 - [Siestas del bebé por edad: cuántas y cuánto duran](/es/baby-nap-schedule-by-age)
 - [¿A qué hora debe dormir un bebé? Por edad](/es/what-time-should-baby-go-to-bed)
+- [Una o dos siestas a los 15 meses](/es/15-month-old-sleep-schedule)
+- [Guardería y siestas](/es/daycare-and-baby-sleep)
 
 ## Fuentes
 

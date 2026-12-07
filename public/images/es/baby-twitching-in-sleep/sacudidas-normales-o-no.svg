@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Sacudidas al dormir: normales o no</title>
+  <desc>Comparación en dos columnas. Sacudidas normales: paran al despertarlo, ojos cerrados o con movimientos bajo los párpados, respiración normal, color rosado, después sigue durmiendo. Señales de consulta urgente: siguen estando despierto, ojos desviados de forma mantenida, pausas al respirar, pálido, morado o grisáceo, muy adormilado o flojo.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Sacudidas al dormir: normales o no</text>
+  <rect x="40" y="70" width="350" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#4F46E5">Normales</text>
+  <text x="215" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Paran al despertarlo</text>
+  <text x="215" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Ojos cerrados o moviéndose</text>
+  <text x="215" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Respiración normal</text>
+  <text x="215" y="189" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Color rosado</text>
+  <text x="215" y="210" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Luego sigue durmiendo</text>
+  <rect x="410" y="70" width="350" height="230" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="585" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#B4475A">Piden consulta urgente</text>
+  <text x="585" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Siguen despierto</text>
+  <text x="585" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Ojos desviados, fijos</text>
+  <text x="585" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Pausas al respirar</text>
+  <text x="585" y="189" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Pálido, morado o grisáceo</text>
+  <text x="585" y="210" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Muy adormilado o flojo</text>
+  <text x="400" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Si dudas, llama a emergencias: 911, 123 o 112</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: AEPap; Valley Children's; HealthyChildren.org (AAP). Actualizado: diciembre 2026</text>
+</svg>

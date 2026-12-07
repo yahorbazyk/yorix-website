@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Las primeras semanas de un recién nacido en cifras</title>
+  <desc>Cuatro tarjetas: de 14 a 17 horas de sueño al día; de 8 a 12 tomas en 24 horas; 5 o 6 pañales mojados o más desde el día 4 o 5; 14 días para recuperar el peso de nacimiento.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Las primeras semanas en cifras</text>
+  <rect x="40" y="80" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="142" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="34" font-weight="700" fill="#4F46E5">14 a 17 h</text>
+  <text x="215" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">de sueño al día</text>
+  <rect x="410" y="80" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="585" y="142" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="34" font-weight="700" fill="#4F46E5">8 a 12</text>
+  <text x="585" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">tomas en 24 horas</text>
+  <rect x="40" y="230" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="292" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="34" font-weight="700" fill="#4F46E5">5 o 6+</text>
+  <text x="215" y="328" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">pañales mojados desde el día 4 o 5</text>
+  <rect x="410" y="230" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="585" y="292" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="34" font-weight="700" fill="#4F46E5">14 días</text>
+  <text x="585" y="328" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">para recuperar el peso de nacimiento</text>
+  <text x="400" y="395" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Cada bebé tiene su ritmo: el pediatra valora la evolución en cada revisión.</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); AEP, En Familia. Actualizado: diciembre 2026</text>
+</svg>

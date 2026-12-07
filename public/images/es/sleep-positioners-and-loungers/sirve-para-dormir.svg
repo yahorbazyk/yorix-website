@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>¿Sirve para dormir?</title>
+  <desc>Seis tarjetas. No sirven para dormir: posicionador o cuña, nido o reposabebés, sillita inclinada, almohada de lactancia, columpio o mecedora. Sí sirve: cuna, moisés o corral con colchón firme. Siempre boca arriba, en superficie firme, plana y sin inclinación.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">¿Sirve para dormir?</text>
+  <rect x="40" y="75" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <circle cx="155" cy="115" r="20" fill="#B4475A"/>
+  <text x="155" y="122" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">No</text>
+  <text x="155" y="167" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Posicionador o cuña</text>
+  <rect x="285" y="75" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <circle cx="400" cy="115" r="20" fill="#B4475A"/>
+  <text x="400" y="122" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">No</text>
+  <text x="400" y="167" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Nido o reposabebés</text>
+  <rect x="530" y="75" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <circle cx="645" cy="115" r="20" fill="#B4475A"/>
+  <text x="645" y="122" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">No</text>
+  <text x="645" y="167" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Sillita inclinada</text>
+  <rect x="40" y="215" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <circle cx="155" cy="255" r="20" fill="#B4475A"/>
+  <text x="155" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">No</text>
+  <text x="155" y="307" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Almohada de lactancia</text>
+  <rect x="285" y="215" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <circle cx="400" cy="255" r="20" fill="#B4475A"/>
+  <text x="400" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">No</text>
+  <text x="400" y="307" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Columpio o mecedora</text>
+  <rect x="530" y="215" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <circle cx="645" cy="255" r="20" fill="#2F7D5B"/>
+  <text x="645" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Sí</text>
+  <text x="645" y="307" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Cuna, moisés o corral</text>
+  <text x="400" y="380" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Siempre boca arriba, en superficie firme, plana y sin inclinación</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: FDA; HealthyChildren.org (AAP); NICHD. Actualizado: diciembre 2026</text>
+</svg>

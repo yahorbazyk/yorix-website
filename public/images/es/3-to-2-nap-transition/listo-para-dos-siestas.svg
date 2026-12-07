@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>¿Listo para dejar la tercera siesta?</title>
+  <desc>Lista de cuatro señales repetidas varios días: juega o protesta y no se duerme en la tercera siesta; si la hace, de noche tarda mucho en dormirse; las dos primeras siestas se alargan y no queda hueco; despierta antes por la mañana o tiene despertares nuevos. Suele pasar entre los 6 y los 9 meses.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">¿Listo para dejar la tercera siesta?</text>
+  <rect x="110" y="66" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="86" r="12" fill="#2F7D5B"/>
+  <text x="146" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">No se duerme en la tercera siesta</text>
+  <rect x="110" y="115" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="135" r="12" fill="#2F7D5B"/>
+  <text x="146" y="141" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="141" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Con ella, tarda en dormirse de noche</text>
+  <rect x="110" y="164" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="184" r="12" fill="#2F7D5B"/>
+  <text x="146" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Las dos primeras siestas se alargan</text>
+  <rect x="110" y="213" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="233" r="12" fill="#2F7D5B"/>
+  <text x="146" y="239" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="239" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Despierta antes o tiene despertares nuevos</text>
+  <text x="400" y="288" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">Suele pasar entre los 6 y los 9 meses</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: Familia y Salud; Nemours KidsHealth. Actualizado: diciembre 2026</text>
+</svg>

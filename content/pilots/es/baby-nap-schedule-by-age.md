@@ -106,6 +106,8 @@ Con Yorix registras cada siesta, su duración y la hora de acostarse por la noch
 - [¿Cuántas horas duerme un bebé? Tabla por edad](/es/how-much-sleep-does-a-baby-need)
 - [Bebé de 10 meses: sueño, siestas y despertares](/es/10-month-old-sleep-schedule)
 - [Bebé de 1 año: cuánto duerme y siestas](/es/12-month-old-sleep-schedule)
+- [Paso de 3 a 2 siestas](/es/3-to-2-nap-transition)
+- [Cuándo despertarlo de la siesta](/es/should-you-wake-a-baby-from-a-nap)
 
 ## Fuentes
 

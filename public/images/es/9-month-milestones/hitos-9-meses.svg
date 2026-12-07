@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Hitos de los 9 meses por área</title>
+  <desc>Seis tarjetas con hitos de los 9 meses: se sienta solo largos ratos, se pone de pie agarrado a los muebles, pinza con pulgar e índice, busca lo que escondes, entiende el no e imita, desconfía de extraños. Consultar si no se sienta sin ayuda, no balbucea o no responde a su nombre.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Hitos de los 9 meses por área</text>
+  <rect x="40" y="75" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="155" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Postura</text>
+  <text x="155" y="153" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Se sienta solo largos ratos</text>
+  <rect x="285" y="75" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="400" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">De pie</text>
+  <text x="400" y="153" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Se para agarrado a muebles</text>
+  <rect x="530" y="75" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="645" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Manos</text>
+  <text x="645" y="153" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Pinza con pulgar e índice</text>
+  <rect x="40" y="215" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="155" y="260" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Pensamiento</text>
+  <text x="155" y="293" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Busca lo que escondes</text>
+  <rect x="285" y="215" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="260" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Lenguaje</text>
+  <text x="400" y="293" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Entiende el «no» e imita</text>
+  <rect x="530" y="215" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="645" y="260" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Emociones</text>
+  <text x="645" y="293" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Desconfía de extraños</text>
+  <text x="400" y="380" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">Consulta si no se sienta sin ayuda, no balbucea o no responde a su nombre</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: MedlinePlus; UNICEF. Actualizado: diciembre 2026</text>
+</svg>

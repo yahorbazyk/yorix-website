@@ -103,6 +103,16 @@ Cuando varias personas cuidan del bebé (padres, abuelos, niñera), Yorix les pe
 - [Cuna colecho, minicuna o cuna: cuál elegir](/es/cribs-bassinets-and-bedside-sleepers)
 - [Cómo vestir al bebé para dormir y temperatura](/es/how-to-dress-baby-for-sleep)
 - [Chupete para dormir: ventajas y cuándo quitarlo](/es/pacifier-and-sleep)
+- [Monitor para bebé y sueño seguro](/es/baby-monitors-and-safe-sleep)
+- [Dormir en la silla del auto](/es/baby-sleeping-in-car-seat)
+- [Sueño seguro con los abuelos](/es/bebe-duerme-con-los-abuelos)
+- [Colchón de cuna seguro](/es/crib-mattress-safety)
+- [¿es segura la hamaca para dormir?](/es/hamaca-para-bebe-es-segura)
+- [Señales de alarma en el sueño](/es/senales-de-alarma-en-el-sueno-del-bebe)
+- [Posicionadores y nidos: por qué no son seguros](/es/sleep-positioners-and-loungers)
+- [Saco de dormir seguro](/es/sleep-sacks)
+- [Gemelos y sueño seguro](/es/twins-and-sleep)
+- [Cuándo puede dormir con cobija](/es/when-can-baby-sleep-with-a-blanket)
 
 ## Fuentes
 

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Chuparse el dedo según la edad</title>
+  <desc>Cuatro etapas. De 0 a 12 meses: es normal para calmarse. De 1 a 3 años: sobre todo al dormir; observa sin presionar. De 3 a 4 años: muchos lo dejan solos; si succiona fuerte, empieza a ayudar. De 5 a 6 años: se acercan los dientes permanentes; háblalo con él y con el odontólogo.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Chuparse el dedo según la edad</text>
+  <rect x="40" y="80" width="165" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="122" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">0–12 m</text>
+  <text x="122" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Normal para</text>
+  <text x="122" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">calmarse</text>
+  <line x1="207" y1="195" x2="221" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="221" cy="195" r="4" fill="#5B567A"/>
+  <rect x="225" y="80" width="165" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="308" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">1–3 años</text>
+  <text x="308" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Sobre todo</text>
+  <text x="308" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">al dormir</text>
+  <text x="308" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Sin presionar</text>
+  <line x1="392" y1="195" x2="406" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="406" cy="195" r="4" fill="#5B567A"/>
+  <rect x="410" y="80" width="165" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="492" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">3–4 años</text>
+  <text x="492" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Muchos lo</text>
+  <text x="492" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">dejan solos</text>
+  <line x1="577" y1="195" x2="591" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="591" cy="195" r="4" fill="#5B567A"/>
+  <rect x="595" y="80" width="165" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="678" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">5–6 años</text>
+  <text x="678" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Dientes</text>
+  <text x="678" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">permanentes</text>
+  <text x="678" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Odontólogo</text>
+  <text x="400" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Sin castigos ni regaños</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: MedlinePlus; HealthyChildren.org (AAP). Actualizado: diciembre 2026</text>
+</svg>

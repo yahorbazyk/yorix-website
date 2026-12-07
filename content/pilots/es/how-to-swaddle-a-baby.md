@@ -102,6 +102,9 @@ Yorix te permite anotar cuándo dejas de envolver a tu bebé y ver cómo cambian
 - [Cómo vestir al bebé para dormir y temperatura](/es/how-to-dress-baby-for-sleep)
 - [¿Cuánto duerme un recién nacido? Lo normal](/es/newborn-sleep-schedule)
 - [Bebé de 2 meses: cuánto duerme y siestas](/es/2-month-old-sleep-schedule)
+- [Método de las 5 S](/es/5-s-soothing-a-crying-baby)
+- [Saco de dormir con brazos libres](/es/sleep-sacks)
+- [Reflejo de Moro](/es/startle-reflex-and-sleep)
 
 ## Fuentes
 

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Qué hacer ante las rabietas a los 18 meses</title>
+  <desc>Dos columnas. Para prevenir y calmar: comida a mano si hay hambre, priorizar la siesta, ofrecer dos opciones, distraer, elogiar lo que hace bien y turnarte con otro adulto. Intervén siempre si hay peligro físico o si pega o muerde. Las rabietas son más frecuentes entre 1 y 3 años.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Rabietas a los 18 meses: qué hacer</text>
+  <rect x="40" y="75" width="350" height="200" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="105" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Para prevenir y calmar</text>
+  <text x="215" y="131" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Comida a mano si hay hambre</text>
+  <text x="215" y="152" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Priorizar la siesta</text>
+  <text x="215" y="173" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Ofrecer dos opciones</text>
+  <text x="215" y="194" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Distraer: otro cuarto, una canción</text>
+  <text x="215" y="215" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Elogiar lo que hace bien</text>
+  <text x="215" y="236" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Turnarte con otro adulto</text>
+  <rect x="410" y="75" width="350" height="200" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="585" y="105" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#B4475A">Intervén siempre si</text>
+  <text x="585" y="131" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Hay peligro físico,</text>
+  <text x="585" y="152" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">por ejemplo, corre hacia la calle</text>
+  <text x="585" y="173" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947"></text>
+  <text x="585" y="194" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Pega o muerde:</text>
+  <text x="585" y="215" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">detenlo y deja claro</text>
+  <text x="585" y="236" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">que no está permitido</text>
+  <text x="400" y="320" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Las rabietas son más frecuentes entre 1 y 3 años y suelen calmarse después.</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP), Consejos para sobrevivir las rabietas. Actualizado: diciembre 2026</text>
+</svg>

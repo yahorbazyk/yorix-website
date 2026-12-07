@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Colchón de cuna: la prueba del hueco</title>
+  <desc>Esquema de una cuna vista desde arriba con el colchón y el hueco con el lateral marcado en rojo. El hueco máximo es de 2 cm según la AEP y la SAP, o dos dedos según Texas Children's. Presiona el centro y los bordes: debe recuperar su forma. Encima, solo una sábana ajustable.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Colchón de cuna: la prueba del hueco</text>
+  <rect x="120" y="110" width="560" height="180" rx="6" fill="#FFFFFF" stroke="#1B1947" stroke-width="3"/>
+  <rect x="140" y="150" width="470" height="120" rx="6" fill="#818CF8" stroke="#818CF8" stroke-width="2"/>
+  <text x="375" y="215" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Colchón firme</text>
+  <line x1="610" y1="160" x2="660" y2="160" stroke="#B4475A" stroke-width="3"/>
+  <text x="635" y="145" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#B4475A">hueco</text>
+  <text x="400" y="325" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Máximo 2 cm (AEP, SAP) o dos dedos (Texas Children's)</text>
+  <text x="400" y="352" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Presiona el centro y los bordes: debe recuperar su forma enseguida</text>
+  <text x="400" y="378" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">Encima, solo una sábana ajustable</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: AEP, En Familia; SAP (2016); Texas Children's Hospital; KidsHealth. Actualizado: diciembre 2026</text>
+</svg>

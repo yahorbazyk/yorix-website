@@ -111,6 +111,8 @@ Yorix suma la siesta y la noche y te muestra el total de 24 horas. Si tu hijo de
 - [Niño de 3 años: cuánto duerme y siesta](/es/3-year-old-sleep-schedule)
 - [¿Hasta qué edad duermen siesta los niños?](/es/when-do-toddlers-stop-napping)
 - [Terrores nocturnos en niños: qué hacer](/es/night-terrors)
+- [Desarrollo del niño de 2 años](/es/desarrollo-nino-2-anos)
+- [Regresión del sueño a los 2 años](/es/sleep-regression/2-years)
 
 ## Fuentes
 

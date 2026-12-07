@@ -111,6 +111,7 @@ Si decides probar una técnica, Yorix te permite anotar cada noche cuánto tard�
 - [Rutina para dormir al bebé: pasos y ejemplos](/es/bedtime-routine-for-baby)
 - [Mi bebé solo duerme en brazos: qué hacer](/es/contact-naps)
 - [¿Cuándo duermen los bebés toda la noche?](/es/when-do-babies-sleep-through-the-night)
+- [Enseñar a dormir solo sin dejarlo llorar](/es/self-soothing)
 
 ## Fuentes
 

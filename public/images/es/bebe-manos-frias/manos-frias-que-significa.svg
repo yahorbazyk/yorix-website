@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Manos frías: qué significa</title>
+  <desc>Comparación en dos columnas. Normal: manos y pies fríos con la nuca tibia; manos y pies levemente azulados que mejoran al calentarlo en recién nacidos. Revisar: nuca o pecho fríos significan frío; piel colorada y sudor significan calor; labios, lengua o cara azulados que no mejoran requieren atención médica urgente.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Manos frías: qué significa</text>
+  <rect x="40" y="70" width="350" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#4F46E5">Suele ser normal</text>
+  <text x="215" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Manos y pies fríos</text>
+  <text x="215" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">con la nuca tibia</text>
+  <text x="215" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Azulado leve que mejora</text>
+  <text x="215" y="189" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">al calentarlo (recién nacido)</text>
+  <rect x="410" y="70" width="350" height="230" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="585" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#B4475A">Revisa</text>
+  <text x="585" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Nuca o pecho fríos: frío</text>
+  <text x="585" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Piel colorada y sudor: calor</text>
+  <text x="585" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Labios, lengua o cara azules</text>
+  <text x="585" y="189" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">que no mejoran: urgencias</text>
+  <text x="400" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Toca siempre la nuca o el pecho, no las manos</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: Valley Children's; HealthyChildren.org (AAP). Actualizado: diciembre 2026</text>
+</svg>

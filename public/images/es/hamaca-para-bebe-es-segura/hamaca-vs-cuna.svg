@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Hamaca o cuna para dormir</title>
+  <desc>Comparación en dos columnas. Hamaca: curva con la barbilla sobre el pecho, puede voltearse boca abajo, la tela puede taparle la cara, riesgo de caídas, solo despierto y vigilado. Cuna o moisés: superficie firme y plana, siempre boca arriba, solo una sábana ajustable, sin mantas ni chichoneras, en tu cuarto los primeros meses. Si se duerme en la hamaca, pasarlo a la cuna cuanto antes.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Hamaca o cuna para dormir</text>
+  <rect x="40" y="70" width="350" height="200" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="215" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#B4475A">Hamaca</text>
+  <text x="215" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Curva: barbilla sobre el pecho</text>
+  <text x="215" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Puede voltearse boca abajo</text>
+  <text x="215" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">La tela puede tapar la cara</text>
+  <text x="215" y="189" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Riesgo de caídas</text>
+  <text x="215" y="210" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Solo despierto y vigilado</text>
+  <rect x="410" y="70" width="350" height="200" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="585" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#2F7D5B">Cuna o moisés</text>
+  <text x="585" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Superficie firme y plana</text>
+  <text x="585" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Siempre boca arriba</text>
+  <text x="585" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Solo una sábana ajustable</text>
+  <text x="585" y="189" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Sin mantas ni chichoneras</text>
+  <text x="585" y="210" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">En tu cuarto los primeros meses</text>
+  <text x="400" y="320" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Si se duerme en la hamaca, pásalo a su cuna cuanto antes</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: Red Nose Australia; Gobierno de Queensland; NICHD; HealthyChildren.org (AAP). Actualizado: diciembre 2026</text>
+</svg>

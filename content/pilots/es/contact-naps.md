@@ -104,6 +104,8 @@ Yorix te deja añadir una nota a cada siesta, por ejemplo si fue en brazos, en e
 - [Rutina para dormir al bebé: pasos y ejemplos](/es/bedtime-routine-for-baby)
 - [Muerte súbita del lactante: sueño seguro](/es/safe-sleep-for-babies)
 - [Crisis del sueño de los 4 meses: cuánto dura](/es/sleep-regression/4-months)
+- [Siestas fuera de casa](/es/naps-on-the-go)
+- [Porteo y sueño](/es/porteo-y-sueno)
 
 ## Fuentes
 

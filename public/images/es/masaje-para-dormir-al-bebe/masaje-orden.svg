@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Masaje antes de dormir: un orden sencillo</title>
+  <desc>Lista de seis zonas en orden: piernas y pies; barriga, en círculos en el sentido de las agujas del reloj; pecho y brazos; manos; espalda; cara y cabeza solo si le gusta. Para si llora, se tensa o aparta la mirada.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Masaje antes de dormir: un orden sencillo</text>
+  <rect x="110" y="66" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="86" r="12" fill="#2F7D5B"/>
+  <text x="146" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">•</text>
+  <text x="420" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Piernas y pies</text>
+  <rect x="110" y="115" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="135" r="12" fill="#2F7D5B"/>
+  <text x="146" y="141" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">•</text>
+  <text x="420" y="141" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Barriga: círculos lentos</text>
+  <rect x="110" y="164" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="184" r="12" fill="#2F7D5B"/>
+  <text x="146" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">•</text>
+  <text x="420" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Pecho y brazos</text>
+  <rect x="110" y="213" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="233" r="12" fill="#2F7D5B"/>
+  <text x="146" y="239" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">•</text>
+  <text x="420" y="239" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Manos</text>
+  <rect x="110" y="262" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="282" r="12" fill="#2F7D5B"/>
+  <text x="146" y="288" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">•</text>
+  <text x="420" y="288" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Espalda</text>
+  <rect x="110" y="311" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="331" r="12" fill="#2F7D5B"/>
+  <text x="146" y="337" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">•</text>
+  <text x="420" y="337" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Cara y cabeza, solo si le gusta</text>
+  <text x="400" y="386" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">Para si llora, se tensa o aparta la mirada</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); AEP. Actualizado: diciembre 2026</text>
+</svg>

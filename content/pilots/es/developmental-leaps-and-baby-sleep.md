@@ -94,6 +94,9 @@ Con Yorix puedes anotar los días de más llanto, peor sueño y las nuevas habil
 - [Crisis de lactancia: cuándo y cuánto duran](/es/crisis-de-lactancia)
 - [Bebé de 8 meses: sueño y angustia de separación](/es/8-month-old-sleep-schedule)
 - [Crisis del sueño de los 4 meses: cuánto dura](/es/sleep-regression/4-months)
+- [Cuándo camina](/es/cuando-camina-el-bebe)
+- [Cuándo gatea](/es/cuando-gatea-el-bebe)
+- [Desarrollo del bebé mes a mes](/es/desarrollo-del-bebe-mes-a-mes)
 
 ## Fuentes
 

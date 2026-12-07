@@ -102,6 +102,7 @@ Yorix registra cuándo se despierta tu bebé, cuánto duran sus siestas y a qué
 - [Bebé de 3 meses: cuánto duerme y siestas](/es/3-month-old-sleep-schedule)
 - [Bebé de 5 meses: sueño, siestas y noches](/es/5-month-old-sleep-schedule)
 - [Ventanas de sueño del bebé: tabla por edad](/es/wake-windows-by-age)
+- [Desarrollo del bebé de 4 meses](/es/4-month-milestones)
 
 ## Fuentes
 

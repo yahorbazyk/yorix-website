@@ -91,6 +91,7 @@ En Yorix puedes anotar las noches con y sin ruido blanco y comparar cuánto tard
 - [Cólicos del lactante: cuánto duran y qué ayuda](/es/colic)
 - [Mi bebé no quiere dormir: causas y qué hacer](/es/why-wont-my-baby-sleep)
 - [Mi bebé solo duerme en brazos: qué hacer](/es/contact-naps)
+- [Canciones de cuna](/es/canciones-de-cuna)
 
 ## Fuentes
 

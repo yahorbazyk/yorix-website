@@ -101,6 +101,9 @@ Con Yorix registras el tiempo que tarda tu bebé en dormirse y los despertares a
 - [Mi bebé solo duerme en brazos: qué hacer](/es/contact-naps)
 - [Rutina para dormir al bebé: pasos y ejemplos](/es/bedtime-routine-for-baby)
 - [Bebé se despierta mucho por la noche: qué hacer](/es/survive-night-wakings-new-parents)
+- [Diario de sueño](/es/diario-de-sueno-del-bebe)
+- [Cómo enseñar a un bebé a dormir solo, paso a paso](/es/self-soothing)
+- [Asociaciones de sueño](/es/sleep-associations)
 
 ## Fuentes
 

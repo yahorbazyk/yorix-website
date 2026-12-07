@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Después de la vacuna: qué esperar</title>
+  <desc>Cuatro etapas tras la vacuna. El mismo día: más sueño o llanto y sueño agitado. Primeras 24 horas: fiebre y dolor o hinchazón en la zona. De 24 a 48 horas: el sueño suele normalizarse. Días después: fiebre y sarpullido con triple viral o varicela.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Después de la vacuna: qué esperar</text>
+  <rect x="40" y="80" width="165" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="122" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Mismo día</text>
+  <text x="122" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Más sueño</text>
+  <text x="122" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">o llanto y</text>
+  <text x="122" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">sueño agitado</text>
+  <line x1="207" y1="195" x2="221" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="221" cy="195" r="4" fill="#5B567A"/>
+  <rect x="225" y="80" width="165" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="308" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Primeras 24 h</text>
+  <text x="308" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Fiebre posible</text>
+  <text x="308" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Dolor o</text>
+  <text x="308" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">hinchazón</text>
+  <line x1="392" y1="195" x2="406" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="406" cy="195" r="4" fill="#5B567A"/>
+  <rect x="410" y="80" width="165" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="492" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">24–48 h</text>
+  <text x="492" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">El sueño suele</text>
+  <text x="492" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">volver a</text>
+  <text x="492" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">la normalidad</text>
+  <line x1="577" y1="195" x2="591" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="591" cy="195" r="4" fill="#5B567A"/>
+  <rect x="595" y="80" width="165" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="678" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Días después</text>
+  <text x="678" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Fiebre y</text>
+  <text x="678" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">sarpullido</text>
+  <text x="678" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">(triple viral,</text>
+  <text x="678" y="199" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">varicela)</text>
+  <text x="400" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Consulta ya si tiene menos de 12 semanas y fiebre, o más de 40 °C</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); Franck y cols. (Pediatrics). Actualizado: diciembre 2026</text>
+</svg>

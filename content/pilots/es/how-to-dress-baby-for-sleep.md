@@ -109,6 +109,12 @@ En Yorix puedes añadir una nota con la temperatura de la habitación y la ropa 
 - [Cuna colecho, minicuna o cuna: cuál elegir](/es/cribs-bassinets-and-bedside-sleepers)
 - [Rutina para dormir al bebé: pasos y ejemplos](/es/bedtime-routine-for-baby)
 - [¿Cuánto duerme un recién nacido? Lo normal](/es/newborn-sleep-schedule)
+- [Bebé suda al dormir](/es/baby-sweating-in-sleep)
+- [Manos frías: ¿tiene frío?](/es/bebe-manos-frias)
+- [Cómo vestirlo de día según el clima](/es/como-vestir-al-bebe-segun-el-clima)
+- [Cómo dormir a un bebé con calor](/es/dormir-bebe-con-calor)
+- [Saco de dormir para bebé](/es/sleep-sacks)
+- [Cuándo usar cobija o manta](/es/when-can-baby-sleep-with-a-blanket)
 
 ## Fuentes
 

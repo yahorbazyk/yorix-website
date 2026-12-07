@@ -99,6 +99,11 @@ Lo primero que te pedirá el pediatra es un registro del sueño. Yorix te lo pre
 - [Rutina para dormir al bebé: pasos y ejemplos](/es/bedtime-routine-for-baby)
 - [Bebé se despierta mucho por la noche: qué hacer](/es/survive-night-wakings-new-parents)
 - [Cólicos del lactante: cuánto duran y qué ayuda](/es/colic)
+- [Técnicas suaves para dormir a un bebé](/es/como-dormir-a-un-bebe)
+- [Diario de sueño](/es/diario-de-sueno-del-bebe)
+- [Melatonina y sueño infantil](/es/melatonin-and-childrens-sleep)
+- [Bebé pasado de sueño](/es/overtired-baby)
+- [Asociaciones de sueño](/es/sleep-associations)
 
 ## Fuentes
 

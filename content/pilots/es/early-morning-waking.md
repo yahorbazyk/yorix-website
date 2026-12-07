@@ -109,6 +109,7 @@ Yorix registra a qué hora se despierta tu bebé cada mañana y la compara con l
 - [Luz nocturna para bebés: ¿roja o a oscuras?](/es/night-lights-and-baby-sleep)
 - [Siestas cortas del bebé: por qué y qué hacer](/es/short-naps)
 - [Ventanas de sueño del bebé: tabla por edad](/es/wake-windows-by-age)
+- [Noche partida](/es/split-nights)
 
 ## Fuentes
 

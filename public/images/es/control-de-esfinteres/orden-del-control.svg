@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Orden habitual del control de esfínteres</title>
+  <desc>Cuatro pasos numerados: popó de noche, popó de día, pipí de día (entre 2 y 3 años) y pipí de noche (entre 2 y 4 años o más). Nota: a los 6 años cerca de 1 de cada 10 niños todavía moja la cama.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Orden habitual del control de esfínteres</text>
+  <rect x="40" y="130" width="165" height="150" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="122" cy="130" r="20" fill="#4F46E5"/>
+  <text x="122" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="122" y="195" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Popó de noche</text>
+  <line x1="205" y1="205" x2="225" y2="205" stroke="#5B567A" stroke-width="2"/><circle cx="225" cy="205" r="4" fill="#5B567A"/>
+  <rect x="225" y="130" width="165" height="150" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="307" cy="130" r="20" fill="#4F46E5"/>
+  <text x="307" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="307" y="195" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Popó de día</text>
+  <line x1="390" y1="205" x2="410" y2="205" stroke="#5B567A" stroke-width="2"/><circle cx="410" cy="205" r="4" fill="#5B567A"/>
+  <rect x="410" y="130" width="165" height="150" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="492" cy="130" r="20" fill="#4F46E5"/>
+  <text x="492" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="492" y="195" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Pipí de día</text>
+  <text x="492" y="225" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">2 a 3 años</text>
+  <line x1="575" y1="205" x2="595" y2="205" stroke="#5B567A" stroke-width="2"/><circle cx="595" cy="205" r="4" fill="#5B567A"/>
+  <rect x="595" y="130" width="165" height="150" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="677" cy="130" r="20" fill="#4F46E5"/>
+  <text x="677" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="677" y="195" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1B1947">Pipí de noche</text>
+  <text x="677" y="225" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">2 a 4 años o más</text>
+  <text x="400" y="325" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Lo más habitual es que el pipí de noche llegue el último.</text>
+  <text x="400" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">A los 6 años, cerca de 1 de cada 10 niños todavía moja la cama.</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: SPAPex, Control de esfínteres (2024); SES, Ventana abierta a la familia. Actualizado: diciembre 2026</text>
+</svg>

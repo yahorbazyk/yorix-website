@@ -102,6 +102,7 @@ Si vas a retirar el chupete, anota en Yorix cómo duerme tu bebé antes y durant
 - [Mi bebé solo duerme en brazos: qué hacer](/es/contact-naps)
 - [¿Cada cuánto come un bebé? Tomas por edad](/es/baby-feeding-schedule)
 - [¿Cuánto duerme un recién nacido? Lo normal](/es/newborn-sleep-schedule)
+- [Chuparse el dedo](/es/chuparse-el-dedo)
 
 ## Fuentes
 

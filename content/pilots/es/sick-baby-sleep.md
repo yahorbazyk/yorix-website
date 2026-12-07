@@ -114,6 +114,12 @@ En Yorix puedes anotar la temperatura, las dosis de antitérmico y las tomas jun
 - [Muerte súbita del lactante: sueño seguro](/es/safe-sleep-for-babies)
 - [Cómo vestir al bebé para dormir y temperatura](/es/how-to-dress-baby-for-sleep)
 - [Bebé llora dormido: por qué y qué hacer](/es/baby-crying-in-sleep)
+- [Mi bebé ronca](/es/baby-snoring-and-mouth-breathing)
+- [Humidificador para bebé](/es/humidifiers-and-baby-sleep)
+- [Reflujo y sueño](/es/reflux-and-baby-sleep)
+- [Señales de alarma en el sueño](/es/senales-de-alarma-en-el-sueno-del-bebe)
+- [Sueño después de las vacunas](/es/sueno-despues-de-las-vacunas)
+- [Duerme más de lo normal](/es/why-is-my-baby-suddenly-sleeping-more)
 
 ## Fuentes
 

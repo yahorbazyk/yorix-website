@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Respiración periódica o apnea</title>
+  <desc>Comparación en dos columnas. Respiración periódica: pausas de hasta unos 10 segundos, luego respiraciones rápidas y vuelve a la normalidad solo, sin cambios de color, inofensiva. Apnea: pausa de 20 segundos o más, puede bajar el pulso y el oxígeno, puede ponerse pálido o azulado, debe evaluarla un profesional.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Respiración periódica o apnea</text>
+  <rect x="40" y="70" width="350" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#4F46E5">Respiración periódica</text>
+  <text x="215" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Pausas de hasta ~10 s</text>
+  <text x="215" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Luego respira rápido</text>
+  <text x="215" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Se normaliza solo</text>
+  <text x="215" y="189" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Sin cambios de color</text>
+  <text x="215" y="210" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Inofensiva</text>
+  <rect x="410" y="70" width="350" height="230" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="585" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#B4475A">Apnea</text>
+  <text x="585" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Pausa de 20 s o más</text>
+  <text x="585" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Puede bajar el pulso</text>
+  <text x="585" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Pálido o azulado</text>
+  <text x="585" y="189" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">La evalúa un profesional</text>
+  <text x="585" y="210" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Urgencias si no respira</text>
+  <text x="400" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Si deja de respirar o se pone azul: 911, 123 o 112</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: Valley Children's; HealthyChildren.org (AAP). Actualizado: diciembre 2026</text>
+</svg>

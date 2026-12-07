@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Etapas hasta sentarse solo</title>
+  <desc>Escalera de cuatro etapas: cabeza firme desde los 3 o 4 meses, sentado con apoyo hacia los 6 meses, trípode de 6 a 7 meses y sentado sin apoyo de 7 a 9 meses. Ventana de la OMS de 3,8 a 9,2 meses. Consultar si a los 9 meses no se sienta sin ayuda.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Etapas hasta sentarse solo</text>
+  <rect x="40" y="250" width="170" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="125" y="282" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Cabeza firme</text>
+  <text x="125" y="308" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">desde 3 o 4 meses</text>
+  <rect x="225" y="205" width="170" height="165" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="310" y="237" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Sentado con apoyo</text>
+  <text x="310" y="263" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">hacia los 6 meses</text>
+  <rect x="410" y="160" width="170" height="210" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="495" y="192" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Trípode</text>
+  <text x="495" y="218" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">6 a 7 meses</text>
+  <rect x="595" y="115" width="170" height="255" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="680" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Sin apoyo</text>
+  <text x="680" y="173" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">7 a 9 meses</text>
+  <text x="400" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Ventana de la OMS para sentarse sin apoyo: de 3,8 a 9,2 meses</text>
+  <text x="400" y="395" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">Consulta si a los 9 meses no se sienta sin ayuda</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: Minsa Perú; HealthyChildren.org (AAP); OMS (2006); UNICEF. Actualizado: diciembre 2026</text>
+</svg>

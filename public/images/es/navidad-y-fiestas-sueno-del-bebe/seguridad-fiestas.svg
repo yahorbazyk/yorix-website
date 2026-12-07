@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Fiestas con bebé: seis puntos de seguridad</title>
+  <desc>Seis tarjetas de seguridad en fiestas: pilas de botón con compartimentos cerrados, adornos pequeños fuera de su alcance, velas nunca sin vigilancia, pólvora lejos y nunca con el bebé en brazos, medicinas bajo llave en otras casas y recoger después de la cena. Para dormir, su rutina de siempre y una superficie firme y plana.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Fiestas con bebé: seis puntos de seguridad</text>
+  <rect x="40" y="75" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="155" y="123" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#B4475A">Pilas de botón</text>
+  <text x="155" y="155" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Compartimentos cerrados</text>
+  <rect x="285" y="75" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="123" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Adornos pequeños</text>
+  <text x="400" y="155" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Fuera de su alcance</text>
+  <rect x="530" y="75" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="645" y="123" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Velas</text>
+  <text x="645" y="155" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Nunca sin vigilancia</text>
+  <rect x="40" y="215" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="155" y="263" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#B4475A">Pólvora</text>
+  <text x="155" y="295" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Lejos, y nunca en brazos</text>
+  <rect x="285" y="215" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="263" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Otras casas</text>
+  <text x="400" y="295" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Medicinas bajo llave</text>
+  <rect x="530" y="215" width="230" height="120" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="645" y="263" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Después de la cena</text>
+  <text x="645" y="295" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Recoger esa noche</text>
+  <text x="400" y="380" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Y para dormir: su rutina de siempre y una superficie firme y plana</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); Minsalud Colombia (2025). Actualizado: diciembre 2026</text>
+</svg>

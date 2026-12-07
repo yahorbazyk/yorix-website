@@ -103,6 +103,8 @@ Yorix registra cada siesta y su duración, y te muestra si las siestas cortas se
 - [Siestas del bebé por edad: cuántas y cuánto duran](/es/baby-nap-schedule-by-age)
 - [Ventanas de sueño del bebé: tabla por edad](/es/wake-windows-by-age)
 - [Mi bebé solo duerme en brazos: qué hacer](/es/contact-naps)
+- [Mi bebé no quiere hacer siesta](/es/baby-wont-nap)
+- [¿hay que despertar al bebé de la siesta?](/es/should-you-wake-a-baby-from-a-nap)
 
 ## Fuentes
 

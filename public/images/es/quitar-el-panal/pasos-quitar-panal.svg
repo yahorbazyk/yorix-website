@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Cómo quitar el pañal en seis pasos</title>
+  <desc>Seis pasos: observar señales de que está listo, preparar bacinica y ropa fácil de quitar, familiarizarse sentándose con la ropa puesta, rutina cada 1,5 a 2 horas, celebrar cada intento y calma ante los escapes. Una vez quitado de día, no volver a ponerlo a ratos. La mayoría tarda de 3 a 6 meses.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Cómo quitar el pañal en seis pasos</text>
+  <rect x="40" y="80" width="220" height="105" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="150" y="122" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">1. Observar</text>
+  <text x="150" y="152" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">señales de que está listo</text>
+  <line x1="260" y1="132" x2="290" y2="132" stroke="#5B567A" stroke-width="2"/><circle cx="290" cy="132" r="4" fill="#5B567A"/>
+  <rect x="290" y="80" width="220" height="105" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="122" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">2. Preparar</text>
+  <text x="400" y="152" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">bacinica y ropa fácil</text>
+  <line x1="510" y1="132" x2="540" y2="132" stroke="#5B567A" stroke-width="2"/><circle cx="540" cy="132" r="4" fill="#5B567A"/>
+  <rect x="540" y="80" width="220" height="105" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="650" y="122" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">3. Familiarizar</text>
+  <text x="650" y="152" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">sentarse con ropa puesta</text>
+  <rect x="40" y="220" width="220" height="105" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="150" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">4. Rutina</text>
+  <text x="150" y="292" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">cada 1,5 a 2 horas</text>
+  <line x1="260" y1="272" x2="290" y2="272" stroke="#5B567A" stroke-width="2"/><circle cx="290" cy="272" r="4" fill="#5B567A"/>
+  <rect x="290" y="220" width="220" height="105" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">5. Celebrar</text>
+  <text x="400" y="292" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">cada intento</text>
+  <line x1="510" y1="272" x2="540" y2="272" stroke="#5B567A" stroke-width="2"/><circle cx="540" cy="272" r="4" fill="#5B567A"/>
+  <rect x="540" y="220" width="220" height="105" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="650" y="262" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">6. Calma</text>
+  <text x="650" y="292" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">ante los escapes</text>
+  <text x="400" y="370" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Una vez quitado de día, no volver a ponerlo a ratos.</text>
+  <text x="400" y="394" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">La mayoría tarda de 3 a 6 meses en aprender.</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: MedlinePlus; SPAPex, Control de esfínteres (2024). Actualizado: diciembre 2026</text>
+</svg>

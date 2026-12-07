@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>El sueño a los 15 meses en cifras</title>
+  <desc>Cuatro tarjetas: de 11 a 14 horas de sueño al día con siestas; una noche de 10 a 12 horas; una o dos siestas que suman de hora y media a tres horas; el paso a una sola siesta suele completarse hacia los 18 meses.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">El sueño a los 15 meses en cifras</text>
+  <rect x="40" y="75" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#4F46E5">11–14 h</text>
+  <text x="215" y="173" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">de sueño al día, siestas incluidas</text>
+  <rect x="410" y="75" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="585" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#4F46E5">10–12 h</text>
+  <text x="585" y="173" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">de noche</text>
+  <rect x="40" y="225" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="287" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#4F46E5">1–2 siestas</text>
+  <text x="215" y="323" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">de 1,5 a 3 h en total</text>
+  <rect x="410" y="225" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="585" y="287" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#4F46E5">~18 meses</text>
+  <text x="585" y="323" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">se completa el paso a 1 siesta</text>
+  <text x="400" y="395" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Importa el total y cómo se ve tu hijo de día</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); CDC; Nemours KidsHealth. Actualizado: diciembre 2026</text>
+</svg>

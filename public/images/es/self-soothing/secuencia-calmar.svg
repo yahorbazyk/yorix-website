@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Secuencia de la AAP para calmar al bebé de menos a más ayuda</title>
+  <desc>Ocho barras crecientes: mirarlo, mano en el pecho, sostener sus brazos, ponerlo de costado, cargarlo quieto, envolver y mecer, chupón y alimentar. Unos 5 minutos con cada estrategia antes de pasar a la siguiente. Para dormir, siempre boca arriba.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Calmar al bebé de menos a más ayuda</text>
+  <rect x="30" y="290" width="85" height="60" rx="8" fill="#4F46E5"/>
+  <text x="72" y="282" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">1</text>
+  <text x="72" y="312" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Mirarlo</text>
+  <rect x="123" y="262" width="85" height="88" rx="8" fill="#4F46E5"/>
+  <text x="165" y="254" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">2</text>
+  <text x="165" y="284" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Mano</text>
+  <text x="165" y="300" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">en el pecho</text>
+  <rect x="216" y="234" width="85" height="116" rx="8" fill="#4F46E5"/>
+  <text x="258" y="226" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">3</text>
+  <text x="258" y="256" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Sostener</text>
+  <text x="258" y="272" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">brazos</text>
+  <rect x="309" y="206" width="85" height="144" rx="8" fill="#4F46E5"/>
+  <text x="351" y="198" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">4</text>
+  <text x="351" y="228" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">De</text>
+  <text x="351" y="244" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">costado</text>
+  <rect x="402" y="178" width="85" height="172" rx="8" fill="#818CF8"/>
+  <text x="444" y="170" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">5</text>
+  <text x="444" y="200" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Cargarlo</text>
+  <text x="444" y="216" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">quieto</text>
+  <rect x="495" y="150" width="85" height="200" rx="8" fill="#818CF8"/>
+  <text x="537" y="142" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">6</text>
+  <text x="537" y="172" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Envolver</text>
+  <text x="537" y="188" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">y mecer</text>
+  <rect x="588" y="122" width="85" height="228" rx="8" fill="#818CF8"/>
+  <text x="630" y="114" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">7</text>
+  <text x="630" y="144" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Chupón</text>
+  <rect x="681" y="94" width="85" height="256" rx="8" fill="#818CF8"/>
+  <text x="723" y="86" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">8</text>
+  <text x="723" y="116" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Alimentar</text>
+  <text x="400" y="378" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Unos 5 minutos con cada estrategia antes de pasar a la siguiente</text>
+  <text x="400" y="400" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#B4475A">Para dormir, siempre boca arriba</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP), Autorrelajación. Actualizado: diciembre 2026</text>
+</svg>

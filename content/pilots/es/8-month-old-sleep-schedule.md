@@ -99,6 +99,10 @@ Con Yorix ves si los despertares de tu bebé de 8 meses se concentran en ciertas
 - [Regresión del sueño en bebés: edades y qué hacer](/es/sleep-regression)
 - [Bebé de 6 meses: cuánto duerme y siestas](/es/6-month-old-sleep-schedule)
 - [Bebé se despierta mucho por la noche: qué hacer](/es/survive-night-wakings-new-parents)
+- [Paso de 3 a 2 siestas](/es/3-to-2-nap-transition)
+- [Bebé de 7 meses: horario de sueño](/es/7-month-old-sleep-schedule)
+- [Desarrollo del bebé de 8 meses](/es/desarrollo-bebe-8-meses)
+- [Regresión del sueño de los 8 meses](/es/sleep-regression/8-months)
 
 ## Fuentes
 

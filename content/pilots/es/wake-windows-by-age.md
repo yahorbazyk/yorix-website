@@ -100,6 +100,7 @@ Yorix calcula el tiempo que tu bebé pasa despierto entre sueño y sueño a part
 - [Bebé de 4 meses: cuánto duerme y horario](/es/4-month-old-sleep-schedule)
 - [Rutina para dormir al bebé: pasos y ejemplos](/es/bedtime-routine-for-baby)
 - [Mi bebé no quiere dormir: causas y qué hacer](/es/why-wont-my-baby-sleep)
+- [Bebé pasado de sueño: señales y qué hacer](/es/overtired-baby)
 
 ## Fuentes
 

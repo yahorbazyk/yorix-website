@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Corral seguro para dormir: lista rápida</title>
+  <desc>Lista de seis puntos para un corral: lados de malla siempre arriba y tensos; malla sin agujeros ni hilos sueltos; rieles sin mordiscos ni rasgones; cambiador retirado antes de acostarlo; juguetes colgantes fuera desde los 5 meses; solo su propio colchón y una sábana ajustada. Siempre boca arriba.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Corral seguro para dormir: lista rápida</text>
+  <rect x="110" y="66" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="86" r="12" fill="#2F7D5B"/>
+  <text x="146" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Lados de malla arriba y tensos</text>
+  <rect x="110" y="115" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="135" r="12" fill="#2F7D5B"/>
+  <text x="146" y="141" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="141" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Malla sin agujeros ni hilos sueltos</text>
+  <rect x="110" y="164" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="184" r="12" fill="#2F7D5B"/>
+  <text x="146" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Rieles sin mordiscos ni rasgones</text>
+  <rect x="110" y="213" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="233" r="12" fill="#2F7D5B"/>
+  <text x="146" y="239" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="239" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Cambiador retirado antes de acostarlo</text>
+  <rect x="110" y="262" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="282" r="12" fill="#2F7D5B"/>
+  <text x="146" y="288" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="288" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Sin juguetes colgantes desde los 5 meses</text>
+  <rect x="110" y="311" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="331" r="12" fill="#2F7D5B"/>
+  <text x="146" y="337" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="337" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Solo su propio colchón y sábana ajustada</text>
+  <text x="400" y="386" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">Siempre boca arriba y sin mantas ni peluches</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP). Actualizado: diciembre 2026</text>
+</svg>

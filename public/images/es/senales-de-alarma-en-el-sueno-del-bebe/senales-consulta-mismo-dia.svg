@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Señales que piden consultar el mismo día</title>
+  <desc>Lista de cinco señales: fiebre en menores de 12 semanas; pausas de más de 10 segundos o más frecuentes; duerme mucho más de lo normal o no se despierta para comer; rechaza tomas, moja menos pañales o está caliente y sudoroso; vómitos repetidos o no come bien.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Señales que piden consultar el mismo día</text>
+  <rect x="110" y="66" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="86" r="12" fill="#B4475A"/>
+  <text x="146" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">!</text>
+  <text x="420" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Fiebre con menos de 12 semanas</text>
+  <rect x="110" y="115" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="135" r="12" fill="#B4475A"/>
+  <text x="146" y="141" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">!</text>
+  <text x="420" y="141" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Pausas de más de 10 s o más frecuentes</text>
+  <rect x="110" y="164" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="184" r="12" fill="#B4475A"/>
+  <text x="146" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">!</text>
+  <text x="420" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Duerme de más o no despierta a comer</text>
+  <rect x="110" y="213" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="233" r="12" fill="#B4475A"/>
+  <text x="146" y="239" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">!</text>
+  <text x="420" y="239" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Rechaza tomas, menos pañales mojados</text>
+  <rect x="110" y="262" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="282" r="12" fill="#B4475A"/>
+  <text x="146" y="288" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">!</text>
+  <text x="420" y="288" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Vómitos repetidos o no come bien</text>
+  <text x="400" y="337" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">Pausas con color azulado o sin respirar: 911, 123 o 112</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); Valley Children's; Children's Colorado. Actualizado: diciembre 2026</text>
+</svg>

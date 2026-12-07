@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Juegos de 4 a 6 meses agrupados por habilidad</title>
+  <desc>Cuatro tarjetas. Darse la vuelta: juguete a un costado, suelo firme. Sentarse: boca abajo cada día, sentado con apoyo. Manos: sonajero al alcance, texturas y sonidos. Comunicación: servir y devolver, cu-cu y espejo. Unos minutos varias veces al día, en el suelo y sin pantallas.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Juegos de 4 a 6 meses por habilidad</text>
+  <rect x="40" y="75" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="105" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Darse la vuelta</text>
+  <text x="215" y="131" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Juguete a un costado</text>
+  <text x="215" y="152" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Suelo firme</text>
+  <rect x="410" y="75" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="585" y="105" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#818CF8">Sentarse</text>
+  <text x="585" y="131" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Boca abajo cada día</text>
+  <text x="585" y="152" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Sentado con apoyo</text>
+  <rect x="40" y="225" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="255" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Manos</text>
+  <text x="215" y="281" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Sonajero al alcance</text>
+  <text x="215" y="302" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Texturas y sonidos</text>
+  <rect x="410" y="225" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="585" y="255" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#818CF8">Comunicación</text>
+  <text x="585" y="281" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Servir y devolver</text>
+  <text x="585" y="302" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Cu-cu y espejo</text>
+  <text x="400" y="388" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Unos minutos varias veces al día, en el suelo y sin pantallas.</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: UNICEF; HealthyChildren.org (AAP); AEP y Ministerio de Sanidad. Actualizado: diciembre 2026</text>
+</svg>

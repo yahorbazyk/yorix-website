@@ -110,6 +110,13 @@ En Yorix puedes guardar la rutina de tu bebé y ver cada noche cuánto tardó en
 - [Ruido blanco para bebés: ¿ayuda y es seguro?](/es/white-noise-for-baby-sleep)
 - [Métodos para enseñar a dormir al bebé](/es/sleep-training-methods-explained)
 - [Cómo vestir al bebé para dormir y temperatura](/es/how-to-dress-baby-for-sleep)
+- [Canciones de cuna para la rutina](/es/canciones-de-cuna)
+- [Cómo dormir a un bebé](/es/como-dormir-a-un-bebe)
+- [Cuentos para dormir](/es/cuentos-para-dormir)
+- [Cambio de hora y rutina](/es/daylight-saving-baby-sleep)
+- [Masaje antes de dormir](/es/masaje-para-dormir-al-bebe)
+- [Pantallas y sueño](/es/screens-and-toddler-sleep)
+- [Berrinches a la hora de dormir](/es/toddler-bedtime-battles)
 
 ## Fuentes
 

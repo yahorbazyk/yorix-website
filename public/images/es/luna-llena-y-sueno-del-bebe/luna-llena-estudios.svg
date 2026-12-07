@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Luna llena y sueño: lo que muestran los estudios</title>
+  <desc>Cuatro tarjetas: en 33 adultos en laboratorio, unos 20 minutos menos de sueño en luna llena; en 5.812 niños de 9 a 11 años de 12 países, unos 5 minutos menos por noche; no hay estudios específicos en bebés; si despierta esa noche, lo más probable es hambre o necesidad de contacto, como cualquier otra noche.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Luna llena y sueño: lo que muestran los estudios</text>
+  <rect x="40" y="75" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#4F46E5">~20 min</text>
+  <text x="215" y="173" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">menos en 33 adultos (2013)</text>
+  <rect x="410" y="75" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="585" y="137" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#4F46E5">~5 min</text>
+  <text x="585" y="173" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">menos en 5.812 niños (2016)</text>
+  <rect x="40" y="225" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="287" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#4F46E5">Bebés</text>
+  <text x="215" y="323" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">sin estudios específicos</text>
+  <rect x="410" y="225" width="350" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="585" y="287" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#4F46E5">Hambre o contacto</text>
+  <text x="585" y="323" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">lo más probable, como cualquier noche</text>
+  <text x="400" y="395" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Diferencias pequeñas, medidas en adultos y niños mayores</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: Cajochen y cols. (Current Biology); Chaput y cols.. Actualizado: diciembre 2026</text>
+</svg>

@@ -106,6 +106,7 @@ Con Yorix ves cuántas horas duerme tu hijo de 3 años los días con siesta y lo
 - [¿Hasta qué edad duermen siesta los niños?](/es/when-do-toddlers-stop-napping)
 - [Terrores nocturnos en niños: qué hacer](/es/night-terrors)
 - [De la cuna a la cama: cuándo y cómo pasar](/es/crib-to-toddler-bed)
+- [Sueño a los 4 años](/es/4-year-old-sleep-schedule)
 
 ## Fuentes
 

@@ -100,6 +100,8 @@ Yorix te muestra si los despertares nocturnos aumentan durante unas semanas conc
 - [Bebé de 9 meses: cuánto duerme y siestas](/es/9-month-old-sleep-schedule)
 - [Rutina para dormir al bebé: pasos y ejemplos](/es/bedtime-routine-for-baby)
 - [Saltos de desarrollo y sueño: qué hay de cierto](/es/developmental-leaps-and-baby-sleep)
+- [Separación de los padres y sueño](/es/sleep-after-separation-or-divorce)
+- [Regresión del sueño de los 12 meses](/es/sleep-regression/12-months)
 
 ## Fuentes
 

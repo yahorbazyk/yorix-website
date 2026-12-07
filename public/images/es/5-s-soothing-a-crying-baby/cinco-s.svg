@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Las 5 S para calmar al bebé</title>
+  <desc>Cinco tarjetas numeradas: 1 envolver con caderas sueltas, 2 de lado solo en brazos, 3 hacer shhh con un sonido constante, 4 mecer suave y nunca sacudir, 5 succionar pecho o chupón. Para dormir, siempre boca arriba en su cuna.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Las 5 S para calmar al bebé</text>
+  <rect x="30" y="90" width="140" height="200" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="100" cy="140" r="28" fill="#4F46E5"/>
+  <text x="100" y="149" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="100" y="205" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Envolver</text>
+  <text x="100" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">Caderas sueltas</text>
+  <rect x="180" y="90" width="140" height="200" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <circle cx="250" cy="140" r="28" fill="#4F46E5"/>
+  <text x="250" y="149" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="250" y="205" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">De lado</text>
+  <text x="250" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">Solo en brazos</text>
+  <rect x="330" y="90" width="140" height="200" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="400" cy="140" r="28" fill="#4F46E5"/>
+  <text x="400" y="149" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="400" y="205" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Shhh</text>
+  <text x="400" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">Sonido constante</text>
+  <rect x="480" y="90" width="140" height="200" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <circle cx="550" cy="140" r="28" fill="#4F46E5"/>
+  <text x="550" y="149" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="550" y="205" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Mecer</text>
+  <text x="550" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">Nunca sacudir</text>
+  <rect x="630" y="90" width="140" height="200" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="700" cy="140" r="28" fill="#4F46E5"/>
+  <text x="700" y="149" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="700" y="205" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">Succionar</text>
+  <text x="700" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">Pecho o chupón</text>
+  <text x="400" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#B4475A">Para dormir: siempre boca arriba en su cuna</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: Harvey Karp (Happiest Baby); HealthyChildren.org (AAP). Actualizado: diciembre 2026</text>
+</svg>

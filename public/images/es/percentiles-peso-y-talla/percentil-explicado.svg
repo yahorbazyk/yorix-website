@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Percentil: 100 bebés en fila</title>
+  <desc>Cien puntos en dos filas representan a 100 bebés de la misma edad ordenados por tamaño, con el percentil 3, el 50 y el 97 resaltados. Ejemplo de la AAP para una niña de 6 meses: percentil 3 igual a 5,65 kg, percentil 50 igual a 7,21 kg y percentil 97 igual a 9,00 kg. Importa la tendencia, no un dato aislado.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Percentil: 100 bebés en fila</text>
+  <circle cx="60" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="74" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="87" cy="110" r="5.5" fill="#B4475A"/>
+  <circle cx="101" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="114" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="128" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="142" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="155" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="169" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="182" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="196" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="210" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="223" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="237" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="250" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="264" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="278" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="291" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="305" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="318" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="332" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="346" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="359" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="373" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="386" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="400" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="414" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="427" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="441" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="454" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="468" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="482" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="495" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="509" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="522" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="536" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="550" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="563" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="577" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="590" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="604" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="618" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="631" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="645" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="658" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="672" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="686" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="699" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="713" cy="110" r="5.5" fill="#D4D0EA"/>
+  <circle cx="726" cy="110" r="5.5" fill="#4F46E5"/>
+  <circle cx="60" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="74" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="87" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="101" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="114" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="128" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="142" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="155" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="169" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="182" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="196" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="210" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="223" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="237" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="250" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="264" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="278" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="291" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="305" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="318" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="332" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="346" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="359" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="373" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="386" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="400" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="414" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="427" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="441" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="454" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="468" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="482" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="495" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="509" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="522" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="536" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="550" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="563" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="577" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="590" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="604" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="618" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="631" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="645" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="658" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="672" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="686" cy="150" r="5.5" fill="#B4475A"/>
+  <circle cx="699" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="713" cy="150" r="5.5" fill="#D4D0EA"/>
+  <circle cx="726" cy="150" r="5.5" fill="#D4D0EA"/>
+  <text x="87" y="94" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#B4475A">P3</text>
+  <text x="726" y="94" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">P50</text>
+  <text x="686" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#B4475A">P97</text>
+  <text x="400" y="275" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Niña de 6 meses (AAP): P3 = 5,65 kg · P50 = 7,21 kg · P97 = 9,00 kg</text>
+  <text x="400" y="310" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">El percentil 10 no es peor que el 90: importa la tendencia</text>
+  <text x="400" y="345" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">Consulta si cambia de curva o se aleja de su línea</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: AEP, En Familia; HealthyChildren.org (AAP). Actualizado: diciembre 2026</text>
+</svg>

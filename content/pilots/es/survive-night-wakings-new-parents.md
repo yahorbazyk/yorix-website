@@ -106,6 +106,8 @@ Yorix permite que los dos adultos registren los despertares desde su teléfono y
 - [Regresión del sueño en bebés: edades y qué hacer](/es/sleep-regression)
 - [Mi bebé no quiere dormir: causas y qué hacer](/es/why-wont-my-baby-sleep)
 - [Colecho: ¿es seguro? Qué dicen los pediatras](/es/bed-sharing-and-co-sleeping)
+- [Falsos despertares al poco de acostarlo](/es/false-starts)
+- [Noche partida: horas despierto de madrugada](/es/split-nights)
 
 ## Fuentes
 

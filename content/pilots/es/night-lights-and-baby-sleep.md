@@ -97,6 +97,7 @@ Si cambias algo en la habitación, como poner una persiana opaca o retirar la la
 - [Ruido blanco para bebés: ¿ayuda y es seguro?](/es/white-noise-for-baby-sleep)
 - [Cómo vestir al bebé para dormir y temperatura](/es/how-to-dress-baby-for-sleep)
 - [Terrores nocturnos en niños: qué hacer](/es/night-terrors)
+- [Miedo a la oscuridad](/es/fear-of-the-dark)
 
 ## Fuentes
 

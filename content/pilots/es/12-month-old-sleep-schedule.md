@@ -113,6 +113,10 @@ Yorix registra siestas y noches y te ayuda a ver cuándo las dos siestas empieza
 - [Siestas del bebé por edad: cuántas y cuánto duran](/es/baby-nap-schedule-by-age)
 - [Regresión del sueño en bebés: edades y qué hacer](/es/sleep-regression)
 - [¿Cuántas horas duerme un bebé? Tabla por edad](/es/how-much-sleep-does-a-baby-need)
+- [Bebé de 11 meses: horario de sueño](/es/11-month-old-sleep-schedule)
+- [Desarrollo del bebé de 1 año](/es/12-month-milestones)
+- [Horario de sueño a los 15 meses](/es/15-month-old-sleep-schedule)
+- [Regresión del sueño de los 12 meses](/es/sleep-regression/12-months)
 
 ## Fuentes
 

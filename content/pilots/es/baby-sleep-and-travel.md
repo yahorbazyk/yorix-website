@@ -102,6 +102,13 @@ Yorix funciona igual en cualquier zona horaria: sigue registrando siestas y noch
 - [Cuna colecho, minicuna o cuna: cuál elegir](/es/cribs-bassinets-and-bedside-sleepers)
 - [Rutina para dormir al bebé: pasos y ejemplos](/es/bedtime-routine-for-baby)
 - [Ruido blanco para bebés: ¿ayuda y es seguro?](/es/white-noise-for-baby-sleep)
+- [Dormir en la silla del auto](/es/baby-sleeping-in-car-seat)
+- [Cambio de hora](/es/daylight-saving-baby-sleep)
+- [Mosquitero para bebé](/es/mosquitero-para-bebe)
+- [Mudanza y sueño](/es/mudanza-y-sueno-infantil)
+- [Siestas en carrito, auto o portabebé](/es/naps-on-the-go)
+- [Navidad y Año Nuevo con bebé](/es/navidad-y-fiestas-sueno-del-bebe)
+- [Corral de viaje: cómo usarlo para dormir](/es/pack-and-play-sleep)
 
 ## Fuentes
 

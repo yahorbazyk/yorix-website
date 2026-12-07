@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Humedad del cuarto del bebé</title>
+  <desc>Barra de humedad de 20 a 70 %: zona verde entre 40 y 50 %, aire seco por debajo y riesgo de moho y ácaros por encima del 50 %. Consejos: vapor frío fuera de su alcance, agua destilada, vaciar a diario y limpiar cada 3 días.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Humedad del cuarto del bebé</text>
+  <rect x="80" y="150" width="256" height="50" rx="0" fill="#E5E1F5"/>
+  <rect x="336" y="150" width="128" height="50" rx="0" fill="#2F7D5B"/>
+  <rect x="464" y="150" width="256" height="50" rx="0" fill="#F0D3D9"/>
+  <line x1="80" y1="205" x2="80" y2="215" stroke="#5B567A" stroke-width="2"/>
+  <text x="80" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">20 %</text>
+  <line x1="208" y1="205" x2="208" y2="215" stroke="#5B567A" stroke-width="2"/>
+  <text x="208" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">30 %</text>
+  <line x1="336" y1="205" x2="336" y2="215" stroke="#5B567A" stroke-width="2"/>
+  <text x="336" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">40 %</text>
+  <line x1="464" y1="205" x2="464" y2="215" stroke="#5B567A" stroke-width="2"/>
+  <text x="464" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">50 %</text>
+  <line x1="592" y1="205" x2="592" y2="215" stroke="#5B567A" stroke-width="2"/>
+  <text x="592" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">60 %</text>
+  <line x1="720" y1="205" x2="720" y2="215" stroke="#5B567A" stroke-width="2"/>
+  <text x="720" y="235" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">70 %</text>
+  <text x="208" y="130" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#5B567A">Aire seco</text>
+  <text x="400" y="130" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#2F7D5B">40 a 50 %</text>
+  <text x="592" y="130" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#B4475A">Más de 50 %: moho y ácaros</text>
+  <rect x="40" y="275" width="230" height="80" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="155" y="308" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Vapor frío</text>
+  <text x="155" y="332" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">fuera de su alcance</text>
+  <rect x="285" y="275" width="230" height="80" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="308" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Agua destilada</text>
+  <text x="400" y="332" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">con pocos minerales</text>
+  <rect x="530" y="275" width="230" height="80" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="645" y="308" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Vaciar a diario</text>
+  <text x="645" y="332" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">limpiar cada 3 días</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: MedlinePlus; EPA. Actualizado: diciembre 2026</text>
+</svg>

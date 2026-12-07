@@ -102,6 +102,10 @@ Yorix te muestra el sueño total de tu bebé y cómo se reparte entre noche y si
 - [Bebé de 8 meses: sueño y angustia de separación](/es/8-month-old-sleep-schedule)
 - [Cuna colecho, minicuna o cuna: cuál elegir](/es/cribs-bassinets-and-bedside-sleepers)
 - [Siestas del bebé por edad: cuántas y cuánto duran](/es/baby-nap-schedule-by-age)
+- [Cuándo deja la tercera siesta](/es/3-to-2-nap-transition)
+- [Desarrollo del bebé de 6 meses](/es/6-month-milestones)
+- [Bebé de 7 meses: horario de sueño](/es/7-month-old-sleep-schedule)
+- [Regresión del sueño de los 6 meses](/es/sleep-regression/6-months)
 
 ## Fuentes
 

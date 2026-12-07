@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Trastornos del sueño: tres grupos</title>
+  <desc>Tres grupos según lo que ven los padres: le cuesta conciliar el sueño (insomnio, piernas inquietas, retraso de fase); conductas extrañas de noche (apnea, sonambulismo, terrores, despertar confusional, pesadillas, movimientos rítmicos); sueño excesivo de día (narcolepsia, entre otros).</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Trastornos del sueño: tres grupos</text>
+  <rect x="40" y="80" width="227" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="153" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Le cuesta dormirse</text>
+  <text x="153" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Insomnio</text>
+  <text x="153" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Piernas inquietas</text>
+  <text x="153" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Retraso de fase</text>
+  <line x1="269" y1="195" x2="283" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="283" cy="195" r="4" fill="#5B567A"/>
+  <rect x="287" y="80" width="227" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Conductas raras</text>
+  <text x="400" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Apnea</text>
+  <text x="400" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Sonambulismo</text>
+  <text x="400" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Terrores</text>
+  <text x="400" y="199" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Pesadillas</text>
+  <line x1="515" y1="195" x2="529" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="529" cy="195" r="4" fill="#5B567A"/>
+  <rect x="533" y="80" width="227" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="647" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Sueño de día</text>
+  <text x="647" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Somnolencia fuera</text>
+  <text x="647" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">de lo esperable</text>
+  <text x="647" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Narcolepsia</text>
+  <text x="400" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Habla con el pediatra si afecta a su día o al de la familia</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: AEP; Guía de Práctica Clínica (Familia y Salud). Actualizado: diciembre 2026</text>
+</svg>

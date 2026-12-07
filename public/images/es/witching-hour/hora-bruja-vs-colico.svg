@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Hora bruja o cólico: diferencias</title>
+  <desc>Comparación en dos columnas. Hora bruja: al final de la tarde y por la noche, se calma en las horas siguientes, resto del día tranquilo, hasta unas 3 horas al día a las 6 semanas, muy común. Cólico: puede ocurrir todo el día, llanto intenso que persiste, episodios repetidos, suele ceder a los 3 o 4 meses, uno de cada cinco bebés.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Hora bruja o cólico: diferencias</text>
+  <rect x="40" y="70" width="350" height="200" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="215" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#4F46E5">Hora bruja</text>
+  <text x="215" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Al final de la tarde y noche</text>
+  <text x="215" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Se calma en las horas siguientes</text>
+  <text x="215" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Resto del día tranquilo</text>
+  <text x="215" y="189" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Hasta ~3 h/día a las 6 semanas</text>
+  <text x="215" y="210" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Muy común</text>
+  <rect x="410" y="70" width="350" height="200" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="585" y="100" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#B4475A">Cólico</text>
+  <text x="585" y="126" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Puede ocurrir todo el día</text>
+  <text x="585" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Llanto intenso que persiste</text>
+  <text x="585" y="168" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Episodios repetidos</text>
+  <text x="585" y="189" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Suele ceder a los 3 o 4 meses</text>
+  <text x="585" y="210" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Uno de cada cinco bebés</text>
+  <text x="400" y="320" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Si el llanto es inconsolable o tiene fiebre, consulta al pediatra</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); KidsHealth. Actualizado: diciembre 2026</text>
+</svg>

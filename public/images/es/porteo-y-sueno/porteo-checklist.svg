@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Porteo seguro: lista rápida</title>
+  <desc>Lista de seis puntos para portear con seguridad: cara siempre visible; barbilla separada del pecho; nariz y boca libres; respiración libre y regular; erguido y pegado a ti; portabebés adecuado a su peso y en buen estado. Para dormir largo, pásalo a su cuna boca arriba.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Porteo seguro: lista rápida</text>
+  <rect x="110" y="66" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="86" r="12" fill="#2F7D5B"/>
+  <text x="146" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Cara siempre visible</text>
+  <rect x="110" y="115" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="135" r="12" fill="#2F7D5B"/>
+  <text x="146" y="141" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="141" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Barbilla separada del pecho</text>
+  <rect x="110" y="164" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="184" r="12" fill="#2F7D5B"/>
+  <text x="146" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="190" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Nariz y boca libres</text>
+  <rect x="110" y="213" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="233" r="12" fill="#2F7D5B"/>
+  <text x="146" y="239" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="239" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Respiración libre y regular</text>
+  <rect x="110" y="262" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="282" r="12" fill="#2F7D5B"/>
+  <text x="146" y="288" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="288" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Erguido y pegado a ti</text>
+  <rect x="110" y="311" width="580" height="40" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="146" cy="331" r="12" fill="#2F7D5B"/>
+  <text x="146" y="337" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="420" y="337" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#1B1947">Portabebés adecuado y en buen estado</text>
+  <text x="400" y="386" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">Para dormir largo, a su cuna y boca arriba</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: Hospital Sant Joan de Déu; HealthyChildren.org (AAP). Actualizado: diciembre 2026</text>
+</svg>

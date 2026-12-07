@@ -108,6 +108,13 @@ Yorix te deja anotar en segundos cada toma, cada pañal y cada rato de sueño, t
 - [¿Cada cuánto come un bebé? Tomas por edad](/es/baby-feeding-schedule)
 - [Cólicos del lactante: cuánto duran y qué ayuda](/es/colic)
 - [Crisis de lactancia: cuándo y cuánto duran](/es/crisis-de-lactancia)
+- [Bebé de 1 semana](/es/1-week-old-baby-sleep)
+- [Bebé de 2 semanas](/es/2-week-old-baby-sleep)
+- [Bebé de 3 semanas](/es/3-week-old-baby-sleep)
+- [¿es normal que un recién nacido duerma mucho?](/es/can-a-newborn-sleep-too-much)
+- [Sueño del bebé prematuro](/es/preemie-sleep)
+- [Guía de las primeras semanas del recién nacido](/es/recien-nacido-primeras-semanas)
+- [Gemelos y sueño](/es/twins-and-sleep)
 
 ## Fuentes
 

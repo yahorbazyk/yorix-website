@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Técnicas para dormir a un bebé según la edad</title>
+  <desc>Escalera de cuatro peldaños. De 0 a 3 meses: pecho, brazos, mecer y canción en voz baja. De 3 a 6 meses: acostarlo somnoliento pero despierto. De 6 a 12 meses: ritual de 20 a 30 minutos y esperar unos minutos antes de intervenir. Desde el año: misma hora cada noche y cuento.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Cómo dormir a un bebé: técnicas que cambian con la edad</text>
+  <rect x="40" y="250" width="170" height="130" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="125" y="280" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">0 a 3 meses</text>
+  <text x="125" y="306" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">Pecho, brazos, mecer</text>
+  <text x="125" y="326" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">Canción en voz baja</text>
+  <rect x="225" y="200" width="170" height="180" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="310" y="230" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">3 a 6 meses</text>
+  <text x="310" y="256" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">Somnoliento pero</text>
+  <text x="310" y="276" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">despierto en la cuna</text>
+  <rect x="410" y="150" width="170" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="495" y="180" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">6 a 12 meses</text>
+  <text x="495" y="206" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">Ritual de 20 a 30 min</text>
+  <text x="495" y="226" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">Esperar unos minutos</text>
+  <rect x="595" y="100" width="170" height="280" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="2"/>
+  <text x="680" y="130" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">Desde 1 año</text>
+  <text x="680" y="156" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">Misma hora</text>
+  <text x="680" y="176" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">cada noche y cuento</text>
+  <text x="400" y="90" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#5B567A">Menos ayuda para dormirse a medida que madura su sueño →</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: AEP, En Familia; FAPap; HealthyChildren.org (AAP). Actualizado: diciembre 2026</text>
+</svg>

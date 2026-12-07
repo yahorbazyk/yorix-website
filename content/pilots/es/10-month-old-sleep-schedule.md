@@ -105,6 +105,8 @@ Yorix anota los despertares nocturnos, las siestas y las tomas. Si los despertar
 - [Bebé de 1 año: cuánto duerme y siestas](/es/12-month-old-sleep-schedule)
 - [Siestas del bebé por edad: cuántas y cuánto duran](/es/baby-nap-schedule-by-age)
 - [Bebé se despierta mucho por la noche: qué hacer](/es/survive-night-wakings-new-parents)
+- [Bebé de 11 meses: horario de sueño](/es/11-month-old-sleep-schedule)
+- [Desarrollo y actividades a los 10 meses](/es/desarrollo-bebe-10-meses)
 
 ## Fuentes
 

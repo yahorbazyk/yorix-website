@@ -1,5 +1,18 @@
 # Technical SEO maintenance
 
+## December 7, 2026 Spanish package
+
+120 Spanish articles (LATAM waves 1–6, manifest phases `wave3`–`wave8`; 70
+with an English pair, 50 Spanish-only) and 68 diagrams; the maps list 1,091
+URLs. 129 links to the new pages were appended to "Sigue leyendo" on 42 live
+Spanish pages. Those live pages were rebuilt with their original deploy dates
+(`--phase 3 --date 2026-11-24`, `--phase wave2 --date 2026-11-25`): their JSON-LD
+dates are older than the dates they shipped with, so a rebuild without `--date`
+would move them backwards. `prepare-localized-batch.py` now treats any `*-ONLY`
+type (ES-ONLY here) as `LANG-ONLY`; before that, Spanish-only pages announced a
+non-existent English alternate. The nested `/es/sleep-regression/4-months` page
+gained the four-level breadcrumb through its hub.
+
 ## December 2, 2026 German and Portuguese package
 
 300 articles (German waves 3–13, Brazilian Portuguese waves 4–7) and 67

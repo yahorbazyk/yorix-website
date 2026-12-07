@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Ventanas de edad de la OMS para seis hitos motores</title>
+  <desc>Seis barras horizontales con las ventanas de edad de la OMS: sentarse sin apoyo de 3,8 a 9,2 meses; de pie con ayuda de 4,8 a 11,4; gatear de 5,2 a 13,5; caminar con ayuda de 5,9 a 13,7; de pie solo de 6,9 a 16,9; caminar solo de 8,2 a 17,6. Una línea roja marca los 6 meses.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Ventanas de edad de la OMS para seis hitos motores</text>
+  <line x1="250" y1="80" x2="250" y2="348" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="250" y="368" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">0 m</text>
+  <line x1="335" y1="80" x2="335" y2="348" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="335" y="368" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">3 m</text>
+  <line x1="420" y1="80" x2="420" y2="348" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="420" y="368" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">6 m</text>
+  <line x1="505" y1="80" x2="505" y2="348" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="505" y="368" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">9 m</text>
+  <line x1="590" y1="80" x2="590" y2="348" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="590" y="368" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">12 m</text>
+  <line x1="675" y1="80" x2="675" y2="348" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="675" y="368" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">15 m</text>
+  <line x1="760" y1="80" x2="760" y2="348" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="760" y="368" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">18 m</text>
+  <text x="240" y="111" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Sentarse sin apoyo</text>
+  <rect x="358" y="90" width="153" height="28" rx="8" fill="#4F46E5"/>
+  <text x="352" y="109" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">3,8</text>
+  <text x="517" y="109" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">9,2</text>
+  <text x="240" y="155" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">De pie con ayuda</text>
+  <rect x="386" y="134" width="187" height="28" rx="8" fill="#4F46E5"/>
+  <text x="380" y="153" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">4,8</text>
+  <text x="579" y="153" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">11,4</text>
+  <text x="240" y="199" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Gatear</text>
+  <rect x="397" y="178" width="235" height="28" rx="8" fill="#4F46E5"/>
+  <text x="391" y="197" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">5,2</text>
+  <text x="638" y="197" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">13,5</text>
+  <text x="240" y="243" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Caminar con ayuda</text>
+  <rect x="417" y="222" width="221" height="28" rx="8" fill="#4F46E5"/>
+  <text x="411" y="241" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">5,9</text>
+  <text x="644" y="241" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">13,7</text>
+  <text x="240" y="287" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">De pie solo</text>
+  <rect x="446" y="266" width="283" height="28" rx="8" fill="#4F46E5"/>
+  <text x="440" y="285" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">6,9</text>
+  <text x="735" y="285" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">16,9</text>
+  <text x="240" y="331" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Caminar solo</text>
+  <rect x="482" y="310" width="266" height="28" rx="8" fill="#4F46E5"/>
+  <text x="476" y="329" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">8,2</text>
+  <text x="755" y="329" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">17,6</text>
+  <line x1="420" y1="72" x2="420" y2="352" stroke="#B4475A" stroke-width="3"/>
+  <text x="420" y="66" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#B4475A">6 meses</text>
+  <text x="400" y="394" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">Barras: edad entre el percentil 1 y el 99 en el estudio de la OMS (meses)</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: OMS, Estudio Multicéntrico de Desarrollo Motor (2006). Actualizado: diciembre 2026</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Monitor para bebé: qué aporta y qué no</title>
+  <desc>Dos columnas. Lo que sí aporta un monitor: escucharlo desde otra habitación, verlo con cámara o app, moverte por casa con calma, siempre con cables y base fuera de su alcance. Lo que no hace: no previene la muerte súbita, los sensores de signos vitales no se recomiendan para eso y no sustituye la supervisión. Lo que protege es dormir boca arriba, en cuna vacía y con habitación compartida.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Monitor para bebé: qué aporta y qué no</text>
+  <rect x="40" y="90" width="350" height="170" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="215" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#2F7D5B">Lo que sí aporta</text>
+  <text x="215" y="146" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Escucharlo desde otra habitación</text>
+  <text x="215" y="167" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Verlo con cámara o app</text>
+  <text x="215" y="188" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Moverte por casa con calma</text>
+  <text x="215" y="209" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Cables y base fuera de su alcance</text>
+  <rect x="410" y="90" width="350" height="170" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="585" y="120" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#B4475A">Lo que no hace</text>
+  <text x="585" y="146" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">No previene la muerte súbita</text>
+  <text x="585" y="167" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">Sensores de signos vitales:</text>
+  <text x="585" y="188" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">no recomendados para eso</text>
+  <text x="585" y="209" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="400" fill="#1B1947">No sustituye tu supervisión</text>
+  <rect x="110" y="300" width="580" height="56" rx="14" fill="#2F7D5B" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="400" y="334" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Lo que protege: boca arriba, cuna vacía y habitación compartida</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); NICHD; FDA. Actualizado: diciembre 2026</text>
+</svg>

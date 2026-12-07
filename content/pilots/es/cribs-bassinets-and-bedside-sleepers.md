@@ -94,6 +94,10 @@ Si el bebé duerme unas veces en la cuna de colecho y otras en la cuna grande, p
 - [Muerte súbita del lactante: sueño seguro](/es/safe-sleep-for-babies)
 - [Bebé de 6 meses: cuánto duerme y siestas](/es/6-month-old-sleep-schedule)
 - [Cómo vestir al bebé para dormir y temperatura](/es/how-to-dress-baby-for-sleep)
+- [Colchón de cuna seguro](/es/crib-mattress-safety)
+- [¿es segura la hamaca?](/es/hamaca-para-bebe-es-segura)
+- [Nidos y reposabebés](/es/sleep-positioners-and-loungers)
+- [Cuándo pasarlo a su propio cuarto](/es/when-to-move-baby-to-own-room)
 
 ## Fuentes
 

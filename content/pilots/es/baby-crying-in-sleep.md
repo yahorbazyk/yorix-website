@@ -106,6 +106,9 @@ Anota en Yorix solo los llantos que terminan en despertar, con su hora. En pocos
 - [Terrores nocturnos en niños: qué hacer](/es/night-terrors)
 - [Bebé se despierta mucho por la noche: qué hacer](/es/survive-night-wakings-new-parents)
 - [Cólicos del lactante: cuánto duran y qué ayuda](/es/colic)
+- [Balanceos y golpes de cabeza al dormirse](/es/baby-head-banging-and-body-rocking)
+- [Ruidos y gruñidos del recién nacido al dormir](/es/newborn-grunting-in-sleep)
+- [Reflejo de Moro](/es/startle-reflex-and-sleep)
 
 ## Fuentes
 

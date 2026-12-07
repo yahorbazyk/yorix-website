@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Progresión del tiempo boca abajo de 0 a 3 meses</title>
+  <desc>Cinco barras que crecen: desde la llegada a casa, de 3 a 5 minutos 2 o 3 veces al día; mes 1, desde 30 segundos; mes 2, unos 5 minutos sin esfuerzo; hacia las 7 semanas, de 15 a 30 minutos al día; OMS, al menos 30 minutos al día repartidos. Siempre despierto y vigilado.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Tiempo boca abajo de 0 a 3 meses: de poco a más</text>
+  <text x="170" y="104" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Desde casa</text>
+  <rect x="185" y="80" width="560" height="34" rx="8" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="185" y="80" width="95" height="34" rx="8" fill="#4F46E5"/>
+  <text x="290" y="103" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#1B1947">3 a 5 min, 2 o 3 veces al día</text>
+  <text x="170" y="160" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Mes 1</text>
+  <rect x="185" y="136" width="560" height="34" rx="8" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="185" y="136" width="28" height="34" rx="8" fill="#4F46E5"/>
+  <text x="223" y="159" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#1B1947">Desde 30 segundos por vez</text>
+  <text x="170" y="216" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Mes 2</text>
+  <rect x="185" y="192" width="560" height="34" rx="8" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="185" y="192" width="140" height="34" rx="8" fill="#4F46E5"/>
+  <text x="335" y="215" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#1B1947">Unos 5 min sin esfuerzo</text>
+  <text x="170" y="272" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Hacia 7 semanas</text>
+  <rect x="185" y="248" width="560" height="34" rx="8" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="185" y="248" width="336" height="34" rx="8" fill="#4F46E5"/>
+  <text x="200" y="271" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">15 a 30 min en total al día</text>
+  <text x="170" y="328" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">OMS</text>
+  <rect x="185" y="304" width="560" height="34" rx="8" fill="#FFFFFF" stroke="#D4D0EA" stroke-width="2"/>
+  <rect x="185" y="304" width="560" height="34" rx="8" fill="#2F7D5B"/>
+  <text x="200" y="327" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Al menos 30 min al día, repartidos</text>
+  <text x="400" y="378" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">Siempre despierto y vigilado. Para dormir, boca arriba.</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: Primera Infancia Querétaro; HealthyChildren.org (AAP); OMS (2019). Actualizado: diciembre 2026</text>
+</svg>

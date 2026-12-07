@@ -107,6 +107,12 @@ Yorix registra cada noche, así que puedes ver cuándo empezó el bache, si coin
 - [Saltos de desarrollo y sueño: qué hay de cierto](/es/developmental-leaps-and-baby-sleep)
 - [Bebé de 8 meses: sueño y angustia de separación](/es/8-month-old-sleep-schedule)
 - [Bebé de 1 año: cuánto duerme y siestas](/es/12-month-old-sleep-schedule)
+- [Regresión de las 6 semanas](/es/6-week-sleep-regression)
+- [Regresión de los 12 meses](/es/sleep-regression/12-months)
+- [Regresión de los 18 meses](/es/sleep-regression/18-months)
+- [Regresión del sueño de los 2 años](/es/sleep-regression/2-years)
+- [Regresión del sueño de los 6 meses](/es/sleep-regression/6-months)
+- [Regresión del sueño de los 8 meses](/es/sleep-regression/8-months)
 
 ## Fuentes
 

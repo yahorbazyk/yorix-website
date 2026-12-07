@@ -101,6 +101,8 @@ Con Yorix anotas tomas, siestas y despertares en pocos segundos y ves si el tram
 - [Bebé de 3 meses: cuánto duerme y siestas](/es/3-month-old-sleep-schedule)
 - [Cómo envolver a un bebé de forma segura](/es/how-to-swaddle-a-baby)
 - [Ciclos de sueño del bebé: cuánto duran](/es/baby-sleep-cycles)
+- [Regresión de las 6 semanas](/es/6-week-sleep-regression)
+- [Desarrollo del bebé de 2 meses](/es/desarrollo-bebe-2-meses)
 
 ## Fuentes
 

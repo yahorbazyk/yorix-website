@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Del primer apoyo a caminar solo</title>
+  <desc>Cuatro etapas. Hacia los 9 a 12 meses se pone de pie con apoyo. Hacia el año camina agarrado a los muebles. Entre los 9 y los 15 meses, o más, da sus primeros pasos solo. A los 18 meses la mayoría camina sin agarrarse; si no, consulta.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Del primer apoyo a caminar solo</text>
+  <rect x="40" y="80" width="165" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="122" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">9–12 meses</text>
+  <text x="122" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">De pie</text>
+  <text x="122" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">con apoyo</text>
+  <line x1="207" y1="195" x2="221" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="221" cy="195" r="4" fill="#5B567A"/>
+  <rect x="225" y="80" width="165" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="308" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Hacia el año</text>
+  <text x="308" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Camina por</text>
+  <text x="308" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">los muebles</text>
+  <line x1="392" y1="195" x2="406" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="406" cy="195" r="4" fill="#5B567A"/>
+  <rect x="410" y="80" width="165" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="492" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">9–15 meses</text>
+  <text x="492" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Primeros</text>
+  <text x="492" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">pasos solo</text>
+  <line x1="577" y1="195" x2="591" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="591" cy="195" r="4" fill="#5B567A"/>
+  <rect x="595" y="80" width="165" height="230" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="678" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#B4475A">18 meses</text>
+  <text x="678" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Camina solo</text>
+  <text x="678" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Si no: consulta</text>
+  <text x="400" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Los andadores no se recomiendan</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); CDC; OMS. Actualizado: diciembre 2026</text>
+</svg>

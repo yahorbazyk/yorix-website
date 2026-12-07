@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Cómo crece el lenguaje hasta los 2 años</title>
+  <desc>Línea de tiempo de 12 a 26 meses: palabras sueltas de 15 a 18 meses, combinar dos palabras de 16 a 24 meses, nombrar dibujos de 18 a 24 meses y frases de 2 a 4 palabras hacia los 2 años. Consultar si a los 2 años no usa frases de dos palabras.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Cómo crece el lenguaje hasta los 2 años</text>
+  <line x1="220" y1="70" x2="220" y2="330" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="220" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">12 m</text>
+  <line x1="297" y1="70" x2="297" y2="330" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="297" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">14 m</text>
+  <line x1="374" y1="70" x2="374" y2="330" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="374" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">16 m</text>
+  <line x1="451" y1="70" x2="451" y2="330" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="451" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">18 m</text>
+  <line x1="529" y1="70" x2="529" y2="330" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="529" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">20 m</text>
+  <line x1="606" y1="70" x2="606" y2="330" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="606" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">22 m</text>
+  <line x1="683" y1="70" x2="683" y2="330" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="683" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">24 m</text>
+  <line x1="760" y1="70" x2="760" y2="330" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="760" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">26 m</text>
+  <text x="210" y="112" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Palabras sueltas</text>
+  <rect x="336" y="90" width="116" height="30" rx="8" fill="#4F46E5"/>
+  <text x="210" y="170" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Combina 2 palabras</text>
+  <rect x="374" y="148" width="309" height="30" rx="8" fill="#818CF8"/>
+  <text x="210" y="228" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Nombra dibujos</text>
+  <rect x="451" y="206" width="231" height="30" rx="8" fill="#4F46E5"/>
+  <text x="210" y="286" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Frases de 2 a 4</text>
+  <rect x="664" y="264" width="96" height="30" rx="8" fill="#818CF8"/>
+  <text x="400" y="385" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#B4475A">Consulta si a los 2 años no usa frases de dos palabras</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); MedlinePlus; UNICEF. Actualizado: diciembre 2026</text>
+</svg>

@@ -124,6 +124,11 @@ Con Yorix registras cuándo empieza y cuánto dura cada episodio de llanto. Así
 - [Ruido blanco para bebés: ¿ayuda y es seguro?](/es/white-noise-for-baby-sleep)
 - [Mi bebé solo duerme en brazos: qué hacer](/es/contact-naps)
 - [Crisis de lactancia: cuándo y cuánto duran](/es/crisis-de-lactancia)
+- [Método de las 5 S](/es/5-s-soothing-a-crying-baby)
+- [Cuándo lloran con lágrimas](/es/cuando-lloran-con-lagrimas-los-bebes)
+- [Las primeras semanas con un recién nacido](/es/recien-nacido-primeras-semanas)
+- [Reflujo y sueño](/es/reflux-and-baby-sleep)
+- [Hora bruja: llanto al final de la tarde](/es/witching-hour)
 
 ## Fuentes
 

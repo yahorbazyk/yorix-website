@@ -103,6 +103,7 @@ En Yorix registras tomas, siestas y noches en una misma línea del tiempo. Si es
 - [Crisis de lactancia: cuándo y cuánto duran](/es/crisis-de-lactancia)
 - [Ventanas de sueño del bebé: tabla por edad](/es/wake-windows-by-age)
 - [Cólicos del lactante: cuánto duran y qué ayuda](/es/colic)
+- [Desarrollo del bebé de 3 meses](/es/desarrollo-bebe-3-meses)
 
 ## Fuentes
 

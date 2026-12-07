@@ -113,6 +113,9 @@ Yorix registra la hora de inicio y fin de cada siesta y te muestra si la tarde s
 - [Niño de 2 años: cuánto duerme y siesta](/es/2-year-old-sleep-schedule)
 - [De la cuna a la cama: cuándo y cómo pasar](/es/crib-to-toddler-bed)
 - [Regresión del sueño en bebés: edades y qué hacer](/es/sleep-regression)
+- [Horario de sueño a los 15 meses](/es/15-month-old-sleep-schedule)
+- [Desarrollo del niño de 18 meses](/es/desarrollo-nino-18-meses)
+- [Regresión del sueño de los 18 meses](/es/sleep-regression/18-months)
 
 ## Fuentes
 

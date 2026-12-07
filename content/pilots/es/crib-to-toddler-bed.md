@@ -113,6 +113,9 @@ Con Yorix puedes anotar el día del cambio y cuántas veces se levanta cada noch
 - [Niño de 3 años: cuánto duerme y siesta](/es/3-year-old-sleep-schedule)
 - [Bebé de 18 meses: sueño y una sola siesta](/es/18-month-old-sleep-schedule)
 - [Cuna colecho, minicuna o cuna: cuál elegir](/es/cribs-bassinets-and-bedside-sleepers)
+- [Hermanos en un mismo cuarto](/es/siblings-sharing-a-room)
+- [Llegada de un hermanito](/es/toddler-sleep-after-a-new-baby)
+- [Se sale de la cama una y otra vez](/es/toddler-wont-stay-in-bed)
 
 ## Fuentes
 

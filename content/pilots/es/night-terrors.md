@@ -118,6 +118,9 @@ Anota en Yorix la hora de cada episodio. Si siempre ocurren a la misma hora o tr
 - [Niño de 2 años: cuánto duerme y siesta](/es/2-year-old-sleep-schedule)
 - [Luz nocturna para bebés: ¿roja o a oscuras?](/es/night-lights-and-baby-sleep)
 - [Bebé llora dormido: por qué y qué hacer](/es/baby-crying-in-sleep)
+- [Miedo a la oscuridad](/es/fear-of-the-dark)
+- [Sonambulismo y hablar dormido](/es/sleepwalking-and-sleep-talking)
+- [Trastornos del sueño infantil](/es/trastornos-del-sueno-infantil)
 
 ## Fuentes
 

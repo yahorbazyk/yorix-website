@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Bebé de 2 meses: lo esperable y cuándo consultar</title>
+  <desc>Dos columnas. Lo esperable: sonríe a las personas, hace arrullos, sigue caras y objetos, gira hacia los sonidos, boca abajo levanta la cabeza y se calma chupándose la mano. Consulta si no se engancha al pecho o al biberón, no se lleva las manos a la boca, no responde a ruidos fuertes, no sigue objetos que se mueven o no sostiene la cabeza boca abajo.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Bebé de 2 meses: lo esperable y cuándo consultar</text>
+  <rect x="40" y="75" width="350" height="270" rx="14" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+  <text x="215" y="105" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#2F7D5B">Lo esperable</text>
+  <text x="215" y="131" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Sonríe a las personas</text>
+  <text x="215" y="152" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Hace arrullos</text>
+  <text x="215" y="173" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Sigue caras y objetos</text>
+  <text x="215" y="194" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Gira hacia los sonidos</text>
+  <text x="215" y="215" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Boca abajo levanta la cabeza</text>
+  <text x="215" y="236" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Se calma chupándose la mano</text>
+  <rect x="410" y="75" width="350" height="270" rx="14" fill="#FFFFFF" stroke="#B4475A" stroke-width="2"/>
+  <text x="585" y="105" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#B4475A">Consulta si</text>
+  <text x="585" y="131" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">No se engancha al pecho</text>
+  <text x="585" y="152" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">o al biberón</text>
+  <text x="585" y="173" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">No se lleva las manos a la boca</text>
+  <text x="585" y="194" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">No responde a ruidos fuertes</text>
+  <text x="585" y="215" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">No sigue objetos que se mueven</text>
+  <text x="585" y="236" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">No sostiene la cabeza boca abajo</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: UNICEF, Hitos en el desarrollo a los 2 meses; MedlinePlus. Actualizado: diciembre 2026</text>
+</svg>

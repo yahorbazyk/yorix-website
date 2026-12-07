@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>¿Cuándo pasarlo a su cuarto?</title>
+  <desc>Tres etapas. De 0 a 6 meses: en tu habitación, en su propia cuna. De 6 a 12 meses: compartir habitación sigue protegiendo y el cambio es una decisión familiar. Desde el año: las reglas de sueño seguro del primer año dejan de ser la referencia principal.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">¿Cuándo pasarlo a su cuarto?</text>
+  <rect x="40" y="80" width="227" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="153" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">0–6 meses</text>
+  <text x="153" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">En tu cuarto</text>
+  <text x="153" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">en su propia</text>
+  <text x="153" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">cuna o moisés</text>
+  <line x1="269" y1="195" x2="283" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="283" cy="195" r="4" fill="#5B567A"/>
+  <rect x="287" y="80" width="227" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">6–12 meses</text>
+  <text x="400" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Compartir cuarto</text>
+  <text x="400" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">sigue protegiendo</text>
+  <text x="400" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Decisión familiar</text>
+  <line x1="515" y1="195" x2="529" y2="195" stroke="#5B567A" stroke-width="2"/><circle cx="529" cy="195" r="4" fill="#5B567A"/>
+  <rect x="533" y="80" width="227" height="230" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="647" y="110" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#4F46E5">Desde el año</text>
+  <text x="647" y="136" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">Las reglas del</text>
+  <text x="647" y="157" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">primer año dejan</text>
+  <text x="647" y="178" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="400" fill="#1B1947">de ser la guía</text>
+  <text x="400" y="350" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Nunca en tu cama: cerca de ti, pero en su espacio</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: HealthyChildren.org (AAP); IntraMed; Safe Sleep North Carolina. Actualizado: diciembre 2026</text>
+</svg>

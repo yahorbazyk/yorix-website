@@ -110,6 +110,7 @@ Yorix te muestra en un gráfico cuándo empieza y termina cada siesta y cuántas
 - [Bebé de 10 meses: sueño, siestas y despertares](/es/10-month-old-sleep-schedule)
 - [Angustia de separación del bebé y sueño](/es/separation-anxiety-and-sleep)
 - [Destete nocturno: cuándo y cómo hacerlo](/es/night-weaning)
+- [Hitos de los 9 meses](/es/9-month-milestones)
 
 ## Fuentes
 

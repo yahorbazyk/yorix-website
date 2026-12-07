@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" lang="es">
+  <title>Primer año de vacunas: México y Colombia</title>
+  <desc>Línea de tiempo del nacimiento a los 18 meses con dos filas. México: visitas al nacer y a los 2, 4, 6, 12 y 18 meses, con BCG y hepatitis B al nacer, hexavalente a los 2, 4, 6 y 18 meses y SRP a los 12 y 18 meses. Colombia: visitas al nacer y a los 1,5, 3, 4,5, 6, 7, 9, 12 y 18 meses, con pentavalente a los 1,5, 3 y 4,5 meses y fiebre amarilla a los 9 meses.</desc>
+  <rect width="800" height="440" fill="#F7F5FF" rx="16"/>
+  <text x="400" y="40" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#1B1947">Primer año de vacunas: México y Colombia</text>
+  <line x1="205" y1="70" x2="205" y2="320" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="205" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">Nacer</text>
+  <line x1="268" y1="70" x2="268" y2="320" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="268" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">2 m</text>
+  <line x1="331" y1="70" x2="331" y2="320" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="331" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">4 m</text>
+  <line x1="393" y1="70" x2="393" y2="320" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="393" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">6 m</text>
+  <line x1="488" y1="70" x2="488" y2="320" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="488" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">9 m</text>
+  <line x1="582" y1="70" x2="582" y2="320" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="582" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">12 m</text>
+  <line x1="770" y1="70" x2="770" y2="320" stroke="#D4D0EA" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="770" y="340" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#5B567A">18 m</text>
+  <text x="180" y="120" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#4F46E5">México</text>
+  <text x="180" y="250" text-anchor="end" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#B4475A">Colombia</text>
+  <circle cx="205" cy="115" r="11" fill="#4F46E5"/>
+  <circle cx="268" cy="115" r="11" fill="#4F46E5"/>
+  <circle cx="331" cy="115" r="11" fill="#4F46E5"/>
+  <circle cx="393" cy="115" r="11" fill="#4F46E5"/>
+  <circle cx="582" cy="115" r="11" fill="#4F46E5"/>
+  <circle cx="770" cy="115" r="11" fill="#4F46E5"/>
+  <circle cx="205" cy="245" r="11" fill="#B4475A"/>
+  <circle cx="252" cy="245" r="11" fill="#B4475A"/>
+  <circle cx="299" cy="245" r="11" fill="#B4475A"/>
+  <circle cx="346" cy="245" r="11" fill="#B4475A"/>
+  <circle cx="393" cy="245" r="11" fill="#B4475A"/>
+  <circle cx="425" cy="245" r="11" fill="#B4475A"/>
+  <circle cx="488" cy="245" r="11" fill="#B4475A"/>
+  <circle cx="582" cy="245" r="11" fill="#B4475A"/>
+  <circle cx="770" cy="245" r="11" fill="#B4475A"/>
+  <text x="400" y="160" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">BCG y hepatitis B al nacer · hexavalente 2, 4, 6 y 18 m · SRP 12 y 18 m</text>
+  <text x="400" y="290" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#1B1947">BCG y hepatitis B al nacer · pentavalente 1,5, 3 y 4,5 m · fiebre amarilla 9 m</text>
+  <text x="400" y="380" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1947">Las fechas cambian: sigue siempre tu cartilla y el calendario oficial</text>
+  <text x="400" y="424" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="400" fill="#5B567A">Fuente: PRONAM 2026 (México); MinSalud Colombia 2026. Actualizado: diciembre 2026</text>
+</svg>
